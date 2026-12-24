@@ -27,10 +27,10 @@
     "test:examples": "node examples/permissions/demo.mjs && node mcp/examples/least-privilege/demo.mjs && node examples/retry/demo.mjs && node --test examples/retry/retry.test.mjs mcp/examples/least-privilege/session.test.mjs"
   },
   "dependencies": {
-    "@docusaurus/core": "^3.8.0",
-    "@docusaurus/preset-classic": "^3.8.0",
-    "@docusaurus/theme-mermaid": "^3.8.0",
-    "@easyops-cn/docusaurus-search-local": "^0.55.2",
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/preset-classic": "^3.10.2",
+    "@docusaurus/theme-mermaid": "^3.10.2",
+    "@easyops-cn/docusaurus-search-local": "^0.55.3",
     "@mdx-js/react": "^3.0.0",
     "clsx": "^2.0.0",
     "prism-react-renderer": "^2.3.0",
@@ -38,7 +38,7 @@
     "react-dom": "^18.0.0"
   },
   "devDependencies": {
-    "@docusaurus/module-type-aliases": "^3.8.0",
+    "@docusaurus/module-type-aliases": "^3.10.2",
     "cspell": "^10.0.1"
   },
   "browserslist": {
