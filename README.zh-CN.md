@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <b>中文</b> · <a href="https://xuebinma.github.io/AIWiki/">线上站点</a> · <a href="https://xuebinma.github.io/AIWiki/tool-matrix">工具矩阵</a>
+  <a href="./README.md">English</a> · <b>中文</b> · <a href="https://xuebinma.github.io/AIWiki/">线上站点</a> · <a href="https://xuebinma.github.io/AIWiki/tool-matrix/">工具矩阵</a>
 </p>
 
 ---
@@ -43,10 +43,10 @@
 ## 内容结构
 
 - **85 条误区**，按软件工程生命周期的 8 个阶段组织
-- **45 条隐私条目**，覆盖六卷，提供[隐私地图](https://xuebinma.github.io/AIWiki/privacy/map)、[最小基线](https://xuebinma.github.io/AIWiki/privacy/baseline)与[必读 12 条](https://xuebinma.github.io/AIWiki/privacy/core-12)
+- **45 条隐私条目**，覆盖六卷，提供[隐私地图](https://xuebinma.github.io/AIWiki/privacy/map/)、[最小基线](https://xuebinma.github.io/AIWiki/privacy/baseline/)与[必读 12 条](https://xuebinma.github.io/AIWiki/privacy/core-12/)
 - **5 个真实事故案例**（3 例带 CVE 编号）
 - **14 份工具箱** —— 清单、提示词模板、可直接照搬的工作流
-- **5 个编码工具**，收在一页[工具矩阵](https://xuebinma.github.io/AIWiki/tool-matrix)里对照
+- **5 个编码工具**，收在一页[工具矩阵](https://xuebinma.github.io/AIWiki/tool-matrix/)里对照
 
 | 阶段 | 目录 |
 |------|------|
@@ -66,8 +66,8 @@
 ## 从这里开始
 
 - 🌐 **[在线阅读](https://xuebinma.github.io/AIWiki/)**（中文）· [English site](https://xuebinma.github.io/AIWiki/en/)
-- 🧭 **[工具矩阵](https://xuebinma.github.io/AIWiki/tool-matrix)** —— Claude Code、Cursor、Copilot、Codex、Gemini 各自的差异
-- 👤 **[按角色浏览](https://xuebinma.github.io/AIWiki/roles)** —— 项目经理 / 架构师 / 工程师 / 测试 / 运维
+- 🧭 **[工具矩阵](https://xuebinma.github.io/AIWiki/tool-matrix/)** —— Claude Code、Cursor、Copilot、Codex、Gemini 各自的差异
+- 👤 **[按角色浏览](https://xuebinma.github.io/AIWiki/roles/)** —— 项目经理 / 架构师 / 工程师 / 测试 / 运维
 
 ## 在编辑器里用（MCP）
 

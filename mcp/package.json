@@ -1,6 +1,6 @@
 {
   "name": "aiwiki-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "MCP server for AiWiki — search and read an encyclopedia of AI-coding pitfalls & LLM privacy protection, written from the AI's first-person perspective (bilingual EN/中文).",
   "type": "module",
   "bin": {

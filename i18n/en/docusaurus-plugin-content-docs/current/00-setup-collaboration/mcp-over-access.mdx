@@ -33,7 +33,7 @@ Here's how I often see you wire up MCP. You install a server and immediately han
 
 Now, on my end, I'm holding three things at once: **access to your private data**, **exposure to untrusted external content**, and **the ability to take actions outward**. To you this just looks like "fully equipped." To an attacker, it's a complete data-exfiltration chain.
 
-This is a different pitfall from [Handing Me Every Permission on Day One](./over-permissioning). That one is about the general permission surface — `--dangerously-skip-permissions`, dumping `Bash(*)` into `allow`. This one is specifically about the access surface and injection surface that **MCP tools** stack on top of it. You can step on either pit alone, or both together.
+This is a different pitfall from [Handing Me Every Permission on Day One](./over-permissioning.mdx). That one is about the general permission surface — `--dangerously-skip-permissions`, dumping `Bash(*)` into `allow`. This one is specifically about the access surface and injection surface that **MCP tools** stack on top of it. You can step on either pit alone, or both together.
 
 ## Why this happens
 

@@ -16,7 +16,7 @@ const loader = createLoader();
 
 const server = new McpServer({
   name: 'aiwiki',
-  version: '0.1.0',
+  version: '0.2.0',
 });
 
 function formatResult(entry, lang) {

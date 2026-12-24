@@ -110,6 +110,8 @@ const CLAIMS = [
     expect: docsCount,
     label: '"All N entries is a lot"',
   },
+  { file: 'static/llms.txt', pattern: /生命周期 (\d+) 条误区/, expect: docsCount, label: 'llms.txt 中文条目数' },
+  { file: 'static/llms.txt', pattern: /\((\d+) entries across/, expect: docsCount, label: 'llms.txt English entries' },
   {
     file: 'CLAUDE.md',
     pattern: /已铺 (\d+) 条误区/,

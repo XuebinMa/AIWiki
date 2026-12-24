@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="./README.zh-CN.md">中文</a> · <a href="https://xuebinma.github.io/AIWiki/en/">Live site</a> · <a href="https://xuebinma.github.io/AIWiki/en/tool-matrix">Tool matrix</a>
+  <b>English</b> · <a href="./README.zh-CN.md">中文</a> · <a href="https://xuebinma.github.io/AIWiki/en/">Live site</a> · <a href="https://xuebinma.github.io/AIWiki/en/tool-matrix/">Tool matrix</a>
 </p>
 
 ---
@@ -44,10 +44,10 @@ Plenty of "best-practice lists" and "config dumps" for AI coding tools already e
 ## What's inside
 
 - **85 pitfall entries** across the 8 phases of the software lifecycle
-- **45 privacy entries** across six volumes, with a [privacy map](https://xuebinma.github.io/AIWiki/en/privacy/map), [baseline](https://xuebinma.github.io/AIWiki/en/privacy/baseline), and [core 12](https://xuebinma.github.io/AIWiki/en/privacy/core-12)
+- **45 privacy entries** across six volumes, with a [privacy map](https://xuebinma.github.io/AIWiki/en/privacy/map/), [baseline](https://xuebinma.github.io/AIWiki/en/privacy/baseline/), and [core 12](https://xuebinma.github.io/AIWiki/en/privacy/core-12/)
 - **5 real-world case studies** (3 CVE-backed)
 - **14 toolkit pieces** — checklists, prompt templates, and ready-to-copy workflows
-- **5 coding tools** covered, indexed in one [tool matrix](https://xuebinma.github.io/AIWiki/en/tool-matrix)
+- **5 coding tools** covered, indexed in one [tool matrix](https://xuebinma.github.io/AIWiki/en/tool-matrix/)
 
 | Phase | Directory |
 |------|------|
@@ -67,15 +67,15 @@ Coding entries follow one structure: **what I see you doing → why it happens �
 New here? A few ways in:
 
 - 🌐 **[Read the site](https://xuebinma.github.io/AIWiki/en/)** (English) · [中文站点](https://xuebinma.github.io/AIWiki/)
-- 🧭 **[Tool matrix](https://xuebinma.github.io/AIWiki/en/tool-matrix)** — what differs between Claude Code, Cursor, Copilot, Codex, and Gemini
-- 👤 **[Browse by role](https://xuebinma.github.io/AIWiki/en/roles)** — PM / architect / engineer / QA / ops
+- 🧭 **[Tool matrix](https://xuebinma.github.io/AIWiki/en/tool-matrix/)** — what differs between Claude Code, Cursor, Copilot, Codex, and Gemini
+- 👤 **[Browse by role](https://xuebinma.github.io/AIWiki/en/roles/)** — PM / architect / engineer / QA / ops
 - A few representative pitfalls: *Skipping plan mode and just letting me change things* · *Context-file overload* · *You ask me to "fix the test," I make it green instead of correct*
 
 The parallel LLM privacy part covers training-data extraction, inference attacks, RAG and agent data flows, private computation, unlearning, and governance. Privacy entries separate mechanisms, implementation recipes, evidence, maturity, and residual risks.
 
 ## Covered tools
 
-**Claude Code** has the deepest coverage and is the book's default reference. **Cursor, GitHub Copilot, Codex CLI, and Gemini CLI** each get their own "tool differences" sections, plus a standalone entry wherever a pitfall comes from a mechanism unique to one tool. Coverage depth is labeled honestly — proprietary, fast-changing tools lean on security disclosures and official docs, and are thinner. See the [tool matrix](https://xuebinma.github.io/AIWiki/en/tool-matrix).
+**Claude Code** has the deepest coverage and is the book's default reference. **Cursor, GitHub Copilot, Codex CLI, and Gemini CLI** each get their own "tool differences" sections, plus a standalone entry wherever a pitfall comes from a mechanism unique to one tool. Coverage depth is labeled honestly — proprietary, fast-changing tools lean on security disclosures and official docs, and are thinner. See the [tool matrix](https://xuebinma.github.io/AIWiki/en/tool-matrix/).
 
 ## Use it from your editor (MCP)
 

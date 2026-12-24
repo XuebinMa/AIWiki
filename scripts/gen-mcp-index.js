@@ -107,14 +107,19 @@ function summaryOfEn(text, fm) {
   return scalar(fm, 'description') || '';
 }
 
+// 与 docusaurus.config.js 的 trailingSlash: true 一致，避免对外网址多一次 301。
+function withTrailingSlash(route) {
+  return route.endsWith('/') ? route : `${route}/`;
+}
+
 function routeOf(instance, relFile, slug) {
   const relDirs = path.dirname(relFile) === '.' ? [] : path.dirname(relFile).split(path.sep);
   const cleanDirs = relDirs.map((seg) => seg.replace(NUMBER_PREFIX, ''));
   if (slug.startsWith('/')) {
     // 绝对 slug：实例内的完整路径（privacy 的 "/" → /privacy/）
-    return `${instance.routeBase}${slug === '/' ? '/' : slug}`;
+    return withTrailingSlash(`${instance.routeBase}${slug}`);
   }
-  return `${instance.routeBase}/${[...cleanDirs, slug].join('/')}`;
+  return withTrailingSlash(`${instance.routeBase}/${[...cleanDirs, slug].join('/')}`);
 }
 
 function build({ sourceCommit = '' } = {}) {
