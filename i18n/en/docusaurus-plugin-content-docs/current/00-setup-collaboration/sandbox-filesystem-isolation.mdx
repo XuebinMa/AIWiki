@@ -9,8 +9,8 @@ severity: High
 applies_to: "All coding agents"
 evidence: Official docs
 tags: [sandbox, isolation, container, least privilege, defense in depth, security, DevOps Engineer, Architect, Engineer, Gemini CLI, Codex CLI, GitHub Copilot]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Configure the sandboxed Bash tool (Claude Code)", url: "https://code.claude.com/docs/en/sandboxing" }
@@ -31,7 +31,7 @@ You enable the built-in sandbox and assume the agent, MCP, and hooks are all iso
 
 **Client policy and OS isolation both enforce controls, but their boundaries differ.** The former checks matching tool requests; the latter limits resources for processes inside it. Permissions are not merely advice, and a shell sandbox is not automatically an agent-wide sandbox.
 
-Current Claude Code documentation says its built-in sandbox covers shell commands and their subprocesses. File/web tools, MCP, and hooks run outside it. Default reads still include much of the host, and environment variables may carry credentials. Configure reads, writes, network access, and credentials separately, and inspect processes outside the boundary.
+Current Claude Code documentation says its built-in sandbox covers shell commands and their subprocesses. File/web tools, MCP, and hooks run outside it. Default reads still include much of the host, and environment variables may carry credentials. The documentation now says outright that **Bash sandboxing isn't a security boundary**: anyone who can influence which commands I run, such as a malicious repository, can get around it, for one by having me rerun a command outside the sandbox. Configure reads, writes, network access, and credentials separately, and inspect processes outside the boundary. To limit the whole agent, use a container or VM.
 
 A container or VM can cover a larger process group, but mounts, injected environment variables, host sockets, and credentials change that boundary. Verify directory isolation and read-only credentials in practice.
 
@@ -73,11 +73,11 @@ Local, disposable tasks without sensitive data and with limited consequences can
 
 ## Tool differences
 
-As of 2026-10-29, CLI, IDE, local, and cloud surfaces cover different processes, and defaults evolve. Do not compare brands only by whether they have a sandbox. Check platform support, reads/writes, network, MCP, hooks, and retry routes. Claude Code's shell boundary is the verified example here, not a promise about other products.
+As of 2026-12-24, CLI, IDE, local, and cloud surfaces cover different processes, and defaults evolve. Do not compare brands only by whether they have a sandbox. Check platform support, reads/writes, network, MCP, hooks, and retry routes. Claude Code's shell boundary is the verified example here, not a promise about other products.
 
 ## Version notes
 
-:::note Verified 2026-10-29
+:::note Verified 2026-12-24
 This entry uses the current shell-sandbox documentation. Recheck platform support, default reads, failures, and retries for the installed version. OS isolation complements least privilege and cannot prevent all damage within its own boundary.
 :::
 

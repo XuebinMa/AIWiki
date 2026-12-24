@@ -3,9 +3,9 @@ title: Tool matrix
 slug: /tool-matrix
 description: Which AI-coding-tool pitfalls are paradigm-level and universal, which differ in defense between tools, and which are unique to one tool — one index.
 sidebar_position: 9
-verified_at: 2026-10-29
-source_version: "Official product documentation snapshot 2026-10-29; surface-specific"
-review_after: 2026-11-29
+verified_at: 2026-12-24
+source_version: "Official product documentation snapshot 2026-12-24; surface-specific"
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Configure permissions (Claude Code)", url: "https://code.claude.com/docs/en/permissions" }
@@ -14,8 +14,8 @@ sources:
   - { title: "Codex subagents", url: "https://learn.chatgpt.com/docs/agent-configuration/subagents" }
   - { title: "Gemini CLI Plan Mode", url: "https://geminicli.com/docs/cli/plan-mode/" }
   - { title: "Gemini subagents", url: "https://geminicli.com/docs/core/subagents/" }
-  - { title: "Cursor subagents", url: "https://cursor.com/docs/subagents" }
-  - { title: "Cursor permissions", url: "https://cursor.com/docs/reference/permissions" }
+  - { title: "Grok Build (Cursor) subagents", url: "https://docs.grok.com/build/agents-window/subagents" }
+  - { title: "Grok Build (Cursor) permissions", url: "https://docs.grok.com/build/agents-window/reference/permissions" }
   - { title: "GitHub Copilot coding agent", url: "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent" }
 ---
 
@@ -29,11 +29,11 @@ Capabilities change quickly. This page separates **book coverage** from **produc
 |---|---|---|
 | Claude Code | Instructions and execution policies are separate; the built-in sandbox mainly covers shell commands and subprocesses | File/web tools, MCP, hooks, sensitive reads, and unsandboxed retries |
 | Codex | `/plan` and native subagents exist; subagents inherit parent safety constraints | Interface, configuration precedence, network/filesystem limits, and workspace independence |
-| Gemini CLI | Plan Mode and native subagents exist | Current default mode, policy, and subagent tool permissions |
-| Cursor | Native subagents exist; official permissions allowlists are not a security guarantee | Editor/CLI/cloud execution location, sandbox, and team policies |
+| Gemini CLI | Plan Mode and native subagents exist; since 2026-06-18 individual sign-ins are no longer served and move to Antigravity CLI, while enterprise licenses and paid API keys still work | Current default mode, policy, and subagent tool permissions |
+| Grok Build (formerly Cursor, renamed 2026-11-30) | Native subagents exist; the desktop app reads `.cursorignore`, the terminal version does not; official permissions allowlists are not a security guarantee | Editor/CLI/cloud execution location, sandbox, and team policies |
 | GitHub Copilot | Distinguish completion, IDE agents, cloud coding agents, and code review | Instruction support, tool permissions, network, and review coverage for each surface |
 
-Verified **2026-10-29**. These are checked mechanisms, not an exhaustive feature table or security ranking. Defaults and claims that a feature does not exist age especially quickly; retain uncertainty where evidence is insufficient.
+Verified **2026-12-24**. These are checked mechanisms, not an exhaustive feature table or security ranking. Defaults and claims that a feature does not exist age especially quickly; retain uncertainty where evidence is insufficient.
 
 ## Find an entry by question
 
@@ -55,7 +55,7 @@ Historical disclosures explain mechanisms, not necessarily vulnerabilities in cu
 
 - Gemini: [trust inheritance](./00-setup-collaboration/gemini-folder-trust-inheritance.mdx), [Tracebit RCE](./cases/gemini-cli-tracebit-rce.mdx).
 - Codex: [configuration RCE](./cases/codex-cli-config-rce.mdx).
-- Cursor: [ignore-file boundary](./00-setup-collaboration/cursor-ignore-best-effort.mdx).
+- Grok Build / Cursor: [ignore-file boundary](./00-setup-collaboration/cursor-ignore-best-effort.mdx).
 - Copilot: [CamoLeak](./cases/github-copilot-camoleak.mdx).
 
 ## Official sources
@@ -63,5 +63,5 @@ Historical disclosures explain mechanisms, not necessarily vulnerabilities in cu
 - [Claude Code permissions](https://code.claude.com/docs/en/permissions) and [sandboxing](https://code.claude.com/docs/en/sandboxing).
 - [Codex commands](https://learn.chatgpt.com/docs/developer-commands) and [subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents).
 - [Gemini Plan Mode](https://geminicli.com/docs/cli/plan-mode/) and [subagents](https://geminicli.com/docs/core/subagents/).
-- [Cursor subagents](https://cursor.com/docs/subagents) and [permissions](https://cursor.com/docs/reference/permissions).
+- [Grok Build (Cursor) subagents](https://docs.grok.com/build/agents-window/subagents) and [permissions](https://docs.grok.com/build/agents-window/reference/permissions).
 - [GitHub Copilot coding agent](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent).

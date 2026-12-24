@@ -9,8 +9,8 @@ severity: 高
 applies_to: "Coding Agent 通用"
 evidence: 官方文档
 tags: [沙箱, 隔离, 容器, 最小权限, 纵深防御, 安全, 运维工程师, 架构师, 工程师, Gemini CLI, Codex CLI, GitHub Copilot]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Configure the sandboxed Bash tool (Claude Code)", url: "https://code.claude.com/docs/en/sandboxing" }
@@ -31,7 +31,7 @@ import PitfallMeta from '@site/src/components/PitfallMeta';
 
 **客户端策略与 OS 隔离都是执行控制，但边界不同。** 前者检查匹配的工具请求；后者限制边界内进程的资源访问。把权限称为“只是建议”不准确，把 shell 沙箱当作整个 agent 的沙箱也不准确。
 
-当前 Claude Code 文档明确：内置沙箱包住 shell 命令及其子进程；文件/网页工具、MCP、hooks 等在外面。默认读取范围仍包含主机许多位置，环境变量也可能带入凭据。因此需要分别配置读、写、网络和凭据，并检查边界外进程。
+当前 Claude Code 文档明确：内置沙箱包住 shell 命令及其子进程；文件/网页工具、MCP、hooks 等在外面。默认读取范围仍包含主机许多位置，环境变量也可能带入凭据。文档现在直接写明：**Bash 沙箱不是安全边界**，能左右我执行哪些命令的人（例如恶意仓库）可以绕过它，途径之一就是让我在沙箱外重跑。因此需要分别配置读、写、网络和凭据，并检查边界外进程；要限制整个 agent，就用容器或 VM。
 
 容器或 VM 可以包住更大的进程集合，但挂载、环境注入、宿主 socket 和凭据也会改变边界。工作目录隔离与只读凭据需要实际核查。
 
@@ -73,11 +73,11 @@ import PitfallMeta from '@site/src/components/PitfallMeta';
 
 ## 工具差异
 
-截至 2026-10-29：各工具的 CLI、IDE、本地与云端形态覆盖不同进程，默认值也会变化。不要仅按品牌比较“有/无沙箱”；逐项核查平台、读写策略、网络、MCP、hooks 与逃逸重试。Claude Code 的上述 shell 范围是本页核实的具体示例，不替其他产品作保证。
+截至 2026-12-24：各工具的 CLI、IDE、本地与云端形态覆盖不同进程，默认值也会变化。不要仅按品牌比较“有/无沙箱”；逐项核查平台、读写策略、网络、MCP、hooks 与逃逸重试。Claude Code 的上述 shell 范围是本页核实的具体示例，不替其他产品作保证。
 
 ## 版本说明
 
-:::note 2026-10-29 核查
+:::note 2026-12-24 核查
 本页依据当前官方 shell 沙箱文档；平台支持、默认读取、失败处理及重试机制都应随安装版本复核。OS 隔离与最小权限互补，也不能消除边界内部的破坏。
 :::
 

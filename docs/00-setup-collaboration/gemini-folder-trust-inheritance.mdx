@@ -13,8 +13,8 @@ sources:
   - { title: "Trusted Folders (Gemini CLI)", url: "https://geminicli.com/docs/cli/trusted-folders/" }
   - { title: "Issue 13125 (Google Gemini CLI)", url: "https://github.com/google-gemini/gemini-cli/issues/13125" }
   - { title: "GHSA-wpqr-6v78-jr5g (Google advisory)", url: "https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -90,7 +90,11 @@ $ cd ~/quarantine/unknown && gemini "看看这是什么"
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 核对当前 Trusted Folders 文档、issue #13125 与 Google 公告。公告列出 Gemini CLI 的稳定版修复 0.39.1、预览版 0.40.0-preview.3，以及 Action 修复 0.1.22；分支与组件应分别核对。本条不把历史问题泛化成当前全部版本漏洞。
+2026-12-24 核对当前 Trusted Folders 文档、issue #13125 与 Google 公告。公告列出 Gemini CLI 的稳定版修复 0.39.1、预览版 0.40.0-preview.3，以及 Action 修复 0.1.22；分支与组件应分别核对。当前文档还说明：启用信任检查后，headless 环境遇到未信任目录会报错退出。
+
+Google 已把个人用户迁往 Antigravity CLI：自 2026-06-18 起，Gemini CLI 不再服务个人免费版与 Google AI Pro / Ultra 登录；企业授权和付费 API 密钥仍可使用。本条只核对了 Gemini CLI，没有验证 Antigravity CLI 是否沿用同一信任规则。见[官方公告](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)。
+
+本条不把历史问题泛化成当前全部版本漏洞。
 :::
 
 ## 延伸阅读与出处

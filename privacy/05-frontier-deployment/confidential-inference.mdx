@@ -11,9 +11,9 @@ severity: 中
 maturity: 生产
 evidence: 官方文档
 tags: [机密推理, 机密计算, 远程证明, 可验证透明, TEE, 隐私工程师, 安全工程师, ML 工程师]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["硬件或产品可用性变化", "工作负载证明或密钥释放策略变化"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "Apple PCC 设计", url: "https://security.apple.com/blog/private-cloud-compute/" }
   - { title: "NVIDIA Dev 威胁模型", url: "https://docs.nvidia.com/confidential-computing/virtual-machines/threat-model" }
@@ -64,7 +64,7 @@ flowchart TB
 
 - **Apple PCC**：2024 设计把设备检查、获准软件发布与公开透明性联系，适用该架构。
 - **NVIDIA 2026-09-22**：生产推理文章说明 TensorRT-LLM 需适配数据移动、调优与多 GPU；不是“只加一验签步骤”。
-- **Google 2026-10-21**：Confidential G4（RTX PRO6000 Blackwell Server）已 GA；同文 Confidential Space 支持为未来数周推出，不能混写同日全部 GA。
+- **Google 2026-10-21**：Confidential G4（RTX PRO6000 Blackwell Server）已 GA；同文 Confidential Space 支持为未来数周推出，不能混写同日全部 GA。截至 2026-12-24，我们没有找到该支持已正式上线的公告，使用前请查当前文档。
 - **HE/MPC路线**：不同信任模型与计算开销，具体 LLM 规模是否可行须按方案/负载基准，不宣布所有全程私有推理都不可能。
 
 ## 残余风险与权衡
@@ -78,7 +78,7 @@ flowchart TB
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 核对 PCC、NVIDIA Dev 威胁模型/生产集成与 G4 GA 公告；Dev 文档不是每个发行版保证，未核各地区实际供应。2026-12-29 前，或硬件/驱动、证明/密钥策略、产品资格和安全公告变化时复核。
+2026-12-24 核对 PCC、NVIDIA Dev 威胁模型/生产集成与 G4 GA 公告；Dev 文档不是每个发行版保证，未核各地区实际供应。2027-02-24 前，或硬件/驱动、证明/密钥策略、产品资格和安全公告变化时复核。
 :::
 
 ## 延伸阅读与出处

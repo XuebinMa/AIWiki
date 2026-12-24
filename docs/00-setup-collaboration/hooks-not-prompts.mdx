@@ -12,8 +12,8 @@ tags: [hooks, CLAUDE.md, 确定性, 提示词, 工程师, 运维工程师]
 sources:
   - { title: "Hooks reference (Claude Code)", url: "https://code.claude.com/docs/en/hooks" }
   - { title: "Configure the sandboxed Bash tool (Claude Code)", url: "https://code.claude.com/docs/en/sandboxing" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -125,7 +125,7 @@ harness：exit 2，拦截 →「Blocked: .env matches protected pattern」
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 核对当前 Hooks reference。事件、退出码、模型 hook 和失败策略随版本变化；先在所用版本验证允许、拒绝与错误路径。不要把 hook 脚本自身的执行权限误当成受 Bash 沙箱保护。
+2026-12-24 核对当前 Hooks reference。事件、退出码、模型 hook 和失败策略随版本变化；先在所用版本验证允许、拒绝与错误路径。不要把 hook 脚本自身的执行权限误当成受 Bash 沙箱保护。
 :::
 
 ## 延伸阅读与出处

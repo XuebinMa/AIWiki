@@ -17,8 +17,8 @@ sources:
   - { title: "Trend Micro — Exploiting DeepSeek-R1: Breaking Down Chain of Thought Security (2025-03-04, vendor security analysis, secondary source)", url: "https://www.trendmicro.com/en_us/research/25/c/exploiting-deepseek-r1.html" }
   - { title: "OpenAI, Reasoning models (hosted reasoning tokens and optional summaries)", url: "https://developers.openai.com/api/docs/guides/reasoning" }
   - { title: "OpenAI, How to handle the raw chain of thought in gpt-oss", url: "https://developers.openai.com/cookbook/articles/gpt-oss/handle-raw-cot" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -93,7 +93,7 @@ Leaky Thoughts (EMNLP 2025 main) studies visible reasoning in AirGapAgent-R prob
 Maturity remains **Research**: papers establish risks and methods, while official docs distinguish interfaces; neither proves universal defenses.
 
 - **Leaky Thoughts (EMNLP 2025)** uses AirGapAgent-R probes with **20 synthetic profiles × 26 fields × eight scenarios**, plus AgentDAM. In tested visible traces, cautious answers can coexist with sensitive-field repetition, and larger budgets can increase exposure. Keep its model, task, and prompt conditions; these are not current leakage rates for arbitrary endpoints.
-- **OpenAI interface documentation (checked 2026-10-29)** distinguishes raw tokens from opt-in summaries in the hosted reasoning guide, while the gpt-oss raw-CoT article describes interfaces returning original analysis text. “Reasoning model” alone does not define exposure.
+- **OpenAI interface documentation (checked 2026-12-24)** distinguishes raw tokens from opt-in summaries in the hosted reasoning guide, while the gpt-oss raw-CoT article describes interfaces returning original analysis text. “Reasoning model” alone does not define exposure.
 - **Trend Micro’s DeepSeek-R1 analysis (2025-03-04)** is a historical example of explicit `<think>` exposure. It remains supplementary, not a current all-model description or the quantitative primary source.
 
 ## Residual risk and trade-offs
@@ -110,7 +110,7 @@ Maturity remains **Research**: papers establish risks and methods, while officia
 ## Version notes
 
 :::note Applicable versions
-Checked **2026-10-29** for the raw-trace / summary / hidden-reasoning interface boundaries and acceptance tests. Leaky Thoughts retains its **EMNLP 2025** experimental conditions; Trend Micro remains a **March 2025** historical example. Visibility and streaming fields change by endpoint: inspect its documentation and actual response. This entry does not claim access to raw reasoning unavailable from hosted endpoints.
+Checked **2026-12-24** for the raw-trace / summary / hidden-reasoning interface boundaries and acceptance tests. Leaky Thoughts retains its **EMNLP 2025** experimental conditions; Trend Micro remains a **March 2025** historical example. Visibility and streaming fields change by endpoint: inspect its documentation and actual response. This entry does not claim access to raw reasoning unavailable from hosted endpoints.
 :::
 
 ## Further reading and sources

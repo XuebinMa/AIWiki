@@ -3,9 +3,9 @@ title: 工具矩阵
 slug: /tool-matrix
 description: 哪些 AI 编码工具误区是范式级通用的、哪些在工具间防法不同、哪些是某个工具独有——一张索引。
 sidebar_position: 9
-verified_at: 2026-10-29
-source_version: "Official product documentation snapshot 2026-10-29; surface-specific"
-review_after: 2026-11-29
+verified_at: 2026-12-24
+source_version: "Official product documentation snapshot 2026-12-24; surface-specific"
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Configure permissions (Claude Code)", url: "https://code.claude.com/docs/en/permissions" }
@@ -14,8 +14,8 @@ sources:
   - { title: "Codex subagents", url: "https://learn.chatgpt.com/docs/agent-configuration/subagents" }
   - { title: "Gemini CLI Plan Mode", url: "https://geminicli.com/docs/cli/plan-mode/" }
   - { title: "Gemini subagents", url: "https://geminicli.com/docs/core/subagents/" }
-  - { title: "Cursor subagents", url: "https://cursor.com/docs/subagents" }
-  - { title: "Cursor permissions", url: "https://cursor.com/docs/reference/permissions" }
+  - { title: "Grok Build (Cursor) subagents", url: "https://docs.grok.com/build/agents-window/subagents" }
+  - { title: "Grok Build (Cursor) permissions", url: "https://docs.grok.com/build/agents-window/reference/permissions" }
   - { title: "GitHub Copilot coding agent", url: "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent" }
 ---
 
@@ -29,11 +29,11 @@ sources:
 |---|---|---|
 | Claude Code | 指令与执行策略分层；内置沙箱主要覆盖 shell 及子进程 | 文件/网页工具、MCP、hooks、敏感读取与无沙箱重试的范围 |
 | Codex | 有 `/plan` 与原生 subagents；子代理继承父级安全约束 | 具体界面、配置覆盖、网络/文件限制及工作区是否独立 |
-| Gemini CLI | 有 Plan Mode 与原生 subagents | 当前默认模式、策略与子代理工具权限 |
-| Cursor | 有原生 subagents；官方说明 permissions allowlist 不是安全保证 | 编辑器/CLI/云端的运行位置、沙箱与团队策略 |
+| Gemini CLI | 有 Plan Mode 与原生 subagents；2026-06-18 起不再服务个人登录，转向 Antigravity CLI，企业授权与付费 API 密钥仍可用 | 当前默认模式、策略与子代理工具权限 |
+| Grok Build（原 Cursor，2026-11-30 改名） | 有原生 subagents；桌面端读 `.cursorignore`，终端版不读；官方说明 permissions allowlist 不是安全保证 | 编辑器/CLI/云端的运行位置、沙箱与团队策略 |
 | GitHub Copilot | 必须区分补全、IDE agent、云端 coding agent 与 code review | 每个产品形态的指令支持、工具权限、网络和审查范围 |
 
-核查日期：**2026-10-29**。这些是已查机制，不是完整功能表，也不是安全强度排名。默认值与“某功能不存在”最容易过时；没有充分证据时保留未知。
+核查日期：**2026-12-24**。这些是已查机制，不是完整功能表，也不是安全强度排名。默认值与“某功能不存在”最容易过时；没有充分证据时保留未知。
 
 ## 按问题找条目
 
@@ -55,7 +55,7 @@ Claude Code 仍是本书覆盖最深的参照；其他工具按条目中的已�
 
 - Gemini：[信任继承](./00-setup-collaboration/gemini-folder-trust-inheritance.mdx)、[Tracebit RCE](./cases/gemini-cli-tracebit-rce.mdx)。
 - Codex：[配置 RCE](./cases/codex-cli-config-rce.mdx)。
-- Cursor：[ignore 文件边界](./00-setup-collaboration/cursor-ignore-best-effort.mdx)。
+- Grok Build / Cursor：[ignore 文件边界](./00-setup-collaboration/cursor-ignore-best-effort.mdx)。
 - Copilot：[CamoLeak](./cases/github-copilot-camoleak.mdx)。
 
 ## 官方来源
@@ -63,5 +63,5 @@ Claude Code 仍是本书覆盖最深的参照；其他工具按条目中的已�
 - [Claude Code permissions](https://code.claude.com/docs/en/permissions)与[sandboxing](https://code.claude.com/docs/en/sandboxing)。
 - [Codex commands](https://learn.chatgpt.com/docs/developer-commands)与[subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents)。
 - [Gemini Plan Mode](https://geminicli.com/docs/cli/plan-mode/)与[subagents](https://geminicli.com/docs/core/subagents/)。
-- [Cursor subagents](https://cursor.com/docs/subagents)与[permissions](https://cursor.com/docs/reference/permissions)。
+- [Grok Build (Cursor) subagents](https://docs.grok.com/build/agents-window/subagents)与[permissions](https://docs.grok.com/build/agents-window/reference/permissions)。
 - [GitHub Copilot coding agent](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent)。

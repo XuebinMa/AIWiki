@@ -15,16 +15,16 @@ sources:
   - { title: "Model Context Protocol, Security Best Practices（官方规范 2025-06-18：token passthrough 禁止、confused deputy、RFC 8707 资源指示符）", url: "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" }
   - { title: "Model Context Protocol, Authorization（官方规范 2025-06-18：MCP 客户端 MUST 实现 RFC 8707、server MUST NOT 透传收到的 token）", url: "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization" }
   - { title: "Anthropic, Software Directory Policy（官方政策：软件只采集执行功能所必需的上下文数据、即便为日志也不得采集多余对话数据）", url: "https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy" }
-  - { title: "CoSAI / OASIS WS4, Model Context Protocol Security（凭据集中：MCP server 汇聚多服务凭据成高价值目标；跨服务关联违反隔离原则）", url: "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/model-context-protocol-security.md" }
+  - { title: "CoSAI / OASIS WS4, Model Context Protocol Security（凭据集中：MCP server 汇聚多服务凭据成高价值目标；跨服务关联违反隔离原则）", url: "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/whitepapers/model-context-protocol-security.md" }
   - { title: "NSA / CISA, Model Context Protocol (MCP): Security Design Considerations（CSI，May 2026 v1.0）", url: "https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF" }
   - { title: "OWASP MCP Top 10, MCP09:2025 – Shadow MCP Servers（beta 2026：未登记 / 未纳管的影子 MCP server）", url: "https://owasp.org/www-project-mcp-top-10/2025/MCP09-2025%E2%80%93Shadow-MCP-Servers" }
   - { title: "MCP 2026-07-28 specification release (official, 2026-07-28)", url: "https://blog.modelcontextprotocol.io/posts/2026-07-28/" }
   - { title: "MCP Tools (2026-07-28: arguments, metadata, MRTR inputResponses)", url: "https://modelcontextprotocol.io/specification/2026-07-28/server/tools" }
   - { title: "MCP Authorization (2026-07-28: HTTP OAuth scope and issuer binding)", url: "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization" }
   - { title: "MCP TypeScript SDK v2: protocol-version compatibility", url: "https://ts.sdk.modelcontextprotocol.io/v2/protocol-versions" }
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 source_version: "MCP 2026-07-28; historical 2025-06-18 comparison"
-review_after: 2026-11-29
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -61,7 +61,7 @@ flowchart TB
 | 2025-11-25 | 后续一代仍保留初始化 / 协议会话 | 记录双方实际使用的版本、能力与扩展，别按文档日期猜配置 |
 | 2026-07-28 | 无状态核心；MRTR 用 `inputResponses` 重试；目录 / 资源缓存提示 | 状态句柄逐调用鉴权与设置留存期；补充输入继续最小化；缓存按授权范围分隔；header 中的方法 / 工具名也纳入日志最小化 |
 
-新版本还要求校验授权响应的 `iss`，凭据绑定到发行它的授权服务器；DCR 向 CIMD 迁移。**这些是授权加固，不会自动约束 server 的下游凭据或数据留存。** 旧版互操作与弃用是另一回事：Roots / Sampling / Logging 和 legacy HTTP+SSE 有至少十二个月窗口；不要据此宣称既有 stdio server 立即失效。（协议与官方 SDK 文档核验于 2026-10-29。）
+新版本还要求校验授权响应的 `iss`，凭据绑定到发行它的授权服务器；DCR 向 CIMD 迁移。**这些是授权加固，不会自动约束 server 的下游凭据或数据留存。** 旧版互操作与弃用是另一回事：Roots / Sampling / Logging 和 legacy HTTP+SSE 有至少十二个月窗口；不要据此宣称既有 stdio server 立即失效。（协议与官方 SDK 文档核验于 2026-12-24。）
 
 ## 威胁面：过度采集、凭据集中、第三方绕道、影子服务
 
@@ -148,7 +148,7 @@ flowchart TB
 ## 版本说明
 
 :::note 适用版本
-本次于 **2026-10-29** 复核普通工具调用的数据流、MCP **2026-07-28** 发布内容、HTTP 授权适用范围及官方 SDK 的新旧协议兼容说明。2025-06-18 的强制条款按该版保留，不能无条件套到 stdio 或所有历史实现。软件目录政策、CoSAI、NSA/CISA 与 OWASP 的治理例子保留原标注日期；本次没有重新审计各 host 的默认行为或确认事故数量。落地以实际 payload、版本、扩展、合同与部署权限为准。
+本次于 **2026-12-24** 复核普通工具调用的数据流、MCP **2026-07-28** 发布内容、HTTP 授权适用范围及官方 SDK 的新旧协议兼容说明。2025-06-18 的强制条款按该版保留，不能无条件套到 stdio 或所有历史实现。软件目录政策、CoSAI、NSA/CISA 与 OWASP 的治理例子保留原标注日期；本次没有重新审计各 host 的默认行为或确认事故数量。落地以实际 payload、版本、扩展、合同与部署权限为准。
 :::
 
 ## 延伸阅读与出处
@@ -158,7 +158,7 @@ flowchart TB
 - [Model Context Protocol — Security Best Practices（官方规范）](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) —— confused deputy、token passthrough 禁止、RFC 8707 资源指示符；本条「明确同意」「按 server token 绑定」的规范依据。
 - [Model Context Protocol — Authorization（官方规范 2025-06-18）](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization) —— 客户端 MUST 实现 RFC 8707、带 `resource` 参数把 token 绑定到目标 server；server MUST NOT 透传收到的 token。本条 RFC 8707 与 confused deputy 部分的一手出处。
 - [Anthropic — Software Directory Policy（官方政策）](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy) —— 「软件只采集执行其功能所必需的上下文数据、即便为日志也不得采集多余对话数据」；本条最小采集红线的一手出处。
-- [CoSAI / OASIS WS4 — Model Context Protocol Security](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/model-context-protocol-security.md) —— 凭据集中使 server 成高价值目标、跨服务关联违反隔离原则；建议 token exchange 而非透传、用短时效 token。本条「凭据集中」的治理背书。
+- [CoSAI / OASIS WS4 — Model Context Protocol Security](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/whitepapers/model-context-protocol-security.md) —— 凭据集中使 server 成高价值目标、跨服务关联违反隔离原则；建议 token exchange 而非透传、用短时效 token。本条「凭据集中」的治理背书。
 - [NSA / CISA — Model Context Protocol (MCP): Security Design Considerations（CSI，May 2026 v1.0）](https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF) —— 按数据分级对齐工具 / 模型、优先选服务方自托管的 server。本条「第三方托管绕道」「分级最小采集」的政府侧背书。
 - [OWASP MCP Top 10 — MCP09:2025 Shadow MCP Servers（beta 2026）](https://owasp.org/www-project-mcp-top-10/2025/MCP09-2025%E2%80%93Shadow-MCP-Servers) —— 未登记 / 未纳管的影子 MCP server 作为一类风险。本条「影子 server」的框架依据。
 

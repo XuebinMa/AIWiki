@@ -11,9 +11,9 @@ severity: Medium
 maturity: Research
 evidence: Official docs
 tags: [fine-tuning-as-a-service, fine-tuning data, alignment erosion, data retention, vendor boundary, Privacy Engineer, Compliance Engineer, ML Engineer]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["Tunable models screening or retention terms change", "Privacy-refusal or data-extraction attacks change"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "Qi et al. fine-tuning safety manuscript", url: "https://arxiv.org/abs/2310.03693" }
   - { title: "OpenAI SFT guide", url: "https://developers.openai.com/api/docs/guides/supervised-fine-tuning" }
@@ -64,7 +64,7 @@ Minimize uploaded data, pin account/endpoint/model/region, and check retention, 
 ## Real cases / checked product boundaries
 
 - **Qi et al. (ICLR 2024)**: ten adversarial examples for under $0.20 concerns GPT-3.5 Turbo’s API then; benign-data safety regression was also observed. This historical safety study motivates, but does not demonstrate, a privacy-refusal regression.
-- **Current OpenAI SFT docs**: describe training-input and output-model safety screening/thresholds, not individual privacy proofs. Check retention through current data controls and resource configuration.
+- **OpenAI self-serve fine-tuning has ended**: the fine-tuning API and dashboard shut down on **2026-12-15**. Existing fine-tuned models still serve inference until their base models shut down (the docs give 2027-01-14 for the gpt-4.1 family). A closed service does not mean training files, checkpoints, and derived models are gone. List each one and confirm deletion while you can still manage the account. The docs also say existing checkpoint permissions are unchanged, and revoking them takes an organization owner contacting support.
 - **Claude API retention page**: not a general FTaaS contract; feature/model/organization conditions do not establish a hypothetical tuning product’s availability. The old blanket seven-day claim is removed.
 - **Current Google governance/ZDR page**: training restrictions and retention have a specific service scope, not zero retention for every tuning asset.
 
@@ -79,7 +79,7 @@ Absence of a top-venue paper does not establish absence of risk or forbid threat
 ## Version notes
 
 :::note Applicable versions
-Checked Qi’s manuscript and current OpenAI/Claude/Google pages on 2026-10-29. OpenReview was verification-blocked; the author manuscript supports the mechanism. Actual accounts, all tuning contracts, and original experiments were not inspected/rerun. Review by 2026-12-29, earlier for availability, screening/retention terms, or privacy attacks.
+Checked Qi’s manuscript and current OpenAI/Claude/Google pages on 2026-12-24. OpenReview was verification-blocked; the author manuscript supports the mechanism. Actual accounts, all tuning contracts, and original experiments were not inspected/rerun. Review by 2027-02-24, earlier for availability, screening/retention terms, or privacy attacks.
 :::
 
 ## Further reading and sources

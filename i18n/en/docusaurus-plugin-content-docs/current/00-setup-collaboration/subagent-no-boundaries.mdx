@@ -9,8 +9,8 @@ severity: High
 applies_to: "All coding agents"
 evidence: Official docs
 tags: [subagent, multi-agent collaboration, responsibility boundaries, shared contract, architect, engineer, Cursor, Codex CLI, Gemini CLI]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Claude Code subagents", url: "https://code.claude.com/docs/en/sub-agents" }
@@ -18,7 +18,7 @@ sources:
   - { title: "Codex subagents", url: "https://learn.chatgpt.com/docs/agent-configuration/subagents" }
   - { title: "Gemini CLI subagents", url: "https://geminicli.com/docs/core/subagents/" }
   - { title: "Git worktree", url: "https://git-scm.com/docs/git-worktree" }
-  - { title: "Cursor subagents", url: "https://cursor.com/docs/subagents" }
+  - { title: "Grok Build (Cursor) subagents", url: "https://docs.grok.com/build/agents-window/subagents" }
 ---
 
 import PitfallMeta from '@site/src/components/PitfallMeta';
@@ -77,11 +77,11 @@ Independent read-only research does not need multiple checkouts. Sequential work
 
 ## Tool differences
 
-As of 2026-10-29, Claude Code, Codex, and Gemini CLI all document native subagents, and Cursor also has related capabilities. Check messaging, inherited context, permissions, and workspace isolation separately. Codex subagents inherit parent safety constraints; naming one “reviewer” does not create a read-only sandbox.
+As of 2026-12-24, Claude Code, Codex, and Gemini CLI all document native subagents, and Cursor also has related capabilities. Check messaging, inherited context, permissions, and workspace isolation separately. Codex subagents inherit parent safety constraints; naming one “reviewer” does not create a read-only sandbox.
 
 ## Version notes
 
-:::note Verified 2026-10-29
+:::note Verified 2026-12-24
 Native delegation, team messaging, and separate workspaces are distinct capabilities. Check the actual product surface. This entry recommends contracts and concurrency boundaries without claiming every agent is unable to communicate or every parallel task must conflict.
 :::
 

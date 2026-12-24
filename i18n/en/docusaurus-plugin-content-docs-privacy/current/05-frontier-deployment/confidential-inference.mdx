@@ -11,9 +11,9 @@ severity: Medium
 maturity: Production
 evidence: Official docs
 tags: [confidential inference, confidential computing, remote attestation, verifiable transparency, TEE, Privacy Engineer, Security Engineer, ML Engineer]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["Hardware or product availability changes", "Workload attestation or key-release policies change"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "Apple PCC design", url: "https://security.apple.com/blog/private-cloud-compute/" }
   - { title: "NVIDIA Dev threat model", url: "https://docs.nvidia.com/confidential-computing/virtual-machines/threat-model" }
@@ -65,7 +65,7 @@ Separate host operator, tenant application, chip vendor, and end user. Confident
 
 - **Apple PCC**: its 2024 design ties device checks to approved software releases and public transparency, within that architecture.
 - **NVIDIA 2026-09-22**: production-inference guidance describes TensorRT-LLM adaptations for movement, tuning, and multiple GPUs, not just one added signature check.
-- **Google 2026-10-21**: Confidential G4 (RTX PRO 6000 Blackwell Server) is GA; Confidential Space support in the same post is rolling out in coming weeks, not all GA that day.
+- **Google 2026-10-21**: Confidential G4 (RTX PRO 6000 Blackwell Server) is GA; Confidential Space support in the same post is rolling out in coming weeks, not all GA that day. As of 2026-12-24 we found no announcement that this support has reached GA; check current documentation before relying on it.
 - **HE/MPC**: different trust and computational costs; evaluate LLM feasibility by scheme/workload benchmarks rather than declare all fully private inference impossible.
 
 ## Residual risk and trade-offs
@@ -79,7 +79,7 @@ Availability, side channels, tenant bugs, output inference, and supply-chain upd
 ## Version notes
 
 :::note Applicable versions
-Checked PCC, NVIDIA Dev threat model/production integration, and the G4 GA announcement on 2026-10-29. Dev docs are not guarantees for every release; actual regional supply was not checked. Review by 2026-12-29, earlier for hardware/drivers, attestation/key policy, product eligibility, or security advisories.
+Checked PCC, NVIDIA Dev threat model/production integration, and the G4 GA announcement on 2026-12-24. Dev docs are not guarantees for every release; actual regional supply was not checked. Review by 2027-02-24, earlier for hardware/drivers, attestation/key policy, product eligibility, or security advisories.
 :::
 
 ## Further reading and sources

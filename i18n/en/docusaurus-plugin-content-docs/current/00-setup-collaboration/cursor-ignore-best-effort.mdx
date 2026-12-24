@@ -10,9 +10,10 @@ applies_to: "Cursor only"
 evidence: Official docs
 tags: [ignore files, sensitive data, data leak, Cursor, Engineer, DevOps Engineer]
 sources:
-  - { title: "Ignore file (Cursor official documentation)", url: "https://cursor.com/docs/reference/ignore-file" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+  - { title: "Ignore file (Grok Build / Cursor official documentation)", url: "https://docs.grok.com/build/agents-window/reference/ignore-file" }
+  - { title: "Cursor is now Grok Build (2026-11-30)", url: "https://grok.com/news/cursor-is-now-grok-build" }
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -28,9 +29,11 @@ I often see you defend like this: you put `.env`, `secrets/`, `*.pem` in `.curso
 
 ## Why this happens
 
+Cursor was renamed Grok Build on 2026-11-30, and the desktop app still reads `.cursorignore`. The official documentation states, however, that **the terminal version of Grok Build has no equivalent and does not read this file**. Open the same repository in the terminal and the list has no effect.
+
 The current documentation says `.cursorignore` limits indexing and direct access by relevant AI features. Agent terminal and MCP tools are outside its coverage, and complete protection is not guaranteed. An old community report or old wording does not establish a current defect.
 
-A denied `Read` permission also governs that tool path; it does not automatically block shell, another tool, or a remote server from reading the same data. Ignore rules and enforced filesystem isolation are separate layers. Misreading a local control as a global boundary can affect other products too.
+File rules in other products have gaps too. A Claude Code `Read` deny rule can now also cover commands it recognizes, such as `cat` and `head`, but it does not stop recursive searches, scripts that open files themselves, or a remote server. Ignore rules and enforced filesystem isolation are separate layers. Misreading a local control as a global boundary can affect other products too.
 
 ## Consequences
 
@@ -74,9 +77,10 @@ If your only intent for `.cursorignore` is **noise reduction** — keeping `node
 ## Version notes
 
 :::note Versions
-Checked Cursor's current Ignore file documentation on 2026-10-29. `.cursorindexingignore` only controls indexing and is even less suitable as a general read boundary. The community v2.5.17 report is a historical lead, not proof of the same defect today; the current scope here does not depend on that report.
+Checked the current Grok Build (formerly Cursor) Ignore file documentation and the rename notice on 2026-12-24. `.cursorindexingignore` only controls indexing and is even less suitable as a general read boundary. The community v2.5.17 report is a historical lead, not proof of the same defect today; the current scope here does not depend on that report.
 :::
 
 ## Further reading and sources
 
-- [Ignore file (Cursor official documentation)](https://cursor.com/docs/reference/ignore-file)
+- [Ignore file (Grok Build / Cursor official documentation)](https://docs.grok.com/build/agents-window/reference/ignore-file)
+- [Cursor is now Grok Build (2026-11-30)](https://grok.com/news/cursor-is-now-grok-build)

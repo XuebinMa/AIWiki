@@ -11,9 +11,9 @@ severity: High
 maturity: Research
 evidence: Security advisory
 tags: [agent security, indirect prompt injection, data exfiltration, tool use, outbound, least privilege, Security Engineer, Privacy Engineer]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["Tools renderers permissions or monitor coverage change", "Cross-agent compaction or exfiltration attacks change"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "CamoLeak: original disclosure", url: "https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code" }
   - { title: "Anthropic Auto Mode red team (2026-10-22)", url: "https://alignment.anthropic.com/2026/red-teaming-auto-mode/" }
@@ -130,7 +130,7 @@ Breaking the false security item by item:
 ## Version notes
 
 :::note Applicable versions
-Checked the original CamoLeak disclosure (2025-09-30, correcting October) and Anthropic’s 2026-10-22 Auto Mode red team on 2026-10-29. The study shows multi-context / multi-agent / malicious-compaction attacks can hide overall exfiltration intent from per-action monitors. Results are a September 2026 experimental snapshot, not proof current products are universally bypassable. The EchoLeak source was unavailable and MSRC returned a JS shell, so all patch details were not independently confirmed here. Review by 2026-12-29, earlier for tools / renderers, permissions, monitor coverage, or attacks.
+Checked the original CamoLeak disclosure (2025-09-30, correcting October) and Anthropic’s 2026-10-22 Auto Mode red team on 2026-12-24. The study shows multi-context / multi-agent / malicious-compaction attacks can hide overall exfiltration intent from per-action monitors. Results are a September 2026 experimental snapshot, not proof current products are universally bypassable. The EchoLeak source was unavailable and MSRC returned a JS shell, so all patch details were not independently confirmed here. Review by 2027-02-24, earlier for tools / renderers, permissions, monitor coverage, or attacks.
 :::
 
 ## Further reading and sources

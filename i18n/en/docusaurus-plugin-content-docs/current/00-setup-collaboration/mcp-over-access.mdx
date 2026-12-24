@@ -16,8 +16,8 @@ sources:
   - { title: "MCP (OpenAI)", url: "https://developers.openai.com/codex/mcp" }
   - { title: "Managed configuration (OpenAI)", url: "https://learn.chatgpt.com/docs/enterprise/managed-configuration" }
   - { title: "MCPoison research (Check Point)", url: "https://research.checkpoint.com/2025/cursor-vulnerability-mcpoison/" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [mcp_specification_change, permission_or_runtime_change]
 ---
 
@@ -122,16 +122,16 @@ A synthetic note contains instruction-like text. This example only verifies its 
 
 **Gemini CLI** currently documents environment filtering, explicit `env` forwarding, and a confirmation bypass through `trust: true`. Filtering is not secret isolation; explicit configuration can still expose data. The docs also warn that underscores in server names can break policy parsing. Prefer hyphens and test effective rules.
 
-**Codex** currently stores MCP in `config.toml`, with project `.codex/config.toml` loaded only for trusted projects. Use current documentation for environment forwarding, enabled tools, and authentication rather than an unverified `approval_mode` field. The command network proxy does not cover all MCP traffic.
+**Codex** currently stores MCP in `config.toml`, with project `.codex/config.toml` loaded only for trusted projects. Current documentation lists `default_tools_approval_mode` per server and `tools.<tool>.approval_mode` per tool. The former accepts `auto`, `prompt`, `writes`, and `approve`. The `writes` mode asks only about tools not marked read-only, and the server itself declares that mark. The command network proxy does not cover all MCP traffic.
 
-**Cursor** MCPoison was a historical Check Point disclosure: the tested implementation bound trust to a configuration key and did not reconfirm command changes. The report says 1.3 introduced reconfirmation, not that current releases remain exploitable.
+**Cursor** (now Grok Build) MCPoison was a historical Check Point disclosure: the tested implementation bound trust to a configuration key and did not reconfirm command changes. The report says 1.3 introduced reconfirmation, not that current releases remain exploitable.
 
 **Copilot** MCP behavior depends on client and cloud environment. Specify tools, authentication, and credentials, and separately verify server networking and write access. Old OAuth or read-only-default statements should not be generalized to every current surface.
 
 ## Version notes
 
 :::note Scope
-Checked protocol guidance, client documentation, and historical disclosure on 2026-10-29. Excessive agency is a design risk, not proof that every injection succeeds against every model. Reassess protocol, server, permissions, authentication, or execution-location changes.
+Checked protocol guidance, client documentation, and historical disclosure on 2026-12-24. Excessive agency is a design risk, not proof that every injection succeeds against every model. Reassess protocol, server, permissions, authentication, or execution-location changes.
 :::
 
 ## Further reading and sources

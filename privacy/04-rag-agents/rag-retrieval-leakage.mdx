@@ -11,9 +11,9 @@ severity: 高
 maturity: 试验
 evidence: 官方文档
 tags: [RAG, 多租户, 向量库, 嵌入反演, 跨会话记忆, 隐私工程师, 安全工程师, ML 工程师]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["ACL 租户 API 或 RLS 角色变化", "重排日志缓存或产品资格变化"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "Azure 向量过滤执行模式", url: "https://learn.microsoft.com/en-us/azure/search/vector-search-filters" }
   - { title: "Pinecone Docs, Implement multitenancy（官方文档：按 namespace 做租户隔离，metadata 过滤为共享、不构成隔离）", url: "https://docs.pinecone.io/guides/index-data/implement-multitenancy" }
@@ -83,7 +83,7 @@ flowchart TB
 
 ## 真实案例与产品范围
 
-各服务官方文档给出了可部署原语，但本条不认证每个账户已正确配置。Azure security-filter 模式是基于字符串的查询过滤，不自行认证该 principal；原生 ACL 与数据源/API 资格另核。PostgreSQL 当前稳定文档为 18，19 仍为 RC，不以「current」URL 推断部署版。
+各服务官方文档给出了可部署原语，但本条不认证每个账户已正确配置。Azure security-filter 模式是基于字符串的查询过滤，不自行认证该 principal；原生 ACL 与数据源/API 资格另核。PostgreSQL 19 已于 2026-11-19 发布，「current」文档现指向 19，不以「current」URL 推断部署版。
 
 2023 年 OpenAI 缓存事故是相邻状态隔离故障，**不是向量 RAG 泄露实证**。官方称特定 9 小时活跃 Plus 订户中约 1.2% 的付款信息可能受影响，不等于该群体数据全部实际被他人看到；本例只说明共享状态也必须授权与核归属。
 
@@ -94,7 +94,7 @@ flowchart TB
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 核对 Pinecone/Weaviate/Qdrant、Azure security/vector filter、PostgreSQL RLS 与嵌入研究。没有访问具体账户验证实际权限，native ACL 的来源/API 与预览状态也须部署时核。2026-12-29 前，或身份、ACL/租户 API、RLS 角色、重排/日志/缓存和产品资格变化时复核。
+2026-12-24 核对 Pinecone/Weaviate/Qdrant、Azure security/vector filter、PostgreSQL RLS 与嵌入研究。没有访问具体账户验证实际权限，native ACL 的来源/API 与预览状态也须部署时核。2027-02-24 前，或身份、ACL/租户 API、RLS 角色、重排/日志/缓存和产品资格变化时复核。
 :::
 
 ## 延伸阅读与出处

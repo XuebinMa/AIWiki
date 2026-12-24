@@ -11,9 +11,9 @@ severity: Medium
 maturity: Production
 evidence: Official docs
 tags: [data boundary, data retention, zero data retention, subprocessors, compliance, Privacy Engineer, Compliance Engineer, Security Engineer]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["Contracts account authorization or model eligibility change", "Endpoints caches or third-party retention policies change"]
-review_after: 2026-11-29
+review_after: 2027-01-24
 sources:
   - { title: "OpenAI, Data controls in the OpenAI platform (official: API not used for training by default, abuse-log retention, ZDR)", url: "https://developers.openai.com/api/docs/guides/your-data" }
   - { title: "Anthropic, API and data retention (official: commercial terms not used for training, log retention, ZDR)", url: "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention" }
@@ -92,17 +92,17 @@ This checklist is the seed of the toolkit's [LLM vendor data-boundary checklist]
 ## A real case / current vendor state (stamped 2026-06; verify current terms before deploying)
 
 :::caution The following are point-in-time vendor terms, **broken out by endpoint / feature / model and subject to change** — verify the latest official docs and your contract before citing
-The table below is stamped 2026-06 and only illustrates "verify the boundary cell by cell"; it is not a basis for deployment:
+The table below was last checked on 2026-12-24 and only illustrates "verify the boundary cell by cell"; it is not a basis for deployment:
 
 | Vendor | Scope | Trained on by default | Default retention | ZDR / exceptions |
 |---|---|---|---|---|
 | OpenAI | Check account / project, endpoint, model, and feature | Not used for training by default unless shared | Separate abuse logs, application state, caches, and files | ZDR / MAM / other retention controls have eligibility and exceptions; encrypted GPU KV cache can persist as application state up to 24 hours, and remote MCP follows third-party policies |
-| Anthropic | API (commercial terms) | No (not used for training without your express permission) | **conversation content (your inputs and Claude's outputs) is not retained by default**; features that must store use the shortest practical TTL; **certain models (Covered Models) require 30-day retention** | ZDR covers the Messages and Token Counting APIs; **not** Console / Workbench, consumer products, Teams / Enterprise interfaces, or Managed Agents; data may be kept up to 2 years for violations or where required by law |
+| Anthropic | API (commercial terms) | No (not used for training without your express permission) | **conversation content (your inputs and Claude's outputs) is not retained by default**; features that must store use the shortest practical TTL; **certain models (Covered Models, now including Claude Opus 5.6 and the Fable 5 and Mythos 5 lines) require 30-day retention unless the organization qualifies for zero retention** | Zero retention now comes in two forms: the original Legacy ZDR and Enterprise Frontier Safeguards (EFS ZDR), which is in beta. Check each model separately. Legacy ZDR covers the Messages and Token Counting APIs and Claude Code used with commercial API keys; **not** Console / Workbench, consumer products, Teams / Enterprise interfaces, or Managed Agents; data may be kept up to 2 years for violations or where required by law |
 
 - **Verify cell by cell — don't stretch one cell across the platform.** At the same vendor, retention and ZDR eligibility can differ widely by API / feature / model (e.g. Anthropic's Batch ~29 days, code-execution containers up to 30 days, Files until explicitly deleted). Treating "one cell" as the whole boundary is exactly the false security this entry breaks.
 - **"Deletion" can be overridden by law.** In its litigation with The New York Times, OpenAI was at one point ordered by a court to **preserve** data it would otherwise delete — a legal hold sits above any retention promise, and "deleted at expiry" is not absolute.
 
-(Stamped 2026-06: the Anthropic row is verified against its official *API and data retention* page; the OpenAI row is per its *Data controls in the OpenAI platform* page — verify the current official docs and your contract before deploying.)
+(Last checked 2026-12-24: the Anthropic row is verified against its official *API and data retention* page; the OpenAI row is per its *Data controls in the OpenAI platform* page — verify the current official docs and your contract before deploying.)
 :::
 
 They confirm the same thing: **a data boundary is a set of terms that are checkable, changeable, and subject to outside law — not a line that says "we take privacy seriously."**
@@ -134,7 +134,7 @@ Calling out each false security:
 ## Version notes
 
 :::note Applicable versions
-Checked current OpenAI data controls and Claude API retention documentation on 2026-10-29. ZDR combines account / organization, model, and feature eligibility; it does not make an entire platform stateless. Claude’s Yes (qualified) can retain bounded technical artifacts briefly, and using a No feature steps outside ZDR for that data. Review by 2026-11-29, earlier for contract, account authorization, endpoint / cache, or third-party policy changes.
+Checked current OpenAI data controls and Claude API retention documentation on 2026-12-24. ZDR combines account / organization, model, and feature eligibility; it does not make an entire platform stateless. Claude’s Yes (qualified) can retain bounded technical artifacts briefly, and using a No feature steps outside ZDR for that data. Review by 2027-01-24, earlier for contract, account authorization, endpoint / cache, or third-party policy changes.
 :::
 
 ## Further reading and sources

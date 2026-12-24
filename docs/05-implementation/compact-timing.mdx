@@ -9,8 +9,8 @@ severity: 中
 applies_to: "支持上下文压缩的编码工具"
 evidence: 官方文档
 tags: [上下文管理, 上下文压缩, 会话, 工程师, Gemini CLI, Codex CLI, Cursor]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Explore the context window (Claude Code)", url: "https://code.claude.com/docs/en/context-window" }
@@ -73,11 +73,11 @@ import PitfallMeta from '@site/src/components/PitfallMeta';
 
 ## 工具差异
 
-截至 2026-10-29：Claude Code、Codex、Gemini CLI 和 Cursor 的手动入口、自动触发、摘要表示与恢复机制不同。不要把某个 API 的加密压缩表示概括为所有 CLI 的固定实现；检查实际版本恢复了哪些材料，以及哪些只能重新读取。
+截至 2026-12-24：Claude Code、Codex、Gemini CLI 和 Cursor 的手动入口、自动触发、摘要表示与恢复机制不同。不要把某个 API 的加密压缩表示概括为所有 CLI 的固定实现；检查实际版本恢复了哪些材料，以及哪些只能重新读取。
 
 ## 版本说明
 
-:::note 2026-10-29 核查
+:::note 2026-12-24 核查
 压缩可能丢细节，恢复机制也会演进。这里的目标是可恢复与可核查，不断言手动越早压缩越好，或压缩必然使质量不可恢复。
 :::
 

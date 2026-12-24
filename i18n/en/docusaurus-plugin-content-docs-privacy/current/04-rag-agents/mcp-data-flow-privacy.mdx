@@ -15,16 +15,16 @@ sources:
   - { title: "Model Context Protocol, Security Best Practices (official spec 2025-06-18: token passthrough prohibited, confused deputy, RFC 8707 resource indicators)", url: "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" }
   - { title: "Model Context Protocol, Authorization (official spec 2025-06-18: clients MUST implement RFC 8707; servers MUST NOT pass through the received token)", url: "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization" }
   - { title: "Anthropic, Software Directory Policy (official policy: software must only collect context data necessary to perform its function, and must not collect extraneous conversation data even for logging)", url: "https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy" }
-  - { title: "CoSAI / OASIS WS4, Model Context Protocol Security (credential concentration: MCP servers accumulate multiple service credentials into high-value targets; cross-service correlation violates segregation)", url: "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/model-context-protocol-security.md" }
+  - { title: "CoSAI / OASIS WS4, Model Context Protocol Security (credential concentration: MCP servers accumulate multiple service credentials into high-value targets; cross-service correlation violates segregation)", url: "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/whitepapers/model-context-protocol-security.md" }
   - { title: "NSA / CISA, Model Context Protocol (MCP): Security Design Considerations (CSI, May 2026 v1.0)", url: "https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF" }
   - { title: "OWASP MCP Top 10, MCP09:2025 – Shadow MCP Servers (beta 2026: unregistered / ungoverned MCP servers)", url: "https://owasp.org/www-project-mcp-top-10/2025/MCP09-2025%E2%80%93Shadow-MCP-Servers" }
   - { title: "MCP 2026-07-28 specification release (official, 2026-07-28)", url: "https://blog.modelcontextprotocol.io/posts/2026-07-28/" }
   - { title: "MCP Tools (2026-07-28: arguments, metadata, MRTR inputResponses)", url: "https://modelcontextprotocol.io/specification/2026-07-28/server/tools" }
   - { title: "MCP Authorization (2026-07-28: HTTP OAuth scope and issuer binding)", url: "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization" }
   - { title: "MCP TypeScript SDK v2: protocol-version compatibility", url: "https://ts.sdk.modelcontextprotocol.io/v2/protocol-versions" }
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 source_version: "MCP 2026-07-28; historical 2025-06-18 comparison"
-review_after: 2026-11-29
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -61,7 +61,7 @@ flowchart TB
 | 2025-11-25 | A later generation retaining initialization / protocol sessions | Record the actual version, capabilities, and extensions used by both peers |
 | 2026-07-28 | Stateless core; MRTR retries with `inputResponses`; catalog / resource cache hints | Authorize handles per call and limit retention; minimize follow-up inputs; partition caches by authorization; minimize method / tool names in routing logs |
 
-The new release also adds authorization-response issuer validation, binds credentials to their issuing authorization server, and moves from DCR toward CIMD. **This does not constrain a server’s downstream credentials or retention.** Compatibility is separate: Roots / Sampling / Logging and legacy HTTP+SSE have at least a twelve-month deprecation window; existing stdio servers are not thereby immediately invalid. (Protocol / SDK docs checked 2026-10-29.)
+The new release also adds authorization-response issuer validation, binds credentials to their issuing authorization server, and moves from DCR toward CIMD. **This does not constrain a server’s downstream credentials or retention.** Compatibility is separate: Roots / Sampling / Logging and legacy HTTP+SSE have at least a twelve-month deprecation window; existing stdio servers are not thereby immediately invalid. (Protocol / SDK docs checked 2026-12-24.)
 
 ## Threat surface: over-collection, credential concentration, third-party detour, shadow servers
 
@@ -155,7 +155,7 @@ Puncturing false security, point by point:
 ## Version notes
 
 :::note Applicable versions
-This revision checks ordinary tool-call data flows, the MCP **2026-07-28** release, the scope of HTTP authorization, and official SDK compatibility documentation as of **2026-10-29**. Requirements cited from 2025-06-18 retain that version’s scope and cannot be applied unconditionally to stdio or every historical implementation. Vendor-policy, CoSAI, NSA/CISA, and OWASP examples keep their original timestamps; host defaults and incident counts were not re-audited. Deployment decisions must use actual payloads, versions, extensions, contracts, and permissions.
+This revision checks ordinary tool-call data flows, the MCP **2026-07-28** release, the scope of HTTP authorization, and official SDK compatibility documentation as of **2026-12-24**. Requirements cited from 2025-06-18 retain that version’s scope and cannot be applied unconditionally to stdio or every historical implementation. Vendor-policy, CoSAI, NSA/CISA, and OWASP examples keep their original timestamps; host defaults and incident counts were not re-audited. Deployment decisions must use actual payloads, versions, extensions, contracts, and permissions.
 :::
 
 ## Further reading and sources
@@ -165,7 +165,7 @@ Primary: official docs (the MCP spec's consent / authorization mandatory items, 
 - [Model Context Protocol — Security Best Practices (official spec)](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) — confused deputy, token passthrough prohibited, RFC 8707 resource indicators; the spec basis for this entry's "explicit consent" and "per-server token binding."
 - [Model Context Protocol — Authorization (official spec 2025-06-18)](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization) — clients MUST implement RFC 8707 and send the `resource` parameter to bind tokens to the target server; servers MUST NOT pass through the received token. The primary source for this entry's RFC 8707 and confused-deputy parts.
 - [Anthropic — Software Directory Policy (official policy)](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy) — "software must only collect data from the user's context necessary to perform their function, and must not collect extraneous conversation data even for logging"; the primary source for this entry's least-collection red line.
-- [CoSAI / OASIS WS4 — Model Context Protocol Security](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/model-context-protocol-security.md) — credential concentration makes servers high-value targets, and cross-service correlation violates segregation; advises token exchange rather than passthrough, and short-lived tokens. The governance backing for this entry's "credential concentration."
+- [CoSAI / OASIS WS4 — Model Context Protocol Security](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/whitepapers/model-context-protocol-security.md) — credential concentration makes servers high-value targets, and cross-service correlation violates segregation; advises token exchange rather than passthrough, and short-lived tokens. The governance backing for this entry's "credential concentration."
 - [NSA / CISA — Model Context Protocol (MCP): Security Design Considerations (CSI, May 2026 v1.0)](https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF) — align tools / models with data classification; prefer servers self-hosted by the service provider. The government-side backing for this entry's "third-party-hosted detour" and "classified least collection."
 - [OWASP MCP Top 10 — MCP09:2025 Shadow MCP Servers (beta 2026)](https://owasp.org/www-project-mcp-top-10/2025/MCP09-2025%E2%80%93Shadow-MCP-Servers) — unregistered / ungoverned shadow MCP servers as a risk class. The framework basis for this entry's "shadow servers."
 

@@ -223,7 +223,7 @@ Claude Code · Cursor · GitHub Copilot · Codex CLI · Gemini CLI · CLAUDE.md 
 | 中文 | English | 备注 |
 |------|---------|------|
 | Claude Code | Claude Code | 当前覆盖最深 |
-| Cursor | Cursor | IDE 内 agent / Composer |
+| Cursor（现名 Grok Build） | Cursor (now Grok Build) | 2026-11-30 改名；标签沿用 Cursor，正文首次出现时注明现名 |
 | GitHub Copilot | GitHub Copilot | 补全 / chat / agent 模式 |
 | Codex CLI | Codex CLI | OpenAI 终端 agent |
 | Gemini CLI | Gemini CLI | Google 开源终端 agent（首个试点第 2 工具） |

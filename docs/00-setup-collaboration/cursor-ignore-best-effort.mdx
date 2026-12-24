@@ -10,9 +10,10 @@ applies_to: "Cursor 特有"
 evidence: 官方文档
 tags: [忽略文件, 敏感数据, 数据泄露, Cursor, 工程师, 运维工程师]
 sources:
-  - { title: "Ignore file (Cursor official documentation)", url: "https://cursor.com/docs/reference/ignore-file" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+  - { title: "Ignore file (Grok Build / Cursor official documentation)", url: "https://docs.grok.com/build/agents-window/reference/ignore-file" }
+  - { title: "Cursor is now Grok Build (2026-11-30)", url: "https://grok.com/news/cursor-is-now-grok-build" }
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -28,9 +29,11 @@ import PitfallMeta from '@site/src/components/PitfallMeta';
 
 ## 为什么会这样
 
+Cursor 已在 2026-11-30 改名为 Grok Build，桌面端仍读取 `.cursorignore`；但官方文档写明，**终端版 Grok Build 没有对应功能，也不读取这个文件**。同一个仓库换到终端里打开，这份名单就不起作用了。
+
 当前官方文档说明 `.cursorignore` 限制索引及相关 AI 功能的直接访问，但 agent 的终端和 MCP 工具不在覆盖范围。官方也提醒不能保证完全保护；不要把旧版社区报告或旧措辞当成当前已证实的缺陷。
 
-`Read` 权限拒绝规则也只约束对应工具路径，不能自动阻止 shell、其他工具或远程 server 读取同一数据。忽略文件与强制文件系统隔离是不同层；其他产品也可能发生把局部规则当全局屏障的误判。
+别家的文件规则也有缺口。Claude Code 的 `Read` 拒绝规则现在也能覆盖它认得出的 `cat`、`head` 等命令，但挡不住递归搜索、自己打开文件的脚本，或远程 server。忽略文件与强制文件系统隔离是不同层；其他产品也可能发生把局部规则当全局屏障的误判。
 
 ## 后果
 
@@ -74,9 +77,10 @@ dist/
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 核对 Cursor 当前 Ignore file 文档。`.cursorindexingignore` 只控制索引，更不能当作全部读取隔离。社区 v2.5.17 报告是历史线索，不证明当前版本仍有同一缺陷；此处不依赖它来判断当前覆盖范围。
+2026-12-24 核对 Grok Build（原 Cursor）当前 Ignore file 文档与改名公告。`.cursorindexingignore` 只控制索引，更不能当作全部读取隔离。社区 v2.5.17 报告是历史线索，不证明当前版本仍有同一缺陷；此处不依赖它来判断当前覆盖范围。
 :::
 
 ## 延伸阅读与出处
 
-- [Ignore file (Cursor official documentation)](https://cursor.com/docs/reference/ignore-file)
+- [Ignore file (Grok Build / Cursor official documentation)](https://docs.grok.com/build/agents-window/reference/ignore-file)
+- [Cursor is now Grok Build (2026-11-30)](https://grok.com/news/cursor-is-now-grok-build)

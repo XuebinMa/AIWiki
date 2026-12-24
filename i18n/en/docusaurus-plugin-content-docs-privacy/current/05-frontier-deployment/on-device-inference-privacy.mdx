@@ -11,9 +11,9 @@ severity: Medium
 maturity: Production
 evidence: Official docs
 tags: [on-device inference, on-device, confidential inference, inference routing, Gemini Nano, Apple Intelligence, Privacy Engineer, Security Engineer, ML Engineer]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["OS AICore or local models change", "Cloud routing telemetry or outbound channels change"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "Apple Machine Learning Research, Introducing Apple's On-Device and Server Foundation Models (official: ~3B-parameter on-device model + a larger server model via Private Cloud Compute; a request is first analyzed for on-device handling and only falls back to PCC when more compute is needed)", url: "https://machinelearning.apple.com/research/introducing-apple-foundation-models" }
   - { title: "Apple Machine Learning Research, Introducing the Third Generation of Apple's Foundation Models (official: AFM 3 Core on-device 3B / AFM 3 Cloud via PCC; a five-model family spanning on-device to server)", url: "https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models" }
@@ -129,7 +129,7 @@ Naming the false security one by one:
 ## Version notes
 
 :::note Applicable versions
-Checked Apple’s third-generation models and current Gemini Nano documentation on 2026-10-29, retaining the on-device / fallback boundary. Network observations are finite evidence; inspect local malware, diagnostics, and delayed synchronization separately. Gemini Nano / AICore policies do not establish that the whole host app never networks. Review by 2026-12-29, earlier for OS / AICore, local model, cloud routing, telemetry, or outbound-channel changes.
+Checked Apple’s third-generation models and current Gemini Nano documentation on 2026-12-24, retaining the on-device / fallback boundary. Network observations are finite evidence; inspect local malware, diagnostics, and delayed synchronization separately. Gemini Nano / AICore policies do not establish that the whole host app never networks. Review by 2027-02-24, earlier for OS / AICore, local model, cloud routing, telemetry, or outbound-channel changes.
 :::
 
 ## Further reading and sources

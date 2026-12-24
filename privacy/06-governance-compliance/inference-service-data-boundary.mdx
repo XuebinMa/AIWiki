@@ -11,9 +11,9 @@ severity: 中
 maturity: 生产
 evidence: 官方文档
 tags: [数据边界, 数据保留, 零数据保留, 子处理方, 合规, 隐私工程师, 合规工程师, 安全工程师]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["合同账户授权或模型资格变化", "端点缓存或第三方留存政策变化"]
-review_after: 2026-11-29
+review_after: 2027-01-24
 sources:
   - { title: "OpenAI, Data controls in the OpenAI platform（官方：API 默认不用于训练、滥用日志保留期、ZDR）", url: "https://developers.openai.com/api/docs/guides/your-data" }
   - { title: "Anthropic, API and data retention（官方：商用条款不用于训练、日志保留期、ZDR）", url: "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention" }
@@ -87,17 +87,17 @@ flowchart TB
 ## 真实案例 / 厂商现状（打戳 2026-06，落地前核当下条款）
 
 :::caution 以下为特定时点的厂商条款，**按端点 / 功能 / 模型细分、且会变**——引用前务必核对最新官方文档与你的合同
-下表打戳 2026-06，仅示例「边界要逐格核」、不构成落地依据：
+下表最近核对 2026-12-24，仅示例「边界要逐格核」、不构成落地依据：
 
 | 厂商 | 范围 | 默认用于训练 | 默认保留 | ZDR / 例外 |
 |---|---|---|---|---|
 | OpenAI | 按账户 / 项目、端点、模型与功能核 | 默认不用于训练，除非主动共享 | 滥用日志、application state、缓存与文件分开核 | ZDR / MAM / 其他保留控制各有资格和例外；GPU 加密 KV 缓存可作为应用状态保留至 24 小时，remote MCP 另受第三方政策 |
-| Anthropic | API（商用条款） | 否（未经明确许可不用于训练） | **对话内容（你的输入与 Claude 输出）默认不保留**；需存储的功能按最短 TTL 留；**特定模型（Covered Models）要求 30 天保留** | ZDR 覆盖 Messages 与 Token Counting API；**不**覆盖 Console / Workbench、消费产品、Teams / Enterprise 界面、Managed Agents；违规或法律要求下可留至 2 年 |
+| Anthropic | API（商用条款） | 否（未经明确许可不用于训练） | **对话内容（你的输入与 Claude 输出）默认不保留**；需存储的功能按最短 TTL 留；**特定模型（Covered Models，现含 Claude Opus 5.6 及 Fable 5、Mythos 5 系列）要求 30 天保留，除非组织获得零保留资格** | 零保留现分两种：原有的 Legacy ZDR，与测试中的 Enterprise Frontier Safeguards（EFS ZDR）；各模型能否使用要分别核。Legacy ZDR 覆盖 Messages 与 Token Counting API 及以商用 API 密钥使用的 Claude Code；**不**覆盖 Console / Workbench、消费产品、Teams / Enterprise 界面、Managed Agents；违规或法律要求下可留至 2 年 |
 
 - **逐端点核，别拿一格套全平台。** 同一厂商不同 API / 功能 / 模型，保留与 ZDR 资格可天差地别（例：Anthropic 的 Batch 约 29 天、Code execution 容器约 30 天、Files 至显式删除为止）。把「某一格」当整条边界，正是本条要破的假安全。
 - **「删除」可被法律推翻。** OpenAI 在与《纽约时报》的诉讼中一度被法院要求**保全**本应删除的数据——法律保全令压在保留承诺之上，「到期即删」非绝对。
 
-（本表打戳 2026-06：Anthropic 行据其官方 *API and data retention* 页核验；OpenAI 行据其 *Data controls in the OpenAI platform* 页，落地前务必核当下官方文档与合同。）
+（本表最近核对 2026-12-24：Anthropic 行据其官方 *API and data retention* 页核验；OpenAI 行据其 *Data controls in the OpenAI platform* 页，落地前务必核当下官方文档与合同。）
 :::
 
 它们印证的是同一件事：**数据边界是一组可核、会变、且受外部法律影响的条款，不是一句「我们很重视隐私」。**
@@ -129,7 +129,7 @@ flowchart TB
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 实际核对 OpenAI 当前数据控制与 Claude API 留存页：ZDR 是账户 / 组织、模型与功能资格组合，非整个平台无状态；Claude 表格的 Yes (qualified) 仍可能短暂保留限定技术工件，No 功能使用会离开该数据的 ZDR 安排。2026-11-29 前，或合同、账户授权、端点 / 缓存 / 第三方政策变化时复核。
+2026-12-24 实际核对 OpenAI 当前数据控制与 Claude API 留存页：ZDR 是账户 / 组织、模型与功能资格组合，非整个平台无状态；Claude 表格的 Yes (qualified) 仍可能短暂保留限定技术工件，No 功能使用会离开该数据的 ZDR 安排。2027-01-24 前，或合同、账户授权、端点 / 缓存 / 第三方政策变化时复核。
 :::
 
 ## 延伸阅读与出处

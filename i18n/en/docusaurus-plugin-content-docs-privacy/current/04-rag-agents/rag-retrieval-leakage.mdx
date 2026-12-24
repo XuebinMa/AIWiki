@@ -11,9 +11,9 @@ severity: High
 maturity: Experimental
 evidence: Official docs
 tags: [RAG, multi-tenant, vector store, embedding inversion, cross-session memory, Privacy Engineer, Security Engineer, ML Engineer]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["ACL tenant APIs or RLS roles change", "Re-ranking logs caches or product eligibility change"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "Azure vector-filter execution modes", url: "https://learn.microsoft.com/en-us/azure/search/vector-search-filters" }
   - { title: "Pinecone Docs, Implement multitenancy (official docs: tenant isolation by namespace; metadata filtering is shared and not isolation)", url: "https://docs.pinecone.io/guides/index-data/implement-multitenancy" }
@@ -83,7 +83,7 @@ Separate authentication, authorization, and partitioning: namespaces / shards co
 
 ## Real cases and product scope
 
-Official docs describe deployable primitives; this entry does not certify individual account configurations. Azure’s security-filter pattern is string-based query filtering without authenticating the principal; native ACL and data-source / API eligibility require separate checks. PostgreSQL’s current stable documentation is 18 while 19 remains RC; a “current” URL does not identify your deployment version.
+Official docs describe deployable primitives; this entry does not certify individual account configurations. Azure’s security-filter pattern is string-based query filtering without authenticating the principal; native ACL and data-source / API eligibility require separate checks. PostgreSQL 19 was released on 2026-11-19 and the “current” documentation now points to it; a “current” URL does not identify your deployment version.
 
 OpenAI’s 2023 cache incident is an adjacent state-isolation failure, **not a vector-RAG disclosure demonstration**. The provider reports possible exposure affecting about 1.2% of Plus subscribers active in a particular nine-hour window, not confirmed viewing of all affected records. It illustrates the need for shared-state authorization and ownership checks.
 
@@ -94,7 +94,7 @@ Strict authorization can change recall and cost; measure the effect rather than 
 ## Version notes
 
 :::note Applicable versions
-Checked Pinecone / Weaviate / Qdrant, Azure security/vector filters, PostgreSQL RLS, and embedding research on 2026-10-29. Actual account permissions were not inspected; native ACL source/API eligibility and preview status need deployment-time checks. Review by 2026-12-29, earlier for identities, ACL/tenant APIs, RLS roles, re-ranking/logging/caching, or product eligibility.
+Checked Pinecone / Weaviate / Qdrant, Azure security/vector filters, PostgreSQL RLS, and embedding research on 2026-12-24. Actual account permissions were not inspected; native ACL source/API eligibility and preview status need deployment-time checks. Review by 2027-02-24, earlier for identities, ACL/tenant APIs, RLS roles, re-ranking/logging/caching, or product eligibility.
 :::
 
 ## Further reading and sources

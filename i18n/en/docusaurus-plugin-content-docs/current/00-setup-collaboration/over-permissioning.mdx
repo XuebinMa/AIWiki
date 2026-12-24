@@ -14,8 +14,8 @@ sources:
   - { title: "Agent approvals and security (OpenAI)", url: "https://learn.chatgpt.com/docs/agent-approvals-security" }
   - { title: "Managed configuration (OpenAI)", url: "https://learn.chatgpt.com/docs/enterprise/managed-configuration" }
   - { title: "Red-teaming auto mode (Anthropic)", url: "https://alignment.anthropic.com/2026/red-teaming-auto-mode/" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [permission_or_runtime_change, vendor_documentation_change]
 ---
 
@@ -66,7 +66,7 @@ flowchart LR
 }
 ```
 
-Denying `Read` does not automatically block shell or MCP access to the same files. Command rules do not establish database or network authorization. See [Permissions configuration](../toolkit/permissions-config.mdx).
+A `Read` deny rule can now also cover commands Claude Code recognizes, such as `cat`, `head`, and `sed`, but not recursive searches, scripts that open files themselves, or MCP. Command rules do not establish database or network authorization. See [Permissions configuration](../toolkit/permissions-config.mdx).
 
 2. **Keep approvals proportional to risk.** Authorized, reversible project edits and tests can proceed within their boundary. Production changes, external transfers, and irreversible actions need appropriate independent controls. Avoid requiring approval for every ordinary edit or expanding task authorization to unrelated external actions.
 3. **Verify boundaries before unattended work.** Check mounts, credentials, networking, and remote tools even in disposable environments. A container alone does not establish complete isolation.
@@ -104,12 +104,12 @@ Conversely, the moment the environment still carries two or three of "private da
 
 Mode names are not interchangeable. Claude Code's skipped approvals, auto mode, and Bash sandbox need separate checks. Codex also configures approval policy and sandbox mode separately; `never` alone does not mean unsandboxed. Supported management policies can restrict the available choices.
 
-Gemini, Cursor, and Copilot can differ across local, cloud, and headless execution. Old matrices do not establish current denylists, shortcuts, or default isolation. Consult the [tool matrix](../tool-matrix.mdx) and inspect the actual session.
+Gemini, Grok Build (formerly Cursor), and Copilot can differ across local, cloud, and headless execution. Old matrices do not establish current denylists, shortcuts, or default isolation. Consult the [tool matrix](../tool-matrix.mdx) and inspect the actual session.
 
 ## Version notes
 
 :::note Versions
-Checked official permissions, sandboxing, and monitor research on 2026-10-29. Approvals provide interception opportunities, not a guarantee that people or models detect danger. Recheck changes to modes, executors, managed policy, or tools.
+Checked official permissions, sandboxing, and monitor research on 2026-12-24. Approvals provide interception opportunities, not a guarantee that people or models detect danger. Recheck changes to modes, executors, managed policy, or tools.
 :::
 
 ## Further reading and sources

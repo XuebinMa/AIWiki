@@ -9,8 +9,8 @@ severity: 高
 applies_to: "Coding Agent 通用"
 evidence: 官方文档
 tags: [子代理, 多代理协作, 职责边界, 共享契约, 架构师, 工程师, Cursor, Codex CLI, Gemini CLI]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Claude Code subagents", url: "https://code.claude.com/docs/en/sub-agents" }
@@ -18,7 +18,7 @@ sources:
   - { title: "Codex subagents", url: "https://learn.chatgpt.com/docs/agent-configuration/subagents" }
   - { title: "Gemini CLI subagents", url: "https://geminicli.com/docs/core/subagents/" }
   - { title: "Git worktree", url: "https://git-scm.com/docs/git-worktree" }
-  - { title: "Cursor subagents", url: "https://cursor.com/docs/subagents" }
+  - { title: "Grok Build (Cursor) subagents", url: "https://docs.grok.com/build/agents-window/subagents" }
 ---
 
 import PitfallMeta from '@site/src/components/PitfallMeta';
@@ -77,11 +77,11 @@ A/B：在各自工作树修改 api/ui；C：按同一契约验证，不改验收
 
 ## 工具差异
 
-截至 2026-10-29：Claude Code、Codex 与 Gemini CLI 均有原生子代理文档，Cursor 也有相关能力，不能再写成只有少数工具支持。通信方式、上下文继承、默认权限与工作区隔离要分别核查。Codex 的子代理继承父级安全约束；把代理命名为“reviewer”并不会使其自动变成只读沙箱。
+截至 2026-12-24：Claude Code、Codex 与 Gemini CLI 均有原生子代理文档，Grok Build（原 Cursor）也有相关能力，不能再写成只有少数工具支持。通信方式、上下文继承、默认权限与工作区隔离要分别核查。Codex 的子代理继承父级安全约束；把代理命名为“reviewer”并不会使其自动变成只读沙箱。
 
 ## 版本说明
 
-:::note 2026-10-29 核查
+:::note 2026-12-24 核查
 原生子代理、团队通信和独立工作区是不同能力。按实际产品形态核查；本条保留契约与并发边界的建议，不断言所有代理互不可见或所有并行都必然冲突。
 :::
 

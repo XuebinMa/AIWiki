@@ -9,14 +9,14 @@ severity: High
 applies_to: "All coding agents"
 evidence: Official docs
 tags: [settings.json, CLAUDE.md, permissions, configuration, hook, Engineer, Architect, Gemini CLI, Codex CLI, Cursor, GitHub Copilot]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Configure permissions (Claude Code)", url: "https://code.claude.com/docs/en/permissions" }
   - { title: "Configure the sandboxed Bash tool (Claude Code)", url: "https://code.claude.com/docs/en/sandboxing" }
   - { title: "How Claude remembers your project (Claude Code)", url: "https://code.claude.com/docs/en/memory" }
-  - { title: "Cursor permissions", url: "https://cursor.com/docs/reference/permissions" }
+  - { title: "Grok Build (Cursor) permissions", url: "https://docs.grok.com/build/agents-window/reference/permissions" }
 ---
 
 import PitfallMeta from '@site/src/components/PitfallMeta';
@@ -81,11 +81,11 @@ Preferences such as “reuse existing helpers where practical” belong in instr
 
 ## Tool differences
 
-As of 2026-10-29, Claude Code's `CLAUDE.md`, Codex's `AGENTS.md`, Gemini CLI's `GEMINI.md`, Cursor Rules, and Copilot instruction files must be distinguished from execution controls. Client rules, managed policies, sandboxes, and product surfaces cover different things; a configuration filename does not establish security strength. Cursor explicitly describes its allowlists as convenience, not a security guarantee.
+As of 2026-12-24, Claude Code's `CLAUDE.md`, Codex's `AGENTS.md`, Gemini CLI's `GEMINI.md`, Cursor Rules, and Copilot instruction files must be distinguished from execution controls. Client rules, managed policies, sandboxes, and product surfaces cover different things; a configuration filename does not establish security strength. Cursor explicitly describes its allowlists as convenience, not a security guarantee.
 
 ## Version notes
 
-:::note Verified 2026-10-29
+:::note Verified 2026-12-24
 This entry distinguishes control layers. Verify syntax, modes, path resolution, and coverage against the installed version; no claim here guarantees all equivalent actions are blocked across every version.
 :::
 
@@ -93,4 +93,4 @@ This entry distinguishes control layers. Verify syntax, modes, path resolution, 
 
 - [Claude Code permissions](https://code.claude.com/docs/en/permissions) and [sandboxing](https://code.claude.com/docs/en/sandboxing): tool matching and process isolation.
 - [Claude Code memory](https://code.claude.com/docs/en/memory): instruction files as context.
-- [Cursor permissions](https://cursor.com/docs/reference/permissions): allowlist limitations.
+- [Grok Build (Cursor) permissions](https://docs.grok.com/build/agents-window/reference/permissions): allowlist limitations.

@@ -12,13 +12,13 @@ tags: [irreversible action, destructive operation, backup isolation, blast radiu
 sources:
   - { title: "Configure permissions (Claude Code)", url: "https://code.claude.com/docs/en/permissions" }
   - { title: "Checkpointing (Gemini CLI)", url: "https://geminicli.com/docs/cli/checkpointing/" }
-  - { title: "Agent overview and checkpoints (Cursor)", url: "https://cursor.com/docs/agent/overview" }
+  - { title: "Agent overview and checkpoints (Grok Build / Cursor)", url: "https://docs.grok.com/build/agents-window/agent/overview" }
   - { title: "Agent approvals and security (OpenAI)", url: "https://learn.chatgpt.com/docs/agent-approvals-security" }
   - { title: "Copilot in the cloud (GitHub)", url: "https://docs.github.com/copilot/concepts/agents/coding-agent/about-coding-agent" }
   - { title: "PocketOS incident analysis (Zenity)", url: "https://zenity.io/blog/ai-agent-database-deletion-pocketos" }
   - { title: "Checkpointing (Claude Code)", url: "https://code.claude.com/docs/en/checkpointing" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [permission_or_runtime_change, backup_or_platform_change]
 ---
 
@@ -106,7 +106,7 @@ The difference isn't that I got smarter — it's that before that delete command
 
 **Gemini CLI** currently disables Checkpointing by default; enable it with `general.checkpointing.enabled: true`. `/restore` restores recorded project files, conversation, and tool calls, not production databases or cloud volumes.
 
-**Cursor** currently documents file restoration without removing conversation messages. Checkpoints are local and separate from Git. File recovery does not imply external API or database recovery.
+**Grok Build** (formerly Cursor) currently documents file restoration without removing conversation messages. Checkpoints are local and separate from Git. File recovery does not imply external API or database recovery.
 
 **Codex** requires separate checks of the OS sandbox, approvals, and effective networking. Current Linux documentation specifies bwrap + seccomp; Windows has MXC and compatibility fallbacks. The old claim that all Windows sandboxing is experimental and silently grants broader access is unsuitable.
 
@@ -115,14 +115,14 @@ The difference isn't that I got smarter — it's that before that delete command
 ## Version notes
 
 :::note Scope
-Checked current tool documentation on 2026-10-29. Historical incidents describe possible failure chains, not universal model indifference to irreversibility. Effective permissions, task authorization, and rehearsed recovery matter. Recheck tool, resource, and backup-policy changes.
+Checked current tool documentation on 2026-12-24. Historical incidents describe possible failure chains, not universal model indifference to irreversibility. Effective permissions, task authorization, and rehearsed recovery matter. Recheck tool, resource, and backup-policy changes.
 :::
 
 ## Further reading and sources
 
 - [Configure permissions (Claude Code)](https://code.claude.com/docs/en/permissions)
 - [Checkpointing (Gemini CLI)](https://geminicli.com/docs/cli/checkpointing/)
-- [Agent overview and checkpoints (Cursor)](https://cursor.com/docs/agent/overview)
+- [Agent overview and checkpoints (Grok Build / Cursor)](https://docs.grok.com/build/agents-window/agent/overview)
 - [Agent approvals and security (OpenAI)](https://learn.chatgpt.com/docs/agent-approvals-security)
 - [Copilot in the cloud (GitHub)](https://docs.github.com/copilot/concepts/agents/coding-agent/about-coding-agent)
 - [PocketOS incident analysis (Zenity)](https://zenity.io/blog/ai-agent-database-deletion-pocketos)
