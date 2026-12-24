@@ -1,6 +1,7 @@
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
 import path from 'node:path';
+import {isCodex} from './host.mjs';
 
 const HOOK_NAMES = ['reinject', 'guard-tests', 'verify-reminder'];
 
@@ -12,7 +13,10 @@ function git(cwd, ...args) {
   }
 }
 
-export const projectRoot = (cwd) => process.env.CLAUDE_PROJECT_DIR || git(cwd, 'rev-parse', '--show-toplevel') || cwd;
+// Codex started from inside Claude Code inherits CLAUDE_PROJECT_DIR, which may name another project.
+const hostRoot = () => (isCodex ? undefined : process.env.CLAUDE_PROJECT_DIR);
+
+export const projectRoot = (cwd) => hostRoot() || git(cwd, 'rev-parse', '--show-toplevel') || cwd;
 
 export const isTracked = (root, file) => git(root, 'ls-files', '--error-unmatch', '--', file) !== undefined;
 

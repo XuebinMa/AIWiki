@@ -5,6 +5,7 @@ import {isInside} from './lib/project.mjs';
 import {readLog, record, removeOldLogs} from './lib/session-log.mjs';
 
 const NOT_CODE = /\.(?:md|mdx|markdown|txt|rst|adoc|svg|png|jpe?g|gif|webp|pdf|csv|log)$/i;
+const PROGRESS = ['edited', 'verified', 'reminded'];
 const REMINDER =
   'Code changed after the last test, build, or type check, so the latest version is not verified. ' +
   'Run the check that covers this change now. If none exists or it cannot run here, tell the user plainly what is not verified and why.';
@@ -24,7 +25,7 @@ const isPendingWork = ({type, command = ''}) => type !== 'shell' || isVerificati
 function remindOnStop(input) {
   removeOldLogs();
   if (input.stop_hook_active || input.background_tasks?.some(isPendingWork)) return undefined;
-  const last = readLog(input.session_id).findLast(({type}) => type !== 'warned');
+  const last = readLog(input.session_id).findLast(({type}) => PROGRESS.includes(type));
   if (last?.type !== 'edited') return undefined;
   record(input.session_id, {type: 'reminded'});
   return keepGoing(REMINDER);

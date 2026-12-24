@@ -1,4 +1,5 @@
 import path from 'node:path';
+import {applyChange, parsePatch} from './apply-patch.mjs';
 import {readOptional} from './project.mjs';
 
 function applyEdit(before, {old_string: oldText, new_string: newText, replace_all: all}) {
@@ -6,14 +7,28 @@ function applyEdit(before, {old_string: oldText, new_string: newText, replace_al
   return all ? before.split(oldText).join(newText) : before.replace(oldText, () => newText);
 }
 
-/** Lists the paths a tool call touches, without reading them. */
-export const editedPaths = ({tool_input: input}) => [input?.file_path].filter(Boolean);
+const isPatch = ({tool_name: tool}) => tool === 'apply_patch'; // Codex; Claude Code uses Edit and Write.
 
-/** Describes a pending edit as whole-file contents: [{file, before, after}]. */
-export function pendingEdits({tool_name: tool, tool_input: input, cwd}) {
-  const file = path.resolve(cwd, input.file_path);
-  const before = readOptional(file);
-  if (before === undefined) return [];
-  const after = tool === 'Write' ? input.content : applyEdit(before, input);
-  return after === undefined ? [] : [{file, before, after}];
+/** Lists the paths a tool call touches, without reading them. */
+export function editedPaths(input) {
+  if (isPatch(input)) return parsePatch(input.tool_input.command).flatMap(({file, movedTo}) => (movedTo ? [file, movedTo] : [file]));
+  return [input.tool_input?.file_path].filter(Boolean);
+}
+
+function changesIn(input) {
+  if (isPatch(input)) {
+    return parsePatch(input.tool_input.command).map((change) => ({file: change.file, apply: (before) => applyChange(before, change)}));
+  }
+  const {tool_name: tool, tool_input: args} = input;
+  return [{file: args.file_path, apply: (before) => ({before, after: tool === 'Write' ? args.content : applyEdit(before, args)})}];
+}
+
+/** Describes pending edits to existing files: [{file, before, after}]. */
+export function pendingEdits(input) {
+  return changesIn(input).flatMap(({file: name, apply}) => {
+    const file = path.resolve(input.cwd, name);
+    const current = readOptional(file);
+    const edit = current === undefined ? undefined : apply(current);
+    return edit?.after === undefined ? [] : [{file, ...edit}];
+  });
 }

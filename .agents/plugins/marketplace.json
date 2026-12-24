@@ -1,0 +1,20 @@
+{
+  "name": "aiwiki",
+  "interface": {
+    "displayName": "AiWiki"
+  },
+  "plugins": [
+    {
+      "name": "aiwiki-guide",
+      "source": {
+        "source": "local",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
