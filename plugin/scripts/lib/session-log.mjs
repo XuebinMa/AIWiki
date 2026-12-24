@@ -1,5 +1,5 @@
 // Append-only log per session. Appending keeps parallel hooks from overwriting
-// each other. It stores event names only: no code, commands, or file paths.
+// each other. It stores event names and hashes only: no code, commands, or paths.
 import {createHash} from 'node:crypto';
 import {appendFileSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync} from 'node:fs';
 import {tmpdir} from 'node:os';

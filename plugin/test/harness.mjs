@@ -27,21 +27,23 @@ export function createProject({files = {}, git = true} = {}) {
     run('-c', 'user.name=t', '-c', 'user.email=t@example.test', 'commit', '-qm', 'init', '--allow-empty');
   }
 
-  const runRaw = (script, stdin) => {
-    const result = spawnSync(process.execPath, [path.join(SCRIPTS, `${script}.mjs`)], {
+  const runRaw = (script, stdin, {args = [], env = {}} = {}) => {
+    const result = spawnSync(process.execPath, [path.join(SCRIPTS, `${script}.mjs`), ...args], {
       input: stdin,
       encoding: 'utf8',
       cwd: root,
-      env: {...process.env, CLAUDE_PROJECT_DIR: root, CLAUDE_PLUGIN_DATA: data},
+      env: {...process.env, CLAUDE_PROJECT_DIR: root, CLAUDE_PLUGIN_DATA: data, ...env},
     });
     return {status: result.status, stderr: result.stderr, output: result.stdout ? JSON.parse(result.stdout) : undefined};
   };
-  const run = (script, event) => {
-    const {status, stderr, output} = runRaw(script, JSON.stringify({session_id: 's1', cwd: root, ...event}));
+  const run = (script, event, options) => {
+    const {status, stderr, output} = runRaw(script, JSON.stringify({session_id: 's1', cwd: root, ...event}), options);
     if (status !== 0) throw new Error(`${script} exited ${status}: ${stderr}`);
     return output;
   };
-  return {root, data, write, run, runRaw, path: (name) => path.join(root, name), dispose: () => rmSync(base, {recursive: true, force: true})};
+  // Codex sets no project variable, but may inherit an unrelated one from a parent Claude Code session.
+  const runCodex = (script, event) => run(script, event, {args: ['codex'], env: {CLAUDE_PROJECT_DIR: '/unrelated'}});
+  return {root, data, write, run, runCodex, runRaw, path: (name) => path.join(root, name), dispose: () => rmSync(base, {recursive: true, force: true})};
 }
 
 export async function withProject(options, body) {
@@ -62,4 +64,8 @@ export const writeEvent = (file_path, content) => ({
 export const after = (event) => ({...event, hook_event_name: 'PostToolUse', tool_response: {}});
 export const bashEvent = (command, hook_event_name = 'PostToolUse') => ({
   hook_event_name, tool_name: 'Bash', tool_input: {command},
+});
+export const patchEvent = (body, extra = {}) => ({
+  hook_event_name: 'PreToolUse', tool_name: 'apply_patch', turn_id: 't1',
+  tool_input: {command: `*** Begin Patch\n${body}\n*** End Patch\n`}, ...extra,
 });

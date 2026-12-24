@@ -1,0 +1,27 @@
+{
+  "name": "aiwiki-guide",
+  "version": "0.1.0-alpha.2",
+  "description": "Guards against common AI coding mistakes: weakened tests, unverified changes, constraints lost in compaction, and guessed requirements. Based on AiWiki.",
+  "author": {
+    "name": "Xuebin Ma",
+    "url": "https://github.com/XuebinMa"
+  },
+  "homepage": "https://xuebinma.github.io/AIWiki/en/",
+  "repository": "https://github.com/XuebinMa/AIWiki",
+  "license": "MIT",
+  "keywords": [
+    "guardrails",
+    "testing",
+    "verification",
+    "hooks",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/codex.json",
+  "interface": {
+    "displayName": "AiWiki Guide",
+    "shortDescription": "Guards against common AI coding mistakes",
+    "developerName": "Xuebin Ma",
+    "category": "Productivity"
+  }
+}
