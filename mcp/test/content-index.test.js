@@ -110,3 +110,13 @@ test('production source URLs pin the build commit and source digest is repeatabl
   assert.ok(first.entries.every((entry) => entry.raw.includes(`/${sourceCommit}/`)));
   assert.throws(() => buildIndex({ sourceCommit: 'main' }), /full Git commit SHA/);
 });
+
+test('public URLs use the trailing-slash form the site serves without a redirect', () => {
+  for (const entry of buildIndex({ sourceCommit: '' }).entries) {
+    for (const url of [entry.url, entry.url_en]) {
+      const { pathname } = new URL(url);
+      assert.ok(pathname.endsWith('/'), `Missing trailing slash: ${url}`);
+      assert.ok(!pathname.includes('//'), `Doubled slash: ${url}`);
+    }
+  }
+});

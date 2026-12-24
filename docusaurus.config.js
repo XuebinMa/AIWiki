@@ -10,6 +10,8 @@ const config = {
 
   url: 'https://xuebinma.github.io',
   baseUrl: '/AIWiki/',
+  // GitHub Pages 会把无斜杠网址 301 到带斜杠版本；统一用后者，规范网址与站点地图才直达。
+  trailingSlash: true,
 
   organizationName: 'xuebinma',
   projectName: 'AIWiki',
@@ -93,6 +95,10 @@ const config = {
             'https://github.com/xuebinma/AIWiki/tree/main/',
         },
         blog: false,
+        // 标签页与搜索页照常可访问，但不进站点地图，免得冲淡正文。
+        sitemap: {
+          ignorePatterns: ['/AIWiki/**/tags/**', '/AIWiki/**/search/**'],
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },

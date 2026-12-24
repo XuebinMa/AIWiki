@@ -1,7 +1,7 @@
 {
   "site": "https://xuebinma.github.io/AIWiki",
   "spec": "aiwiki-index-v2",
-  "source_revision": "sha256:6381ebfacf1da7dd32b65b8b91c4734a937d7c38835f316eafa0b9dd19348d1b",
+  "source_revision": "sha256:ee6bae8defbb5b4f1010bad3299fabae1f194b817fb231e12bbb8b606e343347",
   "source_commit": null,
   "count": 162,
   "entries": [
@@ -57,8 +57,8 @@
         "https://opensource.org/license/gpl-3.0",
         "https://opensource.org/license/agpl-3-0"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/ai-code-ip-ownership",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/ai-code-ip-ownership",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/ai-code-ip-ownership/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/ai-code-ip-ownership/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/ai-code-ip-ownership.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/ai-code-ip-ownership.mdx"
     },
@@ -115,8 +115,8 @@
         "https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g",
         "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/cicd-permission-blindspot",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/cicd-permission-blindspot",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/cicd-permission-blindspot/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/cicd-permission-blindspot/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/cicd-permission-blindspot.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/cicd-permission-blindspot.mdx"
     },
@@ -167,8 +167,8 @@
         "https://code.claude.com/docs/en/best-practices",
         "https://scrumguides.org/scrum-guide.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/demo-works-ship-it",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/demo-works-ship-it",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/demo-works-ship-it/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/demo-works-ship-it/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/demo-works-ship-it.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/demo-works-ship-it.mdx"
     },
@@ -221,8 +221,8 @@
         "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
         "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/documented-limits-not-defenses",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/documented-limits-not-defenses",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/documented-limits-not-defenses/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/documented-limits-not-defenses/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/documented-limits-not-defenses.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/documented-limits-not-defenses.mdx"
     },
@@ -277,8 +277,8 @@
         "https://arxiv.org/abs/2506.11022",
         "https://arxiv.org/abs/2404.03823"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/iterative-security-erosion",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/iterative-security-erosion",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/iterative-security-erosion/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/iterative-security-erosion/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/iterative-security-erosion.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/iterative-security-erosion.mdx"
     },
@@ -334,8 +334,8 @@
         "https://opensource.org/license/gpl-3.0",
         "https://opensource.org/license/agpl-3-0"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/license-ip-contamination",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/license-ip-contamination",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/license-ip-contamination/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/license-ip-contamination/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/license-ip-contamination.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/license-ip-contamination.mdx"
     },
@@ -386,8 +386,8 @@
         "https://owasp.org/www-community/attacks/Log_Injection",
         "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/log-injection-audit-integrity",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/log-injection-audit-integrity",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/log-injection-audit-integrity/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/log-injection-audit-integrity/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/log-injection-audit-integrity.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/log-injection-audit-integrity.mdx"
     },
@@ -435,8 +435,8 @@
       "sources": [
         "https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/missing-regression",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/missing-regression",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/missing-regression/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/missing-regression/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/missing-regression.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/missing-regression.mdx"
     },
@@ -495,8 +495,8 @@
         "https://arxiv.org/abs/2506.08837",
         "https://alignment.anthropic.com/2026/red-teaming-auto-mode/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/prompt-injection-release",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/prompt-injection-release",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/prompt-injection-release/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/prompt-injection-release/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/prompt-injection-release.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/prompt-injection-release.mdx"
     },
@@ -551,8 +551,8 @@
         "https://docs.github.com/en/code-security/reference/secret-security/supported-secret-scanning-patterns",
         "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/security-data-leaks",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/security-data-leaks",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/security-data-leaks/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/security-data-leaks/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/security-data-leaks.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/security-data-leaks.mdx"
     },
@@ -605,8 +605,8 @@
         "https://martinfowler.com/bliki/TechnicalDebt.html",
         "https://martinfowler.com/articles/is-quality-worth-cost.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/tech-debt-wall",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/tech-debt-wall",
+      "url": "https://xuebinma.github.io/AIWiki/acceptance-release/tech-debt-wall/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/acceptance-release/tech-debt-wall/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/07-acceptance-release/tech-debt-wall.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/07-acceptance-release/tech-debt-wall.mdx"
     },
@@ -659,8 +659,8 @@
         "https://www.theregister.com/2016/03/23/npm_left_pad_chaos/",
         "https://arxiv.org/abs/2512.22387"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/architecture/dependency-bloat",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/dependency-bloat",
+      "url": "https://xuebinma.github.io/AIWiki/architecture/dependency-bloat/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/dependency-bloat/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/03-architecture/dependency-bloat.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/03-architecture/dependency-bloat.mdx"
     },
@@ -710,8 +710,8 @@
         "https://socket.dev/blog/slopsquatting-how-ai-hallucinations-are-fueling-a-new-class-of-supply-chain-attacks",
         "https://arxiv.org/abs/2406.01359"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/architecture/duplicate-logic-hallucinated-imports",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/duplicate-logic-hallucinated-imports",
+      "url": "https://xuebinma.github.io/AIWiki/architecture/duplicate-logic-hallucinated-imports/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/duplicate-logic-hallucinated-imports/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/03-architecture/duplicate-logic-hallucinated-imports.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/03-architecture/duplicate-logic-hallucinated-imports.mdx"
     },
@@ -761,8 +761,8 @@
         "https://martinfowler.com/bliki/ArchitectureDecisionRecord.html",
         "https://adr.github.io/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/architecture/no-memory-of-decisions",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/no-memory-of-decisions",
+      "url": "https://xuebinma.github.io/AIWiki/architecture/no-memory-of-decisions/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/no-memory-of-decisions/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/03-architecture/no-memory-of-decisions.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/03-architecture/no-memory-of-decisions.mdx"
     },
@@ -810,8 +810,8 @@
         "https://leaddev.com/technical-direction/how-ai-generated-code-accelerates-technical-debt",
         "https://hugh-jorgen.medium.com/are-llm-coding-assistants-inefficient-by-design-21607f9c97d2"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/architecture/over-engineering-no-pushback",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/over-engineering-no-pushback",
+      "url": "https://xuebinma.github.io/AIWiki/architecture/over-engineering-no-pushback/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/over-engineering-no-pushback/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/03-architecture/over-engineering-no-pushback.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/03-architecture/over-engineering-no-pushback.mdx"
     },
@@ -861,8 +861,8 @@
         "https://martinfowler.com/bliki/Yagni.html",
         "https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/architecture/premature-abstraction",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/premature-abstraction",
+      "url": "https://xuebinma.github.io/AIWiki/architecture/premature-abstraction/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/premature-abstraction/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/03-architecture/premature-abstraction.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/03-architecture/premature-abstraction.mdx"
     },
@@ -913,8 +913,8 @@
         "https://martinfowler.com/articles/evodb.html",
         "https://martinfowler.com/bliki/ParallelChange.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/architecture/schema-design-sloppy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/schema-design-sloppy",
+      "url": "https://xuebinma.github.io/AIWiki/architecture/schema-design-sloppy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/schema-design-sloppy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/03-architecture/schema-design-sloppy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/03-architecture/schema-design-sloppy.mdx"
     },
@@ -964,8 +964,8 @@
         "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
         "https://adr.github.io/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/architecture/single-option-no-tradeoffs",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/single-option-no-tradeoffs",
+      "url": "https://xuebinma.github.io/AIWiki/architecture/single-option-no-tradeoffs/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/architecture/single-option-no-tradeoffs/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/03-architecture/single-option-no-tradeoffs.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/03-architecture/single-option-no-tradeoffs.mdx"
     },
@@ -1010,8 +1010,8 @@
         "https://www.securityweek.com/vulnerability-in-openai-coding-agent-could-facilitate-attacks-on-developers/",
         "https://www.tenable.com/cve/CVE-2025-61260"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/cases/codex-cli-config-rce",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/codex-cli-config-rce",
+      "url": "https://xuebinma.github.io/AIWiki/cases/codex-cli-config-rce/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/codex-cli-config-rce/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/cases/codex-cli-config-rce.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/cases/codex-cli-config-rce.mdx"
     },
@@ -1056,8 +1056,8 @@
         "https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-cli-rce-cvss10-ai-tool-security-202/",
         "https://tracebit.com/blog/code-exec-deception-gemini-ai-cli-hijack"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/cases/gemini-cli-tracebit-rce",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/gemini-cli-tracebit-rce",
+      "url": "https://xuebinma.github.io/AIWiki/cases/gemini-cli-tracebit-rce/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/gemini-cli-tracebit-rce/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/cases/gemini-cli-tracebit-rce.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/cases/gemini-cli-tracebit-rce.mdx"
     },
@@ -1101,8 +1101,8 @@
         "https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code",
         "https://www.theregister.com/2025/10/09/github_copilot_chat_vulnerability/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/cases/github-copilot-camoleak",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/github-copilot-camoleak",
+      "url": "https://xuebinma.github.io/AIWiki/cases/github-copilot-camoleak/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/github-copilot-camoleak/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/cases/github-copilot-camoleak.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/cases/github-copilot-camoleak.mdx"
     },
@@ -1147,8 +1147,8 @@
         "https://incidentdatabase.ai/cite/1152/",
         "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-coding-platform-goes-rogue-during-code-freeze-and-deletes-entire-company-database-replit-ceo-apologizes-after-ai-engine-says-it-made-a-catastrophic-error-in-judgment-and-destroyed-all-production-data"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/cases/replit-prod-db-deletion",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/replit-prod-db-deletion",
+      "url": "https://xuebinma.github.io/AIWiki/cases/replit-prod-db-deletion/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/replit-prod-db-deletion/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/cases/replit-prod-db-deletion.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/cases/replit-prod-db-deletion.mdx"
     },
@@ -1191,8 +1191,8 @@
         "https://www.bloomberg.com/news/articles/2023-05-02/samsung-bans-chatgpt-and-other-generative-ai-use-by-staff-after-leak",
         "https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/cases/samsung-chatgpt-source-leak",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/samsung-chatgpt-source-leak",
+      "url": "https://xuebinma.github.io/AIWiki/cases/samsung-chatgpt-source-leak/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/cases/samsung-chatgpt-source-leak/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/cases/samsung-chatgpt-source-leak.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/cases/samsung-chatgpt-source-leak.mdx"
     },
@@ -1221,8 +1221,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/code-review",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/code-review",
+      "url": "https://xuebinma.github.io/AIWiki/code-review/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/code-review/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/code-review.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/code-review.mdx"
     },
@@ -1251,8 +1251,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/core-20",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/core-20",
+      "url": "https://xuebinma.github.io/AIWiki/core-20/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/core-20/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/core-20.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/core-20.mdx"
     },
@@ -1302,8 +1302,8 @@
         "https://en.wikipedia.org/wiki/Race_condition",
         "https://arxiv.org/html/2501.14326v1"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/detailed-design/concurrency-races",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/concurrency-races",
+      "url": "https://xuebinma.github.io/AIWiki/detailed-design/concurrency-races/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/concurrency-races/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/concurrency-races.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/concurrency-races.mdx"
     },
@@ -1358,8 +1358,8 @@
         "https://nodejs.org/api/fs.html#caveats",
         "https://github.com/paulmillr/chokidar"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/detailed-design/fs-event-ordering",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/fs-event-ordering",
+      "url": "https://xuebinma.github.io/AIWiki/detailed-design/fs-event-ordering/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/fs-event-ordering/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/fs-event-ordering.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/fs-event-ordering.mdx"
     },
@@ -1406,8 +1406,8 @@
         "https://12factor.net/config",
         "https://refactoring.com/catalog/replaceMagicLiteral.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/detailed-design/magic-numbers-hardcoding",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/magic-numbers-hardcoding",
+      "url": "https://xuebinma.github.io/AIWiki/detailed-design/magic-numbers-hardcoding/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/magic-numbers-hardcoding/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/magic-numbers-hardcoding.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/magic-numbers-hardcoding.mdx"
     },
@@ -1452,8 +1452,8 @@
         "https://code.claude.com/docs/en/best-practices",
         "https://en.wikipedia.org/wiki/Boundary-value_analysis"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/detailed-design/missing-edge-cases",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/missing-edge-cases",
+      "url": "https://xuebinma.github.io/AIWiki/detailed-design/missing-edge-cases/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/missing-edge-cases/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/missing-edge-cases.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/missing-edge-cases.mdx"
     },
@@ -1500,8 +1500,8 @@
         "https://arxiv.org/abs/2503.22851",
         "https://en.wikiquote.org/wiki/Donald_Knuth"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/detailed-design/performance-antipatterns",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/performance-antipatterns",
+      "url": "https://xuebinma.github.io/AIWiki/detailed-design/performance-antipatterns/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/performance-antipatterns/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/performance-antipatterns.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/performance-antipatterns.mdx"
     },
@@ -1547,8 +1547,8 @@
         "https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing",
         "https://code.claude.com/docs/en/best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/detailed-design/plausible-but-brittle-design",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/plausible-but-brittle-design",
+      "url": "https://xuebinma.github.io/AIWiki/detailed-design/plausible-but-brittle-design/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/plausible-but-brittle-design/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/plausible-but-brittle-design.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/plausible-but-brittle-design.mdx"
     },
@@ -1599,8 +1599,8 @@
         "https://cwe.mitre.org/data/definitions/367.html",
         "https://git-scm.com/docs/git-config"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/detailed-design/preview-and-execution-diverge",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/preview-and-execution-diverge",
+      "url": "https://xuebinma.github.io/AIWiki/detailed-design/preview-and-execution-diverge/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/preview-and-execution-diverge/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/preview-and-execution-diverge.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/preview-and-execution-diverge.mdx"
     },
@@ -1645,8 +1645,8 @@
         "https://code.claude.com/docs/en/best-practices",
         "https://code.claude.com/docs/en/memory"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/detailed-design/style-drift",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/style-drift",
+      "url": "https://xuebinma.github.io/AIWiki/detailed-design/style-drift/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/style-drift/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/style-drift.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/style-drift.mdx"
     },
@@ -1697,8 +1697,8 @@
         "https://en.wikipedia.org/wiki/Spike_(software_development)",
         "https://en.wikipedia.org/wiki/Non-functional_requirement"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/ai-can-do-not-feasibility",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/ai-can-do-not-feasibility",
+      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/ai-can-do-not-feasibility/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/ai-can-do-not-feasibility/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/01-ideation-feasibility/ai-can-do-not-feasibility.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/01-ideation-feasibility/ai-can-do-not-feasibility.mdx"
     },
@@ -1750,8 +1750,8 @@
         "https://arxiv.org/abs/2305.04388",
         "https://arxiv.org/abs/2502.11028"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/confidently-wrong-explanations",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/confidently-wrong-explanations",
+      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/confidently-wrong-explanations/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/confidently-wrong-explanations/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/01-ideation-feasibility/confidently-wrong-explanations.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/01-ideation-feasibility/confidently-wrong-explanations.mdx"
     },
@@ -1802,8 +1802,8 @@
         "https://dl.acm.org/doi/10.1145/3571730",
         "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc."
       ],
-      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/fabricated-research-data",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/fabricated-research-data",
+      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/fabricated-research-data/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/fabricated-research-data/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/01-ideation-feasibility/fabricated-research-data.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/01-ideation-feasibility/fabricated-research-data.mdx"
     },
@@ -1854,8 +1854,8 @@
         "https://docs.anthropic.com/en/api/messages",
         "https://arxiv.org/abs/2408.04667"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/nondeterministic-flip-flop",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/nondeterministic-flip-flop",
+      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/nondeterministic-flip-flop/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/nondeterministic-flip-flop/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/01-ideation-feasibility/nondeterministic-flip-flop.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/01-ideation-feasibility/nondeterministic-flip-flop.mdx"
     },
@@ -1902,8 +1902,8 @@
         "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models",
         "https://en.wikipedia.org/wiki/Sycophancy_(artificial_intelligence)"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/sycophancy-idea-validation",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/sycophancy-idea-validation",
+      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/sycophancy-idea-validation/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/sycophancy-idea-validation/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/01-ideation-feasibility/sycophancy-idea-validation.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/01-ideation-feasibility/sycophancy-idea-validation.mdx"
     },
@@ -1955,8 +1955,8 @@
         "https://en.wikipedia.org/wiki/Reference_class_forecasting",
         "https://www.pmi.org/learning/library/planning-fallacy-causes-solutions-project-expectations-6374"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/underestimating-effort",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/underestimating-effort",
+      "url": "https://xuebinma.github.io/AIWiki/ideation-feasibility/underestimating-effort/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/ideation-feasibility/underestimating-effort/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/01-ideation-feasibility/underestimating-effort.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/01-ideation-feasibility/underestimating-effort.mdx"
     },
@@ -2015,8 +2015,8 @@
         "https://cursor.com/docs/context/rules",
         "https://github.blog/ai-and-ml/github-copilot/5-tips-for-writing-better-custom-instructions-for-copilot/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/claude-md-overload",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/claude-md-overload",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/claude-md-overload/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/claude-md-overload/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/claude-md-overload.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/claude-md-overload.mdx"
     },
@@ -2065,8 +2065,8 @@
         "https://csnagy.github.io/research/pdfs/2019/Wen2019-preprint.pdf",
         "https://web.stanford.edu/~ouster/cgi-bin/aposd.php"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/comment-doc-drift",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/comment-doc-drift",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/comment-doc-drift/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/comment-doc-drift/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/comment-doc-drift.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/comment-doc-drift.mdx"
     },
@@ -2117,8 +2117,8 @@
         "https://code.claude.com/docs/en/context-window",
         "https://alignment.anthropic.com/2026/red-teaming-auto-mode/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/compact-timing",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/compact-timing",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/compact-timing/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/compact-timing/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/compact-timing.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/compact-timing.mdx"
     },
@@ -2167,8 +2167,8 @@
         "https://arxiv.org/abs/2307.03172",
         "https://arxiv.org/abs/2510.05381"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/context-rot",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/context-rot",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/context-rot/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/context-rot/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/context-rot.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/context-rot.mdx"
     },
@@ -2217,8 +2217,8 @@
         "https://arxiv.org/abs/2602.06875",
         "https://arxiv.org/abs/2507.21017"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/degenerative-debugging-loops",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/degenerative-debugging-loops",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/degenerative-debugging-loops/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/degenerative-debugging-loops/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/degenerative-debugging-loops.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/degenerative-debugging-loops.mdx"
     },
@@ -2283,8 +2283,8 @@
         "https://code.claude.com/docs/en/permissions",
         "https://code.claude.com/docs/en/sandboxing"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/dev-time-prompt-injection",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/dev-time-prompt-injection",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/dev-time-prompt-injection/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/dev-time-prompt-injection/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/dev-time-prompt-injection.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/dev-time-prompt-injection.mdx"
     },
@@ -2339,8 +2339,8 @@
         "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
         "https://tasks.extensions.modelcontextprotocol.io/seps/2663-tasks-extension"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/durable-tasks-retry-idempotency",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/durable-tasks-retry-idempotency",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/durable-tasks-retry-idempotency/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/durable-tasks-retry-idempotency/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/durable-tasks-retry-idempotency.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/durable-tasks-retry-idempotency.mdx"
     },
@@ -2396,8 +2396,8 @@
         "https://www.conventionalcommits.org/en/v1.0.0/",
         "https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/git-hygiene",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/git-hygiene",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/git-hygiene/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/git-hygiene/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/git-hygiene.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/git-hygiene.mdx"
     },
@@ -2455,8 +2455,8 @@
         "https://code.claude.com/docs/en/mcp",
         "https://code.claude.com/docs/en/best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/hallucinated-api-version-drift",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/hallucinated-api-version-drift",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/hallucinated-api-version-drift/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/hallucinated-api-version-drift/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/hallucinated-api-version-drift.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/hallucinated-api-version-drift.mdx"
     },
@@ -2514,8 +2514,8 @@
         "https://geminicli.com/docs/tools/file-system/",
         "https://developers.openai.com/api/docs/guides/tools-apply-patch"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/ignoring-file-state-overwrite",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/ignoring-file-state-overwrite",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/ignoring-file-state-overwrite/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/ignoring-file-state-overwrite/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/ignoring-file-state-overwrite.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/ignoring-file-state-overwrite.mdx"
     },
@@ -2559,8 +2559,8 @@
         "https://code.claude.com/docs/en/best-practices",
         "https://github.com/MuhammadUsmanGM/claude-code-best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/kitchen-sink-session",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/kitchen-sink-session",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/kitchen-sink-session/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/kitchen-sink-session/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/kitchen-sink-session.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/kitchen-sink-session.mdx"
     },
@@ -2607,8 +2607,8 @@
         "https://www.anthropic.com/engineering/claude-code-best-practices",
         "https://code.claude.com/docs/en/context-window"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/lost-track-in-refactor",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/lost-track-in-refactor",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/lost-track-in-refactor/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/lost-track-in-refactor/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/lost-track-in-refactor.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/lost-track-in-refactor.mdx"
     },
@@ -2655,8 +2655,8 @@
         "https://code.claude.com/docs/en/best-practices",
         "https://github.com/MuhammadUsmanGM/claude-code-best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/over-correcting",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/over-correcting",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/over-correcting/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/over-correcting/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/over-correcting.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/over-correcting.mdx"
     },
@@ -2703,8 +2703,8 @@
         "https://code.claude.com/docs/en/best-practices",
         "https://www.anthropic.com/engineering/claude-code-best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/over-editing-scope-creep",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/over-editing-scope-creep",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/over-editing-scope-creep/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/over-editing-scope-creep/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/over-editing-scope-creep.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/over-editing-scope-creep.mdx"
     },
@@ -2762,8 +2762,8 @@
         "https://geminicli.com/docs/reference/configuration/",
         "https://developers.openai.com/codex/agent-approvals-security"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/runaway-agent-loops",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/runaway-agent-loops",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/runaway-agent-loops/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/runaway-agent-loops/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/runaway-agent-loops.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/runaway-agent-loops.mdx"
     },
@@ -2816,8 +2816,8 @@
         "https://github.com/justinsteven/advisories/blob/main/2022_git_buried_bare_repos_and_fsmonitor_various_abuses.md",
         "https://git-scm.com/docs/git-config"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/shelling-out-inherits-config",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/shelling-out-inherits-config",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/shelling-out-inherits-config/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/shelling-out-inherits-config/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/shelling-out-inherits-config.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/shelling-out-inherits-config.mdx"
     },
@@ -2868,8 +2868,8 @@
         "https://daplab.cs.columbia.edu/general/2026/01/08/9-critical-failure-patterns-of-coding-agents.html",
         "https://arxiv.org/abs/2503.15223"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/implementation/swallowing-errors",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/swallowing-errors",
+      "url": "https://xuebinma.github.io/AIWiki/implementation/swallowing-errors/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/implementation/swallowing-errors/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/05-implementation/swallowing-errors.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/05-implementation/swallowing-errors.mdx"
     },
@@ -2898,8 +2898,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/mechanisms",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/mechanisms",
+      "url": "https://xuebinma.github.io/AIWiki/mechanisms/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/mechanisms/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/mechanisms.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/mechanisms.mdx"
     },
@@ -2949,8 +2949,8 @@
         "https://genai.owasp.org/llmrisk/llm092025-misinformation/",
         "https://www.thegnar.com/blog/why-your-ai-coding-agent-keeps-making-bad-decisions-and-how-to-fix-it"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/requirements/implicit-assumptions",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/implicit-assumptions",
+      "url": "https://xuebinma.github.io/AIWiki/requirements/implicit-assumptions/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/implicit-assumptions/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/02-requirements/implicit-assumptions.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/02-requirements/implicit-assumptions.mdx"
     },
@@ -2998,8 +2998,8 @@
         "https://www.thegnar.com/blog/why-your-ai-coding-agent-keeps-making-bad-decisions-and-how-to-fix-it",
         "https://medium.com/@elisheba.t.anderson/building-with-ai-coding-agents-best-practices-for-agent-workflows-be1d7095901b"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/requirements/llm-forces-solutions",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/llm-forces-solutions",
+      "url": "https://xuebinma.github.io/AIWiki/requirements/llm-forces-solutions/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/llm-forces-solutions/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/02-requirements/llm-forces-solutions.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/02-requirements/llm-forces-solutions.mdx"
     },
@@ -3046,8 +3046,8 @@
         "https://genai.owasp.org/llmrisk/llm092025-misinformation/",
         "https://12factor.net/config"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/requirements/placeholder-fake-inputs",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/placeholder-fake-inputs",
+      "url": "https://xuebinma.github.io/AIWiki/requirements/placeholder-fake-inputs/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/placeholder-fake-inputs/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/02-requirements/placeholder-fake-inputs.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/02-requirements/placeholder-fake-inputs.mdx"
     },
@@ -3096,8 +3096,8 @@
         "https://martinfowler.com/bliki/Yagni.html",
         "https://projectmanagementacademy.net/resources/blog/gold-plating-vs-scope-creep/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/requirements/requirement-gold-plating",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/requirement-gold-plating",
+      "url": "https://xuebinma.github.io/AIWiki/requirements/requirement-gold-plating/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/requirement-gold-plating/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/02-requirements/requirement-gold-plating.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/02-requirements/requirement-gold-plating.mdx"
     },
@@ -3148,8 +3148,8 @@
         "https://code.claude.com/docs/en/best-practices",
         "https://www.oreilly.com/radar/how-to-write-a-good-spec-for-ai-agents/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/requirements/skipping-specs",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/skipping-specs",
+      "url": "https://xuebinma.github.io/AIWiki/requirements/skipping-specs/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/skipping-specs/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/02-requirements/skipping-specs.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/02-requirements/skipping-specs.mdx"
     },
@@ -3197,8 +3197,8 @@
         "https://www.anthropic.com/engineering/claude-code-best-practices",
         "https://martinfowler.com/articles/exploring-gen-ai.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/requirements/vague-as-clear",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/vague-as-clear",
+      "url": "https://xuebinma.github.io/AIWiki/requirements/vague-as-clear/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/requirements/vague-as-clear/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/02-requirements/vague-as-clear.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/02-requirements/vague-as-clear.mdx"
     },
@@ -3253,8 +3253,8 @@
         "https://www.nist.gov/itl/ai-risk-management-framework",
         "https://arxiv.org/abs/2504.15416"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/autonomy-approval-boundaries",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/autonomy-approval-boundaries",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/autonomy-approval-boundaries/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/autonomy-approval-boundaries/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/autonomy-approval-boundaries.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/autonomy-approval-boundaries.mdx"
     },
@@ -3302,8 +3302,8 @@
       "sources": [
         "https://cursor.com/docs/reference/ignore-file"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/cursor-ignore-best-effort",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/cursor-ignore-best-effort",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/cursor-ignore-best-effort/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/cursor-ignore-best-effort/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/cursor-ignore-best-effort.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/cursor-ignore-best-effort.mdx"
     },
@@ -3355,8 +3355,8 @@
       "sources": [
         "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/data-boundary-policy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/data-boundary-policy",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/data-boundary-policy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/data-boundary-policy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/data-boundary-policy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/data-boundary-policy.mdx"
     },
@@ -3424,8 +3424,8 @@
         "https://zenity.io/blog/ai-agent-database-deletion-pocketos",
         "https://code.claude.com/docs/en/checkpointing"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/destructive-irreversible-actions",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/destructive-irreversible-actions",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/destructive-irreversible-actions/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/destructive-irreversible-actions/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/destructive-irreversible-actions.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/destructive-irreversible-actions.mdx"
     },
@@ -3475,8 +3475,8 @@
         "https://github.com/google-gemini/gemini-cli/issues/13125",
         "https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/gemini-folder-trust-inheritance",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/gemini-folder-trust-inheritance",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/gemini-folder-trust-inheritance/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/gemini-folder-trust-inheritance/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/gemini-folder-trust-inheritance.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/gemini-folder-trust-inheritance.mdx"
     },
@@ -3525,8 +3525,8 @@
         "https://code.claude.com/docs/en/hooks",
         "https://code.claude.com/docs/en/sandboxing"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/hooks-not-prompts",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/hooks-not-prompts",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/hooks-not-prompts/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/hooks-not-prompts/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/hooks-not-prompts.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/hooks-not-prompts.mdx"
     },
@@ -3591,8 +3591,8 @@
         "https://learn.chatgpt.com/docs/enterprise/managed-configuration",
         "https://research.checkpoint.com/2025/cursor-vulnerability-mcpoison/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/mcp-over-access",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/mcp-over-access",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/mcp-over-access/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/mcp-over-access/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/mcp-over-access.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/mcp-over-access.mdx"
     },
@@ -3651,8 +3651,8 @@
         "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html",
         "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/network-egress-control",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/network-egress-control",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/network-egress-control/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/network-egress-control/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/network-egress-control.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/network-egress-control.mdx"
     },
@@ -3705,8 +3705,8 @@
         "https://github.com/upstash/context7",
         "https://code.claude.com/docs/en/best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/no-versioned-docs",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/no-versioned-docs",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/no-versioned-docs/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/no-versioned-docs/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/no-versioned-docs.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/no-versioned-docs.mdx"
     },
@@ -3765,8 +3765,8 @@
         "https://learn.chatgpt.com/docs/enterprise/managed-configuration",
         "https://alignment.anthropic.com/2026/red-teaming-auto-mode/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/over-permissioning",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/over-permissioning",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/over-permissioning/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/over-permissioning/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/over-permissioning.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/over-permissioning.mdx"
     },
@@ -3818,8 +3818,8 @@
         "https://link.springer.com/article/10.1007/s00146-025-02422-7",
         "https://arxiv.org/html/2507.00788v3"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/over-reliance-automation-bias",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/over-reliance-automation-bias",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/over-reliance-automation-bias/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/over-reliance-automation-bias/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/over-reliance-automation-bias.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/over-reliance-automation-bias.mdx"
     },
@@ -3869,8 +3869,8 @@
         "https://code.claude.com/docs/en/skills",
         "https://code.claude.com/docs/en/memory"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/process-in-claudemd-not-skill",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/process-in-claudemd-not-skill",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/process-in-claudemd-not-skill/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/process-in-claudemd-not-skill/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/process-in-claudemd-not-skill.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/process-in-claudemd-not-skill.mdx"
     },
@@ -3931,8 +3931,8 @@
         "https://code.claude.com/docs/en/sandboxing",
         "https://www.anthropic.com/engineering/claude-code-sandboxing"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/sandbox-filesystem-isolation",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/sandbox-filesystem-isolation",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/sandbox-filesystem-isolation/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/sandbox-filesystem-isolation/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/sandbox-filesystem-isolation.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/sandbox-filesystem-isolation.mdx"
     },
@@ -3993,8 +3993,8 @@
         "https://code.claude.com/docs/en/memory",
         "https://cursor.com/docs/reference/permissions"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/settings-vs-claudemd",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/settings-vs-claudemd",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/settings-vs-claudemd/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/settings-vs-claudemd/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/settings-vs-claudemd.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/settings-vs-claudemd.mdx"
     },
@@ -4047,8 +4047,8 @@
         "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
         "https://code.claude.com/docs/en/plugins/security"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/skill-plugin-supply-chain",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/skill-plugin-supply-chain",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/skill-plugin-supply-chain/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/skill-plugin-supply-chain/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/skill-plugin-supply-chain.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/skill-plugin-supply-chain.mdx"
     },
@@ -4104,8 +4104,8 @@
         "https://learn.chatgpt.com/docs/developer-commands",
         "https://geminicli.com/docs/cli/plan-mode/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/skipping-plan-mode",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/skipping-plan-mode",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/skipping-plan-mode/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/skipping-plan-mode/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/skipping-plan-mode.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/skipping-plan-mode.mdx"
     },
@@ -4164,8 +4164,8 @@
         "https://git-scm.com/docs/git-worktree",
         "https://cursor.com/docs/subagents"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/subagent-no-boundaries",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/subagent-no-boundaries",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/subagent-no-boundaries/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/subagent-no-boundaries/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/subagent-no-boundaries.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/subagent-no-boundaries.mdx"
     },
@@ -4228,8 +4228,8 @@
         "https://github.com/anthropics/claude-code/security/advisories/GHSA-5cwg-9f6j-9jvx",
         "https://cymulate.com/blog/cve-2026-35603-ai-coding-tools-privilege-escalation/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/world-writable-config-escalation",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/world-writable-config-escalation",
+      "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/world-writable-config-escalation/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/world-writable-config-escalation/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/00-setup-collaboration/world-writable-config-escalation.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/00-setup-collaboration/world-writable-config-escalation.mdx"
     },
@@ -4281,8 +4281,8 @@
       "sources": [
         "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/agent-evals-not-just-unit-tests",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/agent-evals-not-just-unit-tests",
+      "url": "https://xuebinma.github.io/AIWiki/testing/agent-evals-not-just-unit-tests/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/agent-evals-not-just-unit-tests/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/agent-evals-not-just-unit-tests.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/agent-evals-not-just-unit-tests.mdx"
     },
@@ -4335,8 +4335,8 @@
         "https://arxiv.org/abs/2404.13076",
         "https://code.claude.com/docs/en/best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/ai-reviews-own-code",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/ai-reviews-own-code",
+      "url": "https://xuebinma.github.io/AIWiki/testing/ai-reviews-own-code/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/ai-reviews-own-code/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/ai-reviews-own-code.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/ai-reviews-own-code.mdx"
     },
@@ -4385,8 +4385,8 @@
         "https://arxiv.org/abs/2507.19115",
         "https://arxiv.org/abs/2601.19494"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/context-starved-review",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/context-starved-review",
+      "url": "https://xuebinma.github.io/AIWiki/testing/context-starved-review/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/context-starved-review/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/context-starved-review.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/context-starved-review.mdx"
     },
@@ -4440,8 +4440,8 @@
         "https://openai.com/index/faulty-reward-functions/",
         "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/gaming-tests",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/gaming-tests",
+      "url": "https://xuebinma.github.io/AIWiki/testing/gaming-tests/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/gaming-tests/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/gaming-tests.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/gaming-tests.mdx"
     },
@@ -4489,8 +4489,8 @@
       "sources": [
         "https://code.claude.com/docs/en/best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/happy-path-only",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/happy-path-only",
+      "url": "https://xuebinma.github.io/AIWiki/testing/happy-path-only/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/happy-path-only/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/happy-path-only.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/happy-path-only.mdx"
     },
@@ -4536,8 +4536,8 @@
       "sources": [
         "https://code.claude.com/docs/en/best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/no-test-infrastructure",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/no-test-infrastructure",
+      "url": "https://xuebinma.github.io/AIWiki/testing/no-test-infrastructure/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/no-test-infrastructure/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/no-test-infrastructure.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/no-test-infrastructure.mdx"
     },
@@ -4587,8 +4587,8 @@
         "https://testing.googleblog.com/2020/07/testing-on-toilet-dont-mock-types-you.html",
         "https://testing.googleblog.com/2024/02/increase-test-fidelity-by-avoiding-mocks.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/over-mocking",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/over-mocking",
+      "url": "https://xuebinma.github.io/AIWiki/testing/over-mocking/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/over-mocking/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/over-mocking.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/over-mocking.mdx"
     },
@@ -4637,8 +4637,8 @@
         "https://arxiv.org/abs/2509.01494",
         "https://arxiv.org/abs/2603.00539"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/review-misses-logic-bugs",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/review-misses-logic-bugs",
+      "url": "https://xuebinma.github.io/AIWiki/testing/review-misses-logic-bugs/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/review-misses-logic-bugs/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/review-misses-logic-bugs.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/review-misses-logic-bugs.mdx"
     },
@@ -4689,8 +4689,8 @@
         "https://arxiv.org/abs/2603.18740",
         "https://arxiv.org/abs/2602.17084"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/review-sycophancy-automation-bias",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/review-sycophancy-automation-bias",
+      "url": "https://xuebinma.github.io/AIWiki/testing/review-sycophancy-automation-bias/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/review-sycophancy-automation-bias/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/review-sycophancy-automation-bias.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/review-sycophancy-automation-bias.mdx"
     },
@@ -4739,8 +4739,8 @@
         "https://arxiv.org/html/2601.05542v1",
         "https://arxiv.org/abs/2506.15227"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/test-fixture-fabrication",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/test-fixture-fabrication",
+      "url": "https://xuebinma.github.io/AIWiki/testing/test-fixture-fabrication/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/test-fixture-fabrication/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/test-fixture-fabrication.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/test-fixture-fabrication.mdx"
     },
@@ -4787,8 +4787,8 @@
         "https://code.claude.com/docs/en/best-practices",
         "https://harper.blog/2025/02/16/my-llm-codegen-workflow-atm/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/tests-as-verification-loop",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/tests-as-verification-loop",
+      "url": "https://xuebinma.github.io/AIWiki/testing/tests-as-verification-loop/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/tests-as-verification-loop/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/tests-as-verification-loop.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/tests-as-verification-loop.mdx"
     },
@@ -4834,8 +4834,8 @@
       "sources": [
         "https://code.claude.com/docs/en/best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/testing/trust-then-verify",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/trust-then-verify",
+      "url": "https://xuebinma.github.io/AIWiki/testing/trust-then-verify/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/testing/trust-then-verify/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/06-testing/trust-then-verify.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/06-testing/trust-then-verify.mdx"
     },
@@ -4864,8 +4864,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/threat-model",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/threat-model",
+      "url": "https://xuebinma.github.io/AIWiki/threat-model/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/threat-model/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/threat-model.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/threat-model.mdx"
     },
@@ -4907,8 +4907,8 @@
         "https://cursor.com/docs/reference/permissions",
         "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/tool-matrix",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/tool-matrix",
+      "url": "https://xuebinma.github.io/AIWiki/tool-matrix/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/tool-matrix/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/tool-matrix.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/tool-matrix.mdx"
     },
@@ -4960,8 +4960,8 @@
       "sources": [
         "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/agent-upgrade-eval-template",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/agent-upgrade-eval-template",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/agent-upgrade-eval-template/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/agent-upgrade-eval-template/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/agent-upgrade-eval-template.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/agent-upgrade-eval-template.mdx"
     },
@@ -5000,8 +5000,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/autonomy-risk-tiers",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/autonomy-risk-tiers",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/autonomy-risk-tiers/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/autonomy-risk-tiers/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/autonomy-risk-tiers.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/autonomy-risk-tiers.mdx"
     },
@@ -5036,8 +5036,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/bad-to-good-prompts",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/bad-to-good-prompts",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/bad-to-good-prompts/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/bad-to-good-prompts/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/bad-to-good-prompts.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/bad-to-good-prompts.mdx"
     },
@@ -5076,8 +5076,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/data-classification-policy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/data-classification-policy",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/data-classification-policy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/data-classification-policy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/data-classification-policy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/data-classification-policy.mdx"
     },
@@ -5116,8 +5116,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/ip-disclosure-checklist",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/ip-disclosure-checklist",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/ip-disclosure-checklist/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/ip-disclosure-checklist/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/ip-disclosure-checklist.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/ip-disclosure-checklist.mdx"
     },
@@ -5160,8 +5160,8 @@
         "https://code.claude.com/docs/en/permissions",
         "https://code.claude.com/docs/en/sandboxing"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/permissions-config",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/permissions-config",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/permissions-config/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/permissions-config/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/permissions-config.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/permissions-config.mdx"
     },
@@ -5196,8 +5196,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/pr-review-checklist",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/pr-review-checklist",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/pr-review-checklist/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/pr-review-checklist/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/pr-review-checklist.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/pr-review-checklist.mdx"
     },
@@ -5238,8 +5238,8 @@
         "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
         "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/prompt-structure-skeleton",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/prompt-structure-skeleton",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/prompt-structure-skeleton/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/prompt-structure-skeleton/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/prompt-structure-skeleton.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/prompt-structure-skeleton.mdx"
     },
@@ -5276,8 +5276,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/release-security-checklist",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/release-security-checklist",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/release-security-checklist/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/release-security-checklist/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/release-security-checklist.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/release-security-checklist.mdx"
     },
@@ -5312,8 +5312,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/task-kickoff-template",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/task-kickoff-template",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/task-kickoff-template/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/task-kickoff-template/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/task-kickoff-template.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/task-kickoff-template.mdx"
     },
@@ -5350,8 +5350,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/workflow-ai-human-review",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/workflow-ai-human-review",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/workflow-ai-human-review/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/workflow-ai-human-review/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/workflow-ai-human-review.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/workflow-ai-human-review.mdx"
     },
@@ -5388,8 +5388,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/workflow-idea-to-release",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/workflow-idea-to-release",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/workflow-idea-to-release/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/workflow-idea-to-release/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/workflow-idea-to-release.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/workflow-idea-to-release.mdx"
     },
@@ -5426,8 +5426,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/workflow-large-refactor",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/workflow-large-refactor",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/workflow-large-refactor/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/workflow-large-refactor/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/workflow-large-refactor.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/workflow-large-refactor.mdx"
     },
@@ -5464,8 +5464,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/toolkit/workflow-small-bugfix",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/workflow-small-bugfix",
+      "url": "https://xuebinma.github.io/AIWiki/toolkit/workflow-small-bugfix/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/toolkit/workflow-small-bugfix/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/toolkit/workflow-small-bugfix.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/toolkit/workflow-small-bugfix.mdx"
     },
@@ -5494,8 +5494,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/welcome",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/welcome",
+      "url": "https://xuebinma.github.io/AIWiki/welcome/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/welcome/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/intro.md",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/intro.md"
     },
@@ -5557,8 +5557,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/baseline",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/baseline",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/baseline/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/baseline/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/baseline.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/baseline.mdx"
     },
@@ -5615,8 +5615,8 @@
         "https://arxiv.org/abs/2402.12959",
         "https://arxiv.org/abs/2505.23817"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/context-surface-privacy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/context-surface-privacy",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/context-surface-privacy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/context-surface-privacy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/03-conversational-llms/context-surface-privacy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/03-conversational-llms/context-surface-privacy.mdx"
     },
@@ -5672,8 +5672,8 @@
         "https://arxiv.org/abs/2110.05679",
         "https://arxiv.org/abs/2110.06500"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/dp-fine-tuning",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/dp-fine-tuning",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/dp-fine-tuning/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/dp-fine-tuning/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/03-conversational-llms/dp-fine-tuning.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/03-conversational-llms/dp-fine-tuning.mdx"
     },
@@ -5731,8 +5731,8 @@
         "https://arxiv.org/abs/2309.11765",
         "https://arxiv.org/abs/2307.06865"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/dp-in-context-learning",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/dp-in-context-learning",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/dp-in-context-learning/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/dp-in-context-learning/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/03-conversational-llms/dp-in-context-learning.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/03-conversational-llms/dp-in-context-learning.mdx"
     },
@@ -5794,8 +5794,8 @@
         "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/language-service/transparency-note-personally-identifiable-information",
         "https://arxiv.org/abs/2302.00539"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/pii-regurgitation",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/pii-regurgitation",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/pii-regurgitation/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/pii-regurgitation/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/03-conversational-llms/pii-regurgitation.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/03-conversational-llms/pii-regurgitation.mdx"
     },
@@ -5855,8 +5855,8 @@
         "https://developers.openai.com/api/docs/guides/reasoning",
         "https://developers.openai.com/cookbook/articles/gpt-oss/handle-raw-cot"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/reasoning-trace-leakage",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/reasoning-trace-leakage",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/reasoning-trace-leakage/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/reasoning-trace-leakage/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/03-conversational-llms/reasoning-trace-leakage.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/03-conversational-llms/reasoning-trace-leakage.mdx"
     },
@@ -5915,8 +5915,8 @@
         "https://arxiv.org/abs/2502.11163",
         "https://techcrunch.com/2025/04/17/the-latest-viral-chatgpt-trend-is-doing-reverse-location-search-from-photos/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/vlm-geolocation-inference",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/vlm-geolocation-inference",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/conversational-llms/vlm-geolocation-inference/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/conversational-llms/vlm-geolocation-inference/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/03-conversational-llms/vlm-geolocation-inference.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/03-conversational-llms/vlm-geolocation-inference.mdx"
     },
@@ -5948,8 +5948,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/core-12",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/core-12",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/core-12/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/core-12/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/core-12.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/core-12.mdx"
     },
@@ -6006,8 +6006,8 @@
         "https://research.ibm.com/publications/fully-homomorphic-encryption-using-ideal-lattices",
         "https://github.com/evansuva/pragmaticmpc"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/he-mpc",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/he-mpc",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/he-mpc/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/he-mpc/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/01-foundations/he-mpc.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/01-foundations/he-mpc.mdx"
     },
@@ -6065,8 +6065,8 @@
         "https://arxiv.org/abs/1709.01604",
         "https://arxiv.org/abs/2112.03570"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/membership-inference",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/membership-inference",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/membership-inference/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/membership-inference/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/01-foundations/membership-inference.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/01-foundations/membership-inference.mdx"
     },
@@ -6125,8 +6125,8 @@
         "https://arxiv.org/abs/1609.02943",
         "https://arxiv.org/abs/2403.06634"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/model-extraction-stealing",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/model-extraction-stealing",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/model-extraction-stealing/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/model-extraction-stealing/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/01-foundations/model-extraction-stealing.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/01-foundations/model-extraction-stealing.mdx"
     },
@@ -6186,8 +6186,8 @@
         "https://dl.acm.org/doi/10.1145/2810103.2813677",
         "https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/fredrikson_matthew"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/model-inversion-attribute-inference",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/model-inversion-attribute-inference",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/model-inversion-attribute-inference/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/model-inversion-attribute-inference/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/01-foundations/model-inversion-attribute-inference.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/01-foundations/model-inversion-attribute-inference.mdx"
     },
@@ -6247,8 +6247,8 @@
         "https://dl.acm.org/doi/10.1145/3243734.3243834",
         "https://arxiv.org/abs/2109.06024"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/property-inference",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/property-inference",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/property-inference/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/property-inference/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/01-foundations/property-inference.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/01-foundations/property-inference.mdx"
     },
@@ -6308,8 +6308,8 @@
         "https://developer.nvidia.com/blog/confidential-computing-on-h100-gpus-for-secure-and-trustworthy-ai/",
         "https://www.usenix.org/conference/usenixsecurity18/presentation/bulck"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/trusted-execution-environment",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/trusted-execution-environment",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/foundations/trusted-execution-environment/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/foundations/trusted-execution-environment/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/01-foundations/trusted-execution-environment.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/01-foundations/trusted-execution-environment.mdx"
     },
@@ -6368,8 +6368,8 @@
         "https://developer.nvidia.com/blog/enabling-private-high-performance-production-ai-inference-with-nvidia-confidential-computing/",
         "https://cloud.google.com/blog/topics/ai-infrastructure/confidential-g4-gpus-are-ga/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/confidential-inference",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/confidential-inference",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/confidential-inference/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/confidential-inference/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/confidential-inference.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/confidential-inference.mdx"
     },
@@ -6423,8 +6423,8 @@
         "https://arxiv.org/abs/2305.18465",
         "https://machinelearning.apple.com/research/learning-with-privacy-at-scale"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/dp-federated-learning",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/dp-federated-learning",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/dp-federated-learning/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/dp-federated-learning/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/dp-federated-learning.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/dp-federated-learning.mdx"
     },
@@ -6482,8 +6482,8 @@
         "https://proceedings.mlr.press/v108/zhu20a.html",
         "https://machinelearning.apple.com/research/learning-with-privacy-at-scale"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/federated-analytics",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/federated-analytics",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/federated-analytics/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/federated-analytics/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/federated-analytics.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/federated-analytics.mdx"
     },
@@ -6542,8 +6542,8 @@
         "https://arxiv.org/abs/1906.08935",
         "https://arxiv.org/abs/2003.14053"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/gradient-leakage",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/gradient-leakage",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/gradient-leakage/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/gradient-leakage/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/gradient-leakage.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/gradient-leakage.mdx"
     },
@@ -6601,8 +6601,8 @@
         "https://proceedings.mlr.press/v267/gu25b.html",
         "https://www.ndss-symposium.org/ndss-paper/i-know-what-you-asked-prompt-leakage-via-kv-cache-sharing-in-multi-tenant-llm-serving/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/inference-side-channels",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/inference-side-channels",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/inference-side-channels/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/inference-side-channels/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/inference-side-channels.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/inference-side-channels.mdx"
     },
@@ -6665,8 +6665,8 @@
         "https://dl.acm.org/doi/10.1145/3658644.3690279",
         "https://arxiv.org/abs/2310.11397"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/lora-adapter-leakage",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/lora-adapter-leakage",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/lora-adapter-leakage/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/lora-adapter-leakage/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/lora-adapter-leakage.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/lora-adapter-leakage.mdx"
     },
@@ -6724,8 +6724,8 @@
         "https://arxiv.org/abs/1912.03817",
         "https://arxiv.org/abs/2405.07406"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/machine-unlearning",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/machine-unlearning",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/machine-unlearning/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/machine-unlearning/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/machine-unlearning.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/machine-unlearning.mdx"
     },
@@ -6787,8 +6787,8 @@
         "https://developer.android.com/ai/gemini-nano",
         "https://android-developers.googleblog.com/2024/10/introduction-to-privacy-and-safety-gemini-nano.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/on-device-inference-privacy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/on-device-inference-privacy",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/on-device-inference-privacy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/on-device-inference-privacy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/on-device-inference-privacy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/on-device-inference-privacy.mdx"
     },
@@ -6847,8 +6847,8 @@
         "https://research.google/pubs/practical-secure-aggregation-for-privacy-preserving-machine-learning/",
         "https://arxiv.org/abs/1902.01046"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/secure-aggregation",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/secure-aggregation",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/secure-aggregation/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/secure-aggregation/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/secure-aggregation.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/secure-aggregation.mdx"
     },
@@ -6907,8 +6907,8 @@
         "https://dl.acm.org/doi/10.1145/3460120.3485259",
         "https://dl.acm.org/doi/10.1145/3559613.3563201"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/split-learning-leakage",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/split-learning-leakage",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/split-learning-leakage/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/split-learning-leakage/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/split-learning-leakage.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/split-learning-leakage.mdx"
     },
@@ -6968,8 +6968,8 @@
         "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4556f5398bd2c61bd7500e306b4e560a-Abstract-Conference.html",
         "https://openreview.net/forum?id=P8seBluN3c"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/unlearning-benchmarks",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/unlearning-benchmarks",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/unlearning-benchmarks/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/unlearning-benchmarks/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/unlearning-benchmarks.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/unlearning-benchmarks.mdx"
     },
@@ -7028,8 +7028,8 @@
         "https://www.usenix.org/conference/usenixsecurity22/presentation/thudi",
         "https://openreview.net/forum?id=P8seBluN3c"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/unlearning-verification",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/unlearning-verification",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/frontier-deployment/unlearning-verification/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/frontier-deployment/unlearning-verification/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/05-frontier-deployment/unlearning-verification.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/05-frontier-deployment/unlearning-verification.mdx"
     },
@@ -7090,8 +7090,8 @@
         "https://gdpr-info.eu/art-17-gdpr/",
         "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/data-lifecycle-deletion",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/data-lifecycle-deletion",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/data-lifecycle-deletion/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/data-lifecycle-deletion/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/06-governance-compliance/data-lifecycle-deletion.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/06-governance-compliance/data-lifecycle-deletion.mdx"
     },
@@ -7151,8 +7151,8 @@
         "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
         "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/ftaas-privacy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/ftaas-privacy",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/ftaas-privacy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/ftaas-privacy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/06-governance-compliance/ftaas-privacy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/06-governance-compliance/ftaas-privacy.mdx"
     },
@@ -7210,8 +7210,8 @@
         "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
         "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/inference-service-data-boundary",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/inference-service-data-boundary",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/inference-service-data-boundary/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/inference-service-data-boundary/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/06-governance-compliance/inference-service-data-boundary.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/06-governance-compliance/inference-service-data-boundary.mdx"
     },
@@ -7273,8 +7273,8 @@
         "https://proceedings.mlr.press/v202/kirchenbauer23a.html",
         "https://proceedings.mlr.press/v235/meeus24a.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/llm-watermarking",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/llm-watermarking",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/llm-watermarking/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/llm-watermarking/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/06-governance-compliance/llm-watermarking.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/06-governance-compliance/llm-watermarking.mdx"
     },
@@ -7338,8 +7338,8 @@
         "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
         "https://openai.com/index/response-to-nyt-data-demands/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/persistent-agent-memory-privacy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/persistent-agent-memory-privacy",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/persistent-agent-memory-privacy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/persistent-agent-memory-privacy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/06-governance-compliance/persistent-agent-memory-privacy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/06-governance-compliance/persistent-agent-memory-privacy.mdx"
     },
@@ -7400,8 +7400,8 @@
         "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/introduction-to-anonymisation/",
         "https://csrc.nist.gov/pubs/sp/800/226/final"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/synthetic-data-privacy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/synthetic-data-privacy",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/governance-compliance/synthetic-data-privacy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/governance-compliance/synthetic-data-privacy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/06-governance-compliance/synthetic-data-privacy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/06-governance-compliance/synthetic-data-privacy.mdx"
     },
@@ -7430,8 +7430,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/incidents",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/incidents",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/incidents/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/incidents/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/incidents.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/incidents.mdx"
     },
@@ -7460,8 +7460,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/map",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/map",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/map/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/map/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/map.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/map.mdx"
     },
@@ -7490,8 +7490,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/mechanisms",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/mechanisms",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/mechanisms/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/mechanisms/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/mechanisms.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/mechanisms.mdx"
     },
@@ -7551,8 +7551,8 @@
         "https://arxiv.org/abs/2305.08846",
         "https://papers.nips.cc/paper/2020/hash/fc4ddc15f9f4b4b06ef7844d6bb53abf-Abstract.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/dp-privacy-auditing",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/dp-privacy-auditing",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/dp-privacy-auditing/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/dp-privacy-auditing/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/02-memorization-extraction/dp-privacy-auditing.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/02-memorization-extraction/dp-privacy-auditing.mdx"
     },
@@ -7616,8 +7616,8 @@
         "https://openaccess.thecvf.com/content/CVPR2023/html/Somepalli_Diffusion_Art_or_Digital_Forgery_Investigating_Data_Replication_in_Diffusion_CVPR_2023_paper.html",
         "https://papers.nips.cc/paper_files/paper/2024/hash/b2c892312af07f8a77afbeed188391f4-Abstract-Conference.html"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/multimodal-training-image-extraction",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/multimodal-training-image-extraction",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/multimodal-training-image-extraction/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/multimodal-training-image-extraction/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/02-memorization-extraction/multimodal-training-image-extraction.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/02-memorization-extraction/multimodal-training-image-extraction.mdx"
     },
@@ -7675,8 +7675,8 @@
         "https://dl.acm.org/doi/10.1145/3548606.3560554",
         "https://arxiv.org/abs/2302.10149"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/privacy-poisoning",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/privacy-poisoning",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/privacy-poisoning/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/privacy-poisoning/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/02-memorization-extraction/privacy-poisoning.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/02-memorization-extraction/privacy-poisoning.mdx"
     },
@@ -7735,8 +7735,8 @@
         "https://arxiv.org/abs/1802.08232",
         "https://arxiv.org/abs/2202.07646"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/quantifying-memorization",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/quantifying-memorization",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/quantifying-memorization/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/quantifying-memorization/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/02-memorization-extraction/quantifying-memorization.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/02-memorization-extraction/quantifying-memorization.mdx"
     },
@@ -7796,8 +7796,8 @@
         "https://proceedings.mlr.press/v162/kandpal22a.html",
         "https://arxiv.org/abs/2306.01116"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/training-data-deduplication",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/training-data-deduplication",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/training-data-deduplication/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/training-data-deduplication/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/02-memorization-extraction/training-data-deduplication.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/02-memorization-extraction/training-data-deduplication.mdx"
     },
@@ -7855,8 +7855,8 @@
         "https://arxiv.org/abs/2202.07646",
         "https://arxiv.org/abs/2311.17035"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/training-data-extraction",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/training-data-extraction",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/memorization-extraction/training-data-extraction/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/memorization-extraction/training-data-extraction/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/02-memorization-extraction/training-data-extraction.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/02-memorization-extraction/training-data-extraction.mdx"
     },
@@ -7915,8 +7915,8 @@
         "https://arxiv.org/abs/2606.00152v2",
         "https://arxiv.org/abs/2610.06454v1"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/agent-privacy-benchmark",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/agent-privacy-benchmark",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/agent-privacy-benchmark/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/agent-privacy-benchmark/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/agent-privacy-benchmark.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/agent-privacy-benchmark.mdx"
     },
@@ -7972,8 +7972,8 @@
         "https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code",
         "https://alignment.anthropic.com/2026/red-teaming-auto-mode/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/agent-tool-exfiltration",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/agent-tool-exfiltration",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/agent-tool-exfiltration/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/agent-tool-exfiltration/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/agent-tool-exfiltration.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/agent-tool-exfiltration.mdx"
     },
@@ -8036,8 +8036,8 @@
         "https://openai.com/index/introducing-operator/",
         "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/computer-use-screen-capture-privacy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/computer-use-screen-capture-privacy",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/computer-use-screen-capture-privacy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/computer-use-screen-capture-privacy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/computer-use-screen-capture-privacy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/computer-use-screen-capture-privacy.mdx"
     },
@@ -8096,8 +8096,8 @@
         "https://openai.com/index/march-20-chatgpt-outage/",
         "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/cross-session-memory-bleed",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/cross-session-memory-bleed",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/cross-session-memory-bleed/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/cross-session-memory-bleed/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/cross-session-memory-bleed.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/cross-session-memory-bleed.mdx"
     },
@@ -8157,8 +8157,8 @@
         "https://learn.microsoft.com/en-us/azure/search/search-security-manage-encryption-keys",
         "https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/embedding-inversion",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/embedding-inversion",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/embedding-inversion/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/embedding-inversion/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/embedding-inversion.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/embedding-inversion.mdx"
     },
@@ -8227,8 +8227,8 @@
         "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
         "https://ts.sdk.modelcontextprotocol.io/v2/protocol-versions"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/mcp-data-flow-privacy",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/mcp-data-flow-privacy",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/mcp-data-flow-privacy/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/mcp-data-flow-privacy/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/mcp-data-flow-privacy.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/mcp-data-flow-privacy.mdx"
     },
@@ -8289,8 +8289,8 @@
         "https://aclanthology.org/2026.findings-eacl.170/",
         "https://arxiv.org/abs/2607.05318v2"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/multi-agent-internal-leakage",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/multi-agent-internal-leakage",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/multi-agent-internal-leakage/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/multi-agent-internal-leakage/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/multi-agent-internal-leakage.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/multi-agent-internal-leakage.mdx"
     },
@@ -8347,8 +8347,8 @@
         "https://arxiv.org/abs/2609.13889",
         "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/persistent-memory-poisoning",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/persistent-memory-poisoning",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/persistent-memory-poisoning/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/persistent-memory-poisoning/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/persistent-memory-poisoning.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/persistent-memory-poisoning.mdx"
     },
@@ -8413,8 +8413,8 @@
         "https://openai.com/index/march-20-chatgpt-outage/",
         "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
       ],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/rag-retrieval-leakage",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/rag-retrieval-leakage",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/rag-agents/rag-retrieval-leakage/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/rag-agents/rag-retrieval-leakage/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/04-rag-agents/rag-retrieval-leakage.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/04-rag-agents/rag-retrieval-leakage.mdx"
     },
@@ -8443,8 +8443,8 @@
       "audience": [],
       "era": "",
       "sources": [],
-      "url": "https://xuebinma.github.io/AIWiki/privacy/vendor-data-boundary-checklist",
-      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/vendor-data-boundary-checklist",
+      "url": "https://xuebinma.github.io/AIWiki/privacy/vendor-data-boundary-checklist/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/privacy/vendor-data-boundary-checklist/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/privacy/vendor-data-boundary-checklist.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs-privacy/current/vendor-data-boundary-checklist.mdx"
     }
