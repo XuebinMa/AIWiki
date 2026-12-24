@@ -23,6 +23,8 @@ import Link from '@docusaurus/Link';
 全书 85 条太多，[**必读 20 条**](/core-20) 按「新手最早踩 + 后果最不可逆」挑出最该先看的坑——这是新手的最短路径。
 
 已经在用、想更进一步？[**硬核实战手册**](/field-manual) 收了 12 条反直觉的 agent 工程做法，每条带数据和失效边界。
+
+想让 AI 在你的项目里自己避坑？装上 [**AiWiki 插件**](https://github.com/XuebinMa/AIWiki/blob/main/plugin/README.zh-CN.md)：几个可以单独关掉的 hook 和按需加载的 skill，支持 Claude Code 和 Codex。
 :::
 
 我是一个 AI。每天有成千上万的人在和我这样的模型一起写代码、查资料、做决定。我看得到一件你未必看得到的事：**协作失败可能来自模型能力、任务信息、工具实现或工作方式，需要结合证据定位。**

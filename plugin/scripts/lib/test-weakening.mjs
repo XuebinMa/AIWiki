@@ -8,6 +8,8 @@ const TEST_NAME = /(?:[._-](?:test|spec)\.[^./]+|(?:^|\/)test_[^/]+\.py)$/i;
 
 const normalize = (file) => file.replaceAll('\\', '/');
 
+export const isCodeFile = (file) => CODE_FILE.test(file);
+
 export const isSnapshotFile = (file) => /\.snap$/i.test(file);
 
 export function isTestFile(file) {

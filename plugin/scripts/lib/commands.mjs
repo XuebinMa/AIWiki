@@ -21,9 +21,9 @@ const PREFIX = /^(?:\w+=\S*|time|env|nice|command|exec)\s+/;
 const SHELL_WRAPPER = /^(?:\S*\/)?(?:ba|z|da)?sh\s+-\w*c\s+(['"])([\s\S]*)\1$/;
 
 // Splits on shell operators outside quotes, so quoted text is never a command.
-const splitCommands = (line) => line.match(/(?:"(?:\\.|[^"\\])*"|'[^']*'|\\.|[^;&|\n"'\\])+/g) ?? [];
+export const splitCommands = (line) => line.match(/(?:"(?:\\.|[^"\\])*"|'[^']*'|\\.|[^;&|\n"'\\])+/g) ?? [];
 
-function stripPrefixes(command) {
+export function stripPrefixes(command) {
   const stripped = command.replace(PREFIX, '');
   return stripped === command ? command : stripPrefixes(stripped);
 }

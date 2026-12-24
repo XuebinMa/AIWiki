@@ -7,13 +7,15 @@ const HOOK_NAMES = ['reinject', 'guard-tests', 'guard-overwrite', 'verify-remind
 
 const MAX_OUTPUT = 64 * 1024 * 1024; // Node's 1 MB default would make large files look uncommitted.
 
-function git(cwd, ...args) {
+function gitRaw(cwd, ...args) {
   try {
-    return execFileSync('git', args, {cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: MAX_OUTPUT}).trim();
+    return execFileSync('git', args, {cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: MAX_OUTPUT});
   } catch {
     return undefined; // Not a repository, not tracked, or git is unavailable.
   }
 }
+
+const git = (cwd, ...args) => gitRaw(cwd, ...args)?.trim();
 
 // Codex started from inside Claude Code inherits CLAUDE_PROJECT_DIR, which may name another project.
 const hostRoot = () => (isCodex ? undefined : process.env.CLAUDE_PROJECT_DIR);
@@ -26,6 +28,19 @@ export const isRepository = (root) => git(root, 'rev-parse', '--git-dir') !== un
 
 /** The file as of the last commit, or undefined if it is not in it. */
 export const committedText = (root, file) => git(root, 'show', `HEAD:./${path.relative(root, file).replaceAll('\\', '/')}`);
+
+/** Lists files in the project that differ from the last commit: [{file, isNew, isDeleted}]. Empty outside git. */
+export function uncommittedFiles(root) {
+  // Without --no-optional-locks, this could make a git command running in parallel fail.
+  const status = gitRaw(root, '--no-optional-locks', 'status', '--porcelain', '-z', '--no-renames', '--untracked-files=all', '--', '.');
+  if (!status) return [];
+  const top = git(root, 'rev-parse', '--show-toplevel');
+  return status.split('\0').filter(Boolean).map((entry) => ({
+    file: path.join(top, entry.slice(3)),
+    isNew: /^(?:\?\?|A)/.test(entry),
+    isDeleted: entry.slice(0, 2).includes('D'),
+  }));
+}
 
 export function isInside(root, file) {
   const relative = path.relative(root, path.resolve(root, file));
