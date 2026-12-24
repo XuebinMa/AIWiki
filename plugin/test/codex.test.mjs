@@ -87,7 +87,7 @@ test('both hook manifests call scripts that exist', () => {
   const scripts = readdirSync(new URL('../scripts/', import.meta.url));
   for (const name of ['hooks.json', 'codex.json']) {
     const used = [...read(name).matchAll(/scripts\/([\w-]+\.mjs)/g)].map(([, script]) => script);
-    assert.deepEqual([...new Set(used)].sort(), ['guard-tests.mjs', 'reinject.mjs', 'verify-reminder.mjs']);
+    assert.deepEqual([...new Set(used)].sort(), ['guard-overwrite.mjs', 'guard-tests.mjs', 'reinject.mjs', 'verify-reminder.mjs']);
     for (const script of used) assert.ok(scripts.includes(script), script);
   }
 });

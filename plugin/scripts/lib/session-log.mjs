@@ -1,5 +1,5 @@
 // Append-only log per session. Appending keeps parallel hooks from overwriting
-// each other. It stores event names and hashes only: no code, commands, or paths.
+// each other. It stores event names, times, and hashes only: no code, commands, or paths.
 import {createHash} from 'node:crypto';
 import {appendFileSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync} from 'node:fs';
 import {tmpdir} from 'node:os';
@@ -16,7 +16,7 @@ const logFile = (sessionId) => path.join(directory(), `${digest(sessionId)}.json
 
 export function record(sessionId, event) {
   mkdirSync(directory(), {recursive: true});
-  appendFileSync(logFile(sessionId), `${JSON.stringify(event)}\n`);
+  appendFileSync(logFile(sessionId), `${JSON.stringify({...event, at: Date.now()})}\n`);
 }
 
 export function readLog(sessionId) {

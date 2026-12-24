@@ -72,6 +72,9 @@ jobs:
       - name: 插件测试（hook 的解析、判断与输出）
         run: npm run test:plugin
 
+      - name: 插件来源链接（skill 引用的条目必须存在）
+        run: npm run check:plugin
+
       - name: 安装 MCP 示例依赖（使用现有锁文件）
         run: npm ci --prefix mcp --ignore-scripts
 

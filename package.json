@@ -22,6 +22,7 @@
     "check:mirror-deep": "node scripts/check-mirror-deep.js",
     "check:counts": "node scripts/check-counts.js",
     "check:content": "node scripts/check-content.js",
+    "check:plugin": "node scripts/check-plugin-links.js",
     "review:queue": "node scripts/check-content.js --review-queue",
     "test:mcp": "node --test mcp/test/*.test.js",
     "test:plugin": "node --test plugin/test/*.test.mjs",

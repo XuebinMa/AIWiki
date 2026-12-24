@@ -3,11 +3,13 @@ import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import {isCodex} from './host.mjs';
 
-const HOOK_NAMES = ['reinject', 'guard-tests', 'verify-reminder'];
+const HOOK_NAMES = ['reinject', 'guard-tests', 'guard-overwrite', 'verify-reminder'];
+
+const MAX_OUTPUT = 64 * 1024 * 1024; // Node's 1 MB default would make large files look uncommitted.
 
 function git(cwd, ...args) {
   try {
-    return execFileSync('git', args, {cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']}).trim();
+    return execFileSync('git', args, {cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: MAX_OUTPUT}).trim();
   } catch {
     return undefined; // Not a repository, not tracked, or git is unavailable.
   }
@@ -19,6 +21,11 @@ const hostRoot = () => (isCodex ? undefined : process.env.CLAUDE_PROJECT_DIR);
 export const projectRoot = (cwd) => hostRoot() || git(cwd, 'rev-parse', '--show-toplevel') || cwd;
 
 export const isTracked = (root, file) => git(root, 'ls-files', '--error-unmatch', '--', file) !== undefined;
+
+export const isRepository = (root) => git(root, 'rev-parse', '--git-dir') !== undefined;
+
+/** The file as of the last commit, or undefined if it is not in it. */
+export const committedText = (root, file) => git(root, 'show', `HEAD:./${path.relative(root, file).replaceAll('\\', '/')}`);
 
 export function isInside(root, file) {
   const relative = path.relative(root, path.resolve(root, file));

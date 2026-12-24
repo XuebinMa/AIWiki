@@ -17,18 +17,22 @@ export function editedPaths(input) {
 
 function changesIn(input) {
   if (isPatch(input)) {
-    return parsePatch(input.tool_input.command).map((change) => ({file: change.file, apply: (before) => applyChange(before, change)}));
+    return parsePatch(input.tool_input.command).map((change) => ({file: change.file, whole: change.kind !== 'Update', apply: (before) => applyChange(before, change)}));
   }
   const {tool_name: tool, tool_input: args} = input;
-  return [{file: args.file_path, apply: (before) => ({before, after: tool === 'Write' ? args.content : applyEdit(before, args)})}];
+  return [{file: args.file_path, whole: tool === 'Write', apply: (before) => ({before, after: tool === 'Write' ? args.content : applyEdit(before, args)})}];
 }
 
-/** Describes pending edits to existing files: [{file, before, after}]. */
+/** Lists the files a finished tool call wrote or deleted as a whole. */
+export const replacedFiles = (input) =>
+  changesIn(input).filter(({whole}) => whole).map(({file}) => path.resolve(input.cwd, file));
+
+/** Describes pending edits to existing files: [{file, whole, before, after}]. */
 export function pendingEdits(input) {
-  return changesIn(input).flatMap(({file: name, apply}) => {
+  return changesIn(input).flatMap(({file: name, whole, apply}) => {
     const file = path.resolve(input.cwd, name);
     const current = readOptional(file);
     const edit = current === undefined ? undefined : apply(current);
-    return edit?.after === undefined ? [] : [{file, ...edit}];
+    return edit?.after === undefined ? [] : [{file, whole, ...edit}];
   });
 }

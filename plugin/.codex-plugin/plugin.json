@@ -1,6 +1,6 @@
 {
   "name": "aiwiki-guide",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "description": "Guards against common AI coding mistakes: weakened tests, unverified changes, constraints lost in compaction, and guessed requirements. Based on AiWiki.",
   "author": {
     "name": "Xuebin Ma",
