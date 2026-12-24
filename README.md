@@ -67,6 +67,7 @@ Coding entries follow one structure: **what I see you doing → why it happens �
 New here? A few ways in:
 
 - 🌐 **[Read the site](https://xuebinma.github.io/AIWiki/en/)** (English) · [中文站点](https://xuebinma.github.io/AIWiki/)
+- 🔬 **[Field manual](https://xuebinma.github.io/AIWiki/en/field-manual/)** — 12 counterintuitive agent engineering practices with data and limits, three with [runnable examples](./examples/README.md)
 - 🧭 **[Tool matrix](https://xuebinma.github.io/AIWiki/en/tool-matrix/)** — what differs between Claude Code, Cursor, Copilot, Codex, and Gemini
 - 👤 **[Browse by role](https://xuebinma.github.io/AIWiki/en/roles/)** — PM / architect / engineer / QA / ops
 - A few representative pitfalls: *Skipping plan mode and just letting me change things* · *Context-file overload* · *You ask me to "fix the test," I make it green instead of correct*

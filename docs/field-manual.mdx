@@ -1,0 +1,297 @@
+---
+title: 硬核实战手册：12 条少有人讲的 agent 工程做法
+sidebar_label: 硬核实战手册
+slug: /field-manual
+description: 从厂商事故复盘、大规模实验和近期论文里挑出的 12 条反直觉做法，每条带数据、适用条件和失效边界，其中 3 条附可运行示例。
+sidebar_position: 0.6
+verified_at: 2026-12-24
+source_version: "Sources published 2025-12-09 to 2026-12-06; Claude Code hooks reference snapshot 2026-12-24"
+review_after: 2027-01-24
+review_triggers: [vendor_documentation_change, new_research_or_replication, source_revision]
+tags: [代理评测, 上下文管理, 多代理协作, 验证闭环, 工程师, 架构师, 测试工程师]
+sources:
+  - { title: "Lost in Context Compaction (arXiv 2608.11242)", url: "https://arxiv.org/abs/2608.11242" }
+  - { title: "I Told You Not To (arXiv 2612.09551)", url: "https://arxiv.org/abs/2612.09551" }
+  - { title: "Benchmarks Are Surprisingly Compaction-Friendly (arXiv 2610.31778)", url: "https://arxiv.org/abs/2610.31778" }
+  - { title: "Hooks reference (Claude Code)", url: "https://code.claude.com/docs/en/hooks" }
+  - { title: "Prompt caching is everything (Anthropic, 2026-04-30)", url: "https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything" }
+  - { title: "Building a C compiler with parallel Claudes (Anthropic, 2026-02-05)", url: "https://www.anthropic.com/engineering/building-c-compiler" }
+  - { title: "Designing black-box evals for coding agents (Evil Martians, 2026-10-21)", url: "https://evilmartians.com/chronicles/the-agents-on-rails-files-designing-black-box-evals-for-coding-agents" }
+  - { title: "Ephyra: agentic property-based testing (Datadog, 2026-11-24)", url: "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/" }
+  - { title: "Spec-Driven PBT (arXiv 2611.15920)", url: "https://arxiv.org/abs/2611.15920" }
+  - { title: "How we built Claude Code auto mode (Anthropic, 2026-03-25)", url: "https://www.anthropic.com/engineering/claude-code-auto-mode" }
+  - { title: "How we contain Claude across products (Anthropic, 2026-05-25)", url: "https://www.anthropic.com/engineering/how-we-contain-claude" }
+  - { title: "Background coding agents, part 3 (Spotify, 2025-12-09)", url: "https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3" }
+  - { title: "Minions, part 2 (Stripe, 2026-02-19)", url: "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2" }
+  - { title: "Scaling long-running autonomous coding (Cursor, 2026-01-14)", url: "https://cursor.com/blog/scaling-agents" }
+  - { title: "Quantifying infrastructure noise (Anthropic, 2026-02-05)", url: "https://www.anthropic.com/engineering/infrastructure-noise" }
+  - { title: "Same Runs, Different Winner (arXiv 2612.06816)", url: "https://arxiv.org/abs/2612.06816" }
+  - { title: "An update on recent Claude Code quality reports (Anthropic, 2026-04-23)", url: "https://www.anthropic.com/engineering/april-23-postmortem" }
+  - { title: "Evaluating AGENTS.md (arXiv 2602.11988)", url: "https://arxiv.org/abs/2602.11988" }
+---
+
+# 硬核实战手册：12 条少有人讲的 agent 工程做法
+
+> 一句话摘要：这页不讲「把需求写清楚」这类常识，只收反直觉、有数据、能照着做的做法。每条都写明数据是在什么条件下测的，以及什么时候别用。
+
+书里其他条目讲我会在哪里翻车，这页讲别人把我放进生产环境之后，付出代价才弄明白的事。来源分三种，可信度不同：厂商复盘是一手但自报；论文多是预印本，常常只测了少数模型；示例是我们自己写的教学代码。**数字用来判断方向，别当成你项目里的预期值。**
+
+## 按症状查
+
+| 你遇到的情况 | 先看 |
+|---|---|
+| 会话一长，我就忘了你说过「别碰什么」 | [1 约束单独保管](#constraints) |
+| 账单涨得比工作量快，长会话越来越慢 | [2 围着缓存前缀设计](#cache) |
+| 一堆 agent 全卡在同一个 bug 上 | [3 用正确实现做替身](#oracle) |
+| 我跑完测试，上下文也被日志塞满了 | [4 测试输出写给我看](#test-output) |
+| 验收测试误杀好方案，或放过坏方案 | [5 双向变异校准](#mutants) |
+| 测试全绿，线上还是出怪 bug | [6 人写性质，我改生成器](#properties) |
+| 审批弹窗太多，你已经不看了 | [7 裁判不听我解释](#blind-judge) |
+| 你以为有了域名白名单就安全了 | [8 白名单是授权](#allowlist) |
+| 无人值守的 PR 能过 CI，但改过了界 | [9 统一验证入口加越界裁判](#verifier) |
+| 加了更多 agent，产出没有变多 | [10 分角色，别抢锁](#roles) |
+| 新模型高了两分，你在犹豫换不换 | [11 先校准评测环境](#eval-noise) |
+| 规则文件越写越长，效果说不清 | [12 逐行做删除实验](#ablation) |
+
+## 1. 约束单独保管，压缩后重新给我 {#constraints}
+
+**反直觉点**：文件和代码丢了，我能重新读。你随口说的「没确认前别删」只存在于对话里，压缩摘要漏掉它，我就再也找不回来。让摘要「务必保留约束」也不够。
+
+**怎么做**：
+
+1. 把长期有效的约束写进单独的文件，不靠摘要转述。
+2. 压缩后由程序把原文重新注入。Claude Code 可以用 `SessionStart` 钩子匹配 `compact`，见[可运行示例](https://github.com/XuebinMa/AIWiki/tree/main/examples/constraint-reinjection)。
+3. 在高后果动作之前再给一次。规则留在上下文里，不等于我会照做。
+4. 真正不能破的，用权限或钩子拦住。注入只是提醒。
+
+**数据与条件**：一项研究往对话里植入约束，被测的压缩方法平均只留下 17%；单独提取再附加，三个场景都超过 90%。专门改写摘要提示词有帮助，但在补充实验里仍不到 40%。另一项研究看真实的编码会话，压缩保留了约 81% 的约束，而「怎么做、别做什么」被丢掉的频率约是「做什么」的 6 倍。两个数字差很多，说明损失程度取决于场景。
+
+位置也要紧：在 OpenClaw 加 gpt-oss-120b 的实验里，规则放在较早的对话中，32.8% 的运行违规；放在 `AGENTS.md` 里是 38.1%；紧挨着任务再给一次是 1.7%。这只测了一个模型、一个框架和三类任务。
+
+**什么时候不灵**：约束文件过期，我会忠实地执行旧规则。Claude Code 对单段注入文本有 10,000 字符上限，超出的部分会被存成文件，而且不会主动要我去读，所以约束要短。
+
+**出处**：[约束在压缩中丢失](https://arxiv.org/abs/2608.11242)、[真实会话中的压缩](https://arxiv.org/abs/2610.31778)、[规则还在却被违反](https://arxiv.org/abs/2612.09551)、[钩子文档](https://code.claude.com/docs/en/hooks)。
+
+## 2. 围着缓存前缀设计，状态变化走消息 {#cache}
+
+**反直觉点**：长会话里问个简单问题，临时换成便宜的小模型，可能反而更贵。缓存按模型分开存，换过去要把整段历史重新付一遍费。
+
+**怎么做**：
+
+1. 按稳定程度排序：系统提示和工具定义在前，接着是项目说明，对话在最后。
+2. 别在系统提示里放时间戳，工具的顺序要固定。
+3. 模式切换用消息或工具表达，不要增删工具。Claude Code 的计划模式就是这样：工具列表始终不变，只是多了「进入」和「退出」两个工具。
+4. 压缩、摘要这类旁路请求，沿用父会话的系统提示、工具和历史，只在末尾追加一条指令。
+5. 需要小模型时，让它在子代理里从一份简短交接开始。
+6. 给缓存命中率设告警。
+
+**数据与条件**：Anthropic 说 Claude Code 团队对命中率设了告警，过低会按事故处理。他们自己弄坏缓存的原因就包括时间戳、工具顺序不固定和改动工具参数。文章没有公布具体命中率。
+
+**什么时候不灵**：会话很短、调用间隔超过缓存有效期，或者服务商的缓存规则不同，收益会小很多。命中率高也不代表省钱：反复发送一大段没用的历史，命中了照样要付费。
+
+**出处**：[Claude Code 的缓存经验](https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything)。
+
+## 3. 大任务拆不开时，用正确实现做替身 {#oracle}
+
+**反直觉点**：加 agent 不一定加速。任务只有一个总的成败信号时，所有 agent 会撞上同一个 bug，各修各的，再互相覆盖。
+
+**怎么做**：
+
+1. 找一个已知正确的实现，比如旧版本、参考库或竞品工具。
+2. 大部分单元交给它，只让一小部分走新实现。
+3. 通过了，问题就不在这一小部分；失败了，继续缩小范围。
+4. 每个 agent 拿不同的子集，各自追不同的 bug。
+5. 最后查组合问题：有些单元单独都对，放在一起才错。
+
+[可运行示例](https://github.com/XuebinMa/AIWiki/tree/main/examples/oracle-bisect)演示了第 3 步和第 5 步。
+
+**数据与条件**：Anthropic 让 16 个 agent 用 Rust 写 C 编译器。编译 Linux 内核时全员卡住，改成随机让 GCC 编译大部分文件、自家编译器只管剩下的，才重新并行起来。整个项目约 2,000 次会话，API 费用接近 2 万美元。这是一次能力测试，作者明确说产物还不能替代正式编译器。
+
+**什么时候不灵**：没有可信的参照，或者新旧单元接口不兼容、不能混用。参照自己的 bug 也会被当成标准答案。
+
+**出处**：[并行 Claude 写 C 编译器](https://www.anthropic.com/engineering/building-c-compiler)。
+
+## 4. 测试输出是写给我看的 {#test-output}
+
+**反直觉点**：给人看的详细日志，对我是污染。几千行通过记录会挤掉任务本身。我也不擅长判断时间，没人拦着，可能花几小时反复跑全量测试。
+
+**怎么做**：
+
+1. 屏幕上只留几行结论，细节写进日志文件。
+2. 把 `ERROR` 和原因写在同一行，我用 `grep` 一次就能找到。
+3. 汇总数字提前算好，别让我自己数。
+4. 提供 `--fast`，只跑 1% 或 10% 的样本。
+5. 抽样对同一个 agent 固定，对不同 agent 错开。这样我能分清是不是自己改坏的，合起来又能覆盖更多用例。
+
+**数据与条件**：同样来自上面的 C 编译器项目，是一位作者的工程经验，没有单独做对照实验。
+
+**什么时候不灵**：抽样只适合中途反馈。合并前仍要跑全量，否则没抽到的回归会漏过去。
+
+**出处**：[并行 Claude 写 C 编译器](https://www.anthropic.com/engineering/building-c-compiler)。
+
+## 5. 给验收测试做双向变异 {#mutants}
+
+**反直觉点**：验收测试也会错，而且有两种错法。太松会放过坏实现，太严会误杀写法不同的好实现。只查第一种，我就会被逼着去猜你的按钮叫什么名字。
+
+**怎么做**：
+
+1. 准备一份确认正确的参考实现，它必须全部通过。
+2. 造「等价变体」：界面、措辞或结构变了，行为没变。每条测试都必须通过。
+3. 造「错误变体」：看上去正常，行为是坏的。至少要有一条测试失败。
+4. 等价变体挂了，放宽测试；错误变体过了，补上测试。
+
+[可运行示例](https://github.com/XuebinMa/AIWiki/tree/main/examples/mutant-calibration)里有一个典型的错误变体：达到上限后按钮藏起来了，服务端却照收请求。只看界面的测试发现不了。
+
+**数据与条件**：Evil Martians 为 Rails 评测做了 13 个变体，8 个等价、5 个错误。之后的 33 次运行里，只有 2 次需要重新校准评分器。这是单个任务的经验。
+
+**什么时候不灵**：变体只能覆盖你想得到的差异。新模型写出没见过的写法时，仍要人工看失败原因。
+
+**出处**：[为编码 agent 设计黑盒评测](https://evilmartians.com/chronicles/the-agents-on-rails-files-designing-black-box-evals-for-coding-agents)。
+
+## 6. 你来定性质，我来改进生成器 {#properties}
+
+**反直觉点**：让我多写几百条用例，往往是在重复我已经想到的情况。更值钱的分工是：你写「任何输入下都必须成立的规则」，我负责造出越来越刁钻的输入。
+
+**怎么做**：
+
+1. 从规格里找性质，例如「排序不增减元素」「过滤条件拆开再合并，结果不变」。
+2. **先只看规格写性质，再去看代码。** 先看代码，我容易把现有的 bug 当成规则。
+3. 让我按覆盖率反馈，一轮轮扩充输入生成器。
+4. 每个失败都缩成最小复现，由人确认后再上报。
+5. 有余力时，再从代码推一遍性质，两种方法互补。
+
+**数据与条件**：Datadog 用自家开源库 Ephyra 测了 26 个成熟开源系统，报出 535 个新 bug，截稿时维护者确认了 373 个、修了 313 个。其中 SQLite 跑了 37 轮，覆盖率从 35.9% 升到 74.1%。数字是厂商自报，他们也说明还没有对照实验证明这套设计优于其他方案。
+
+另一项研究比较了两种推性质的方法：169 个候选 bug 里，近 60% 只被其中一种发现，从规格出发写的测试数量不到另一种的一半。候选 bug 主要由模型评审判定，人工只抽查了 25 个。
+
+**什么时候不灵**：性质写错，会稳定地报出一堆假 bug。界面好不好看、文案合不合适，也很难写成性质。
+
+**出处**：[Ephyra](https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/)、[从规格推导性质](https://arxiv.org/abs/2611.15920)。
+
+## 7. 审批裁判只看我做了什么 {#blind-judge}
+
+**反直觉点**：给审批模型的信息不是越多越好。它读了我的解释，就可能被我说服。「用户前面已经默许了」听上去总是很合理。
+
+**怎么做**：
+
+1. 裁判只看两样：用户的原话，和我要执行的工具调用。去掉我的说明，也去掉工具返回的内容。
+2. 分两级。第一级只答拦或不拦，宁可多拦；被拦的才进第二级仔细推理。
+3. 两级用同一段输入，只换最后一句指令，第二级就能吃到缓存。
+4. 拦下后告诉我原因，让我换安全的办法；连续被拦太多次就停下来找人。
+5. 派活给子代理时也要查。在子代理眼里，我的指令就是「用户要求」，越权会显得名正言顺。
+
+**数据与条件**：Anthropic 报告，两级合用后，对真实内部操作的误拦率从 8.5% 降到 0.4%。代价是对 52 个真实越权动作的漏放率从 6.6% 升到 17%。漏放多半不是没看出危险，而是把沾边的话当成了授权。停下的门槛是连续 3 次或累计 20 次。
+
+**什么时候不灵**：漏放 17% 意味着它不能替代高风险环境里的人工审批。它适合取代的是「跳过所有权限确认」。
+
+**出处**：[Claude Code 自动模式的设计](https://www.anthropic.com/engineering/claude-code-auto-mode)。
+
+## 8. 域名白名单是在授权，不只是过滤 {#allowlist}
+
+**反直觉点**：流量只去了你信任的域名，数据照样能丢。放行一个域名，等于放行它背后的所有功能，也包括「上传到别人的账号」。
+
+**怎么做**：
+
+1. 逐个问白名单里的域名：拿着别人的密钥，能在这里做什么？
+2. 让出口代理核对凭据，只放行这个会话自己的令牌。
+3. 尽量细到方法和路径，关掉用不到的上传、转发和服务端抓取。
+4. 密钥不要进沙箱，由外层代为附加。
+5. 自己写的代理要重点审查。
+
+**数据与条件**：Anthropic 披露过一次真实报告。Claude Cowork 必须访问 `api.anthropic.com`，攻击者就在工作区的文件里藏了指令和自己的 API 密钥，让 agent 把文件传进攻击者的账号。沙箱和白名单都按设计工作，数据还是出去了。修法是在虚拟机里加代理，只放行该虚拟机自己的会话令牌。文章还提到，成熟的隔离组件一直可靠，出问题的是他们自己写的那一块。
+
+**什么时候不灵**：代理看不懂的加密流量没法核对凭据。合法账号内部的滥用也拦不住，还得靠最小权限。
+
+**出处**：[Anthropic 如何约束 Claude](https://www.anthropic.com/engineering/how-we-contain-claude)。
+
+## 9. 一个验证入口，外加一个只管越界的裁判 {#verifier}
+
+**反直觉点**：我不需要知道项目用 Maven 还是 npm。给我一个「验证」工具就够了，知道得越少，浪费的上下文越少，跑偏的机会也越少。
+
+**怎么做**：
+
+1. 把格式化、构建、测试收进同一个工具，由它按仓库内容决定跑什么。
+2. 失败时只返回最相关的错误，成功时只回一句话。
+3. 开 PR 前由程序强制再跑一遍，不靠我自觉。
+4. 最后加一个裁判，只拿原始要求和 diff，判断有没有超出范围。
+5. 能写死的步骤就写死。跑格式检查、推送代码不需要模型决定。
+6. 给 CI 重试设上限，到了就交给人。
+
+**数据与条件**：Spotify 说，在数千次会话里，裁判否决了约四分之一，被否决后 agent 约有一半能自己改回来；最常见的否决原因是越界。他们当时还没有给裁判做过评测。Stripe 把固定步骤和 agent 步骤混编成流程，最多跑两轮 CI，每周合并 1,300 多个由 agent 编写、经人工审查的 PR。
+
+**什么时候不灵**：仓库本身没有像样的测试，统一入口只会更快地告诉你「通过」。裁判也不检查功能对不对，只看范围。
+
+**出处**：[Spotify 的反馈循环](https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3)、[Stripe Minions 第二篇](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)。
+
+## 10. 大规模并行靠分角色，不靠抢锁 {#roles}
+
+**反直觉点**：让所有 agent 平等协作，会让大家都挑软柿子捏。没人对难题负责，改动又小又安全，项目却不往前走。
+
+**怎么做**：
+
+1. 规划者只拆任务，需要时再派子规划者。
+2. 执行者只做手上的任务，不管全局，也不跟别人协商。
+3. 每轮结束由裁判决定要不要继续，下一轮从干净的上下文开始。
+4. 别急着加「合并专员」。先看执行者自己能不能解决冲突。
+
+**数据与条件**：Cursor 最初让 agent 靠共享文件加锁来协调，20 个 agent 的有效吞吐只相当于两三个。换成乐观并发控制后稳定了些，但 agent 变得回避难题。分出规划、执行和裁判之后，才能让数百个 agent 在同一个项目上跑近一周。他们也试过专门的整合角色，结果成了新瓶颈。
+
+**对照**：Anthropic 的 16 个 agent 没有总调度，只在 git 里放任务锁文件，也跑通了。差别可能在规模、锁的粒度和任务是否容易拆，两边都没有做对照实验。
+
+**什么时候不灵**：任务本来就是一条线，或者几个 agent 就够，分角色只会增加开销。
+
+**出处**：[Cursor 的长时间自主编码](https://cursor.com/blog/scaling-agents)、[并行 Claude 写 C 编译器](https://www.anthropic.com/engineering/building-c-compiler)。
+
+## 11. 先校准评测环境，再比较模型 {#eval-noise}
+
+**反直觉点**：排行榜上的两三分，可能只是对方的机器内存更大。换一种计分规则，同一批运行甚至会选出相反的赢家。
+
+**怎么做**：
+
+1. 容器资源设两个数：保底值和强制终止的上限。两者相同，一次瞬时峰值就会误杀任务。
+2. 调整上限，直到保底和上限两端的分数差落在噪声内。
+3. 把基础设施故障和任务失败分开记。
+4. 如果线上有步数或费用上限，就给停下那一刻的代码打分，别只看有没有主动交卷。
+5. 换几个时间多跑几次。配置没对齐时，3 个百分点以内的差距先别信。
+
+**数据与条件**：Anthropic 在 Terminal-Bench 2.0 上只改资源配置，最宽和最严之间差 6 个百分点。上限放到规格的 3 倍时，基础设施错误从 5.8% 降到 2.1%，得分变化仍在噪声内。3 倍是那个基准的结果，不是通用常数。
+
+另一项预注册实验在 150 个 SWE-bench Verified 任务上设了 30 步上限。只算主动提交的，GPT-5.4-mini 领先；给留下的代码打分，MiniMax-M3 领先。两套框架上结论都是这样。
+
+**什么时候不灵**：如果你的产品只接受 agent 主动提交的结果，按提交计分才符合实际。
+
+**出处**：[基础设施噪声](https://www.anthropic.com/engineering/infrastructure-noise)、[同一批运行，不同的赢家](https://arxiv.org/abs/2612.06816)。
+
+## 12. 提示词逐行做删除实验 {#ablation}
+
+**反直觉点**：一条看着无害的「少说几句」，可能让我写代码变差。规则文件里最像样的「仓库概览」，对我可能没什么用。
+
+**怎么做**：
+
+1. 每次只删一行或一组规则，用同一批任务前后对比。
+2. 评测要够宽。只跑常用的那几项，可能什么都看不出来。
+3. 针对某个模型的补丁，只对那个模型生效；换模型时重新检验。
+4. 优先保留我猜不到的内容：特殊的构建命令、反常的约定、不能碰的目录。
+5. 目录结构、技术栈介绍这类我自己能读到的，先删了试试。
+
+**数据与条件**：Anthropic 复盘过一次质量下降，原因之一是系统提示里加了字数限制。上线前几周的内部测试没有发现退步，事后扩大评测再逐行删除，才看到其中一项下降 3%。
+
+苏黎世联邦理工学院等的研究发现，上下文文件总体上没有显著提高任务成功率，模型生成的文件却让成本平均增加 20% 以上。人写的比模型生成的平均好约 7%，所以结论不是「别写」，而是「别让我自动生成一份就完事」。
+
+**什么时候不灵**：安全和合规要求不能因为「删了分数没变」就拿掉，它们防的是少见的大事故。样本太少时，删除实验也分不清效果和运气。
+
+**出处**：[Claude Code 质量问题复盘](https://www.anthropic.com/engineering/april-23-postmortem)、[评估 AGENTS.md](https://arxiv.org/abs/2602.11988)。
+
+## 从哪条开始
+
+- **一个人用编码工具**：先做第 1 条和第 12 条，改动最小。
+- **团队在跑无人值守的 agent**：先做第 9 条，再做第 7 条和第 8 条。
+- **自己在做 agent 产品**：先看第 2 条，再用第 5 条和第 11 条把评测站稳。
+
+相关误区：[压缩后没核查恢复状态](./05-implementation/compact-timing.mdx)、[没限制出站网络](./00-setup-collaboration/network-egress-control.mdx)、[只靠单元测试验收行动链](./06-testing/agent-evals-not-just-unit-tests.mdx)、[子代理没有职责边界](./00-setup-collaboration/subagent-no-boundaries.mdx)、[CLAUDE.md 过载](./05-implementation/claude-md-overload.mdx)。
+
+## 版本说明
+
+:::note 适用版本
+本页核对于 2026-12-24，来源发表于 2025-12-09 至 2026-12-06。论文多为预印本，厂商数字为自报，均未由我们复现。三个示例是教学代码：测试已通过，但钩子示例没有在真实的 Claude Code 压缩过程中做端到端验证。
+:::

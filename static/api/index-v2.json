@@ -1,9 +1,9 @@
 {
   "site": "https://xuebinma.github.io/AIWiki",
   "spec": "aiwiki-index-v2",
-  "source_revision": "sha256:3c963dcab6f80b473ca9a38eb7befcbf478d3901bd446678954a98d02fad8b7f",
+  "source_revision": "sha256:8bc02974fe9044f13abc985c4b59d5d8383a9b37badf74a5a191bbfbf9c8a14b",
   "source_commit": null,
-  "count": 162,
+  "count": 163,
   "entries": [
     {
       "id": "coding-pitfalls:ai-code-ip-ownership",
@@ -1649,6 +1649,75 @@
       "url_en": "https://xuebinma.github.io/AIWiki/en/detailed-design/style-drift/",
       "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/04-detailed-design/style-drift.mdx",
       "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/04-detailed-design/style-drift.mdx"
+    },
+    {
+      "id": "coding-pitfalls:field-manual",
+      "legacy_id": "field-manual",
+      "subject": "coding-pitfalls",
+      "kind": "page",
+      "title": "硬核实战手册：12 条少有人讲的 agent 工程做法",
+      "title_en": "Field manual: 12 agent engineering practices few people talk about",
+      "summary": "这页不讲「把需求写清楚」这类常识，只收反直觉、有数据、能照着做的做法。每条都写明数据是在什么条件下测的，以及什么时候别用。",
+      "summary_en": "this page skips common advice like \"write clear requirements\" and collects only practices that are counterintuitive, backed by data, and concrete enough to copy. Each one says what conditions the data came from and when to leave it alone.",
+      "tags": [
+        "代理评测",
+        "上下文管理",
+        "多代理协作",
+        "验证闭环",
+        "工程师",
+        "架构师",
+        "测试工程师"
+      ],
+      "tags_en": [
+        "agent evaluation",
+        "context management",
+        "multi-agent collaboration",
+        "verification loop",
+        "Engineer",
+        "Architect",
+        "QA Engineer"
+      ],
+      "phase": "",
+      "severity": "",
+      "evidence": "",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
+      "review_triggers": [
+        "vendor_documentation_change",
+        "new_research_or_replication",
+        "source_revision"
+      ],
+      "source_version": "Sources published 2025-12-09 to 2026-12-06; Claude Code hooks reference snapshot 2026-12-24",
+      "maturity": "",
+      "maturity_en": "",
+      "technique": "",
+      "attack_surface": "",
+      "audience": [],
+      "era": "",
+      "sources": [
+        "https://arxiv.org/abs/2608.11242",
+        "https://arxiv.org/abs/2612.09551",
+        "https://arxiv.org/abs/2610.31778",
+        "https://code.claude.com/docs/en/hooks",
+        "https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything",
+        "https://www.anthropic.com/engineering/building-c-compiler",
+        "https://evilmartians.com/chronicles/the-agents-on-rails-files-designing-black-box-evals-for-coding-agents",
+        "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+        "https://arxiv.org/abs/2611.15920",
+        "https://www.anthropic.com/engineering/claude-code-auto-mode",
+        "https://www.anthropic.com/engineering/how-we-contain-claude",
+        "https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3",
+        "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+        "https://cursor.com/blog/scaling-agents",
+        "https://www.anthropic.com/engineering/infrastructure-noise",
+        "https://arxiv.org/abs/2612.06816",
+        "https://www.anthropic.com/engineering/april-23-postmortem",
+        "https://arxiv.org/abs/2602.11988"
+      ],
+      "url": "https://xuebinma.github.io/AIWiki/field-manual/",
+      "url_en": "https://xuebinma.github.io/AIWiki/en/field-manual/",
+      "raw": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/docs/field-manual.mdx",
+      "raw_en": "https://raw.githubusercontent.com/XuebinMa/AIWiki/main/i18n/en/docusaurus-plugin-content-docs/current/field-manual.mdx"
     },
     {
       "id": "coding-pitfalls:ai-can-do-not-feasibility",

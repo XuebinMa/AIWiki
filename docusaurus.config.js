@@ -138,6 +138,7 @@ const config = {
                 sidebarId: 'wikiSidebar',
                 label: '误区总览（按阶段）',
               },
+              { to: '/field-manual', label: '硬核实战手册' },
               { to: '/roles', label: '按角色浏览' },
               { to: '/tool-matrix', label: '工具矩阵' },
               { to: '/mechanisms', label: '机制索引' },

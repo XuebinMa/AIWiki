@@ -19,6 +19,7 @@
 - ⬜ **后续策展专题**：AI Code Review 已完成；数据库迁移、多 agent 协作、成本治理可按需要评估聚合入口。已有 [schema 设计](docs/03-architecture/schema-design-sloppy.mdx)、[子代理边界](docs/00-setup-collaboration/subagent-no-boundaries.mdx)、[成本循环](docs/05-implementation/runaway-agent-loops.mdx)等正文，不等于这些专题页已经完成，也不应为专题重复立相同根因条目。
 - ⬜ **可派生的成熟度标记**：`case-backed`（被案例反链）/ `template-linked`（被模板引用）仍为提案；[当前元数据组件](src/components/PitfallMeta/index.js)未实现这类状态轴。若做，仅收可机械派生的关系，不加主观 `draft/reviewed` 评级。
 - ⬜ **最小协作工作流入口**：已有[小 bug 修复](docs/toolkit/workflow-small-bugfix.mdx)、[大重构](docs/toolkit/workflow-large-refactor.mdx)、[需求到发布](docs/toolkit/workflow-idea-to-release.mdx)、[AI 与人审分工](docs/toolkit/workflow-ai-human-review.mdx)及[最小安全基线](docs/threat-model.mdx)，尚未形成一个统一的端到端最小协作入口。先评估能否通过现有工件串联解决；这与历史上未采纳的独立「正用法」站区不是同一实现。
+- ⬜ **约束注入的端到端验证**：[示例钩子](examples/constraint-reinjection/reinject.mjs)只测了输入输出，尚未在真实的 Claude Code 压缩中确认注入与遵守情况。
 - ⏸️ **较弱的工具差异候选**：保留工作区信任、内容排除与数据使用策略等研究方向。2026-06/07 对 Cursor / Copilot 的观察只是历史候选，不能作为当前默认值；有足够一手证据且能说明独特防法时，再决定并入既有条目还是单列。当前核查入口见[工具矩阵](docs/tool-matrix.mdx)。
 
 ## 持续维护
@@ -175,6 +176,7 @@
 - ✅ **安全策展与最小安全基线**：[威胁模型页](docs/threat-model.mdx)及[英文镜像](i18n/en/docusaurus-plugin-content-docs/current/threat-model.mdx)聚合安全 / 治理条目、案例和基线，并有[导航入口](docusaurus.config.js)。这里的基线是已有清单，不能据此宣称安全控制均已在部署中生效。
 - ✅ **机制索引与必读入口**：[机制索引](docs/mechanisms.mdx)按七个主因桶策展，[内容检查](scripts/check-content.js)检查每篇误区恰好出现一次；[必读 20 条](docs/core-20.mdx)及中英引言提供优先阅读入口。旧「全 76 条」已被当前目录取代；定量评分提案仍未采纳。
 - ✅ **AI Code Review 专题**：[专题页](docs/code-review.mdx)及[英文镜像](i18n/en/docusaurus-plugin-content-docs/current/code-review.mdx)串起自审、漏逻辑、上下文不足与谄媚等审查条目和分工工件。其余策展专题仍待评估，不继续用「批次一进行中」代表整个方向。
+- ✅ **硬核实战手册（2026-12-24）**：[手册](docs/field-manual.mdx)及英文镜像收录 12 条反直觉做法，单页形式，不另开「正用法」站区；3 条附[示例](examples/README.zh-CN.md)。本轮看过但未单列：agent 长期记忆（Anthropic，2026-11-06，结论偏模型能力）、源码控制重构（Anthropic，2026-10-13，未读全文）、Cursor 的 token 优化（2026-09-23，整体降 7%，做法多限于其自家工具）、规则文件对安全边界的影响（arXiv 2611.27112，一名作者，且部分实验组因脚本错误无法比较）。
 - ✅ **fixture / 文件事件候选落地**：[测试数据造假](docs/06-testing/test-fixture-fabrication.mdx)、[文件事件顺序](docs/04-detailed-design/fs-event-ordering.mdx)及英文镜像已收录，并进入中英机制索引；不再是等待挑选的候选。正文存在和文档复核不等于其中每个示例均已执行。
 - ✅ **自主审批 / 测试闭环独立条目**：[自主审批边界](docs/00-setup-collaboration/autonomy-approval-boundaries.mdx)与[测试闭环](docs/06-testing/tests-as-verification-loop.mdx)均已发布到仓库并有英文镜像。历史「仅并入小节，不另立条目」的决定已被后续实现取代；保留当前不同机制与工程用途。
 - ✅ **首次刷新验收与 105 条旧文复核**：[初次验收](ACCEPTANCE-20261029.md)、[总览](REVIEW-SUMMARY-20261029.md)及三份逐篇记录（[编码边界](REVIEW-coding-boundaries-20261029.md)、[工程实践](REVIEW-coding-engineering-20261029.md)、[隐私](REVIEW-privacy-20261029.md)）记录已完成的来源复核、中英修订与验证。105 指该批旧文清单，不是当前全站文章数；验收限记录所述源码、构建、抽查与测试，未声称所有配方重跑或线上已更新。

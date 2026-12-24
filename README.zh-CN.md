@@ -66,6 +66,7 @@
 ## 从这里开始
 
 - 🌐 **[在线阅读](https://xuebinma.github.io/AIWiki/)**（中文）· [English site](https://xuebinma.github.io/AIWiki/en/)
+- 🔬 **[硬核实战手册](https://xuebinma.github.io/AIWiki/field-manual/)** —— 12 条反直觉的 agent 工程做法，带数据和失效边界，其中 3 条附[可运行示例](./examples/README.zh-CN.md)
 - 🧭 **[工具矩阵](https://xuebinma.github.io/AIWiki/tool-matrix/)** —— Claude Code、Cursor、Copilot、Codex、Gemini 各自的差异
 - 👤 **[按角色浏览](https://xuebinma.github.io/AIWiki/roles/)** —— 项目经理 / 架构师 / 工程师 / 测试 / 运维
 

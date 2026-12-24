@@ -38,5 +38,9 @@
   "item.label.误区总览（按阶段）": {
     "message": "All pitfalls (by stage)",
     "description": "Navbar item with label 误区总览（按阶段）"
+  },
+  "item.label.硬核实战手册": {
+    "message": "Field Manual",
+    "description": "Navbar item with label 硬核实战手册"
   }
 }

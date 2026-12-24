@@ -1,8 +1,8 @@
-# Runnable examples: permissions, MCP, and retries
+# Runnable examples
 
 [中文](./README.zh-CN.md) · [Back to the project](../README.md)
 
-These examples turn three engineering recommendations into observable allowed, denied, and recovered outcomes. They use synthetic data, call no model or production API, and require no keys. Each entry point includes assertions: an expected denial passes the demonstration; an unexpected result exits with a nonzero status.
+These examples turn engineering recommendations into observable allowed, denied, and recovered outcomes. They use synthetic data, call no model or production API, and require no keys. Each entry point includes assertions: an expected denial passes the demonstration; an unexpected result exits with a nonzero status.
 
 ## Run
 
@@ -51,9 +51,21 @@ The example also checks that reusing a key with different parameters is rejected
 
 This is a teaching implementation for a single writer in a trusted temporary directory. Production systems still need transaction and concurrency semantics, key scope and expiry, retry deadlines, and reconciliation. It does not implement MCP Tasks or guarantee power-loss recovery or business-level exactly-once effects.
 
+## Field manual companions: constraint injection, oracle bisection, mutant calibration
+
+These three examples accompany practices 1, 3, and 5 in the [field manual](../i18n/en/docusaurus-plugin-content-docs/current/field-manual.mdx). They use only Node built-ins.
+
+- **Re-inject constraints after compaction** ([source](./constraint-reinjection/reinject.mjs) · [settings](./constraint-reinjection/settings.example.json)): put the script in `.claude/hooks/`, write constraints to `.claude/constraints.md`, and merge the settings into `.claude/settings.json`. If the file is missing, empty, or over the 10,000-character cap, both you and the model get a clear warning. Tests cover the script's input and output; it hasn't been verified end to end during a real Claude Code compaction.
+- **Oracle bisection** ([source](./oracle-bisect/bisect.mjs) · [demo](./oracle-bisect/demo.mjs)): finds a minimal set of failing units, including two that fail only together. With several independent faults, each search returns one of them.
+- **Mutant calibration** ([source](./mutant-calibration/calibrate.mjs) · [demo](./mutant-calibration/demo.mjs)): points out acceptance suites that are too strict and ones that are too loose.
+
+The last two illustrate the idea and aren't production tools.
+
 ## Verification and sources
 
 On 2026-10-31, all three demonstrations and five supplementary tests passed on macOS arm64 with Node.js 22.13.0, 24.22.1, and 25.6.0, using SDK 1.29.0 from the lockfile. Other platforms need an actual run. The new CI step runs once the changes reach the remote repository.
+
+On 2026-12-24, all 19 tests and both demos for the field manual examples passed on macOS arm64 with Node.js 25.6.0.
 
 Use exit status and assertions to assess a run. CI also runs `npm run test:examples` to catch drift when documentation or the SDK changes.
 
