@@ -1,0 +1,13 @@
+{
+  "name": "aiwiki",
+  "owner": {"name": "Xuebin Ma", "url": "https://github.com/XuebinMa"},
+  "metadata": {"description": "Plugins that put AiWiki's guidance on AI coding mistakes to work."},
+  "plugins": [
+    {
+      "name": "aiwiki-guide",
+      "source": "./plugin",
+      "description": "Guards against common AI coding mistakes with small, switchable hooks and on-demand skills.",
+      "category": "productivity"
+    }
+  ]
+}
