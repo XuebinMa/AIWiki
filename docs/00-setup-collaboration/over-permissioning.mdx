@@ -14,8 +14,8 @@ sources:
   - { title: "Agent approvals and security (OpenAI)", url: "https://learn.chatgpt.com/docs/agent-approvals-security" }
   - { title: "Managed configuration (OpenAI)", url: "https://learn.chatgpt.com/docs/enterprise/managed-configuration" }
   - { title: "Red-teaming auto mode (Anthropic)", url: "https://alignment.anthropic.com/2026/red-teaming-auto-mode/" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [permission_or_runtime_change, vendor_documentation_change]
 ---
 
@@ -66,7 +66,7 @@ flowchart LR
 }
 ```
 
-`Read` 拒绝不自动封锁 shell 或 MCP 读取同一文件；命令规则也不是数据库或网络授权。参见《[权限配置模板](../toolkit/permissions-config.mdx)》。
+`Read` 拒绝规则现在也能覆盖 Claude Code 认得出的 `cat`、`head`、`sed` 等命令，但不包括递归搜索、自己打开文件的脚本和 MCP；命令规则也不是数据库或网络授权。参见《[权限配置模板](../toolkit/permissions-config.mdx)》。
 
 2. **按风险保留审批。** 已授权、可逆的项目内编辑和测试可在边界内自主进行；生产修改、外发、不可逆操作需要与其风险相称的独立控制。不要为每次普通写文件都追加审批，也不要因已有任务授权而扩大到无关外部动作。
 3. **无人值守先验证环境边界。** 可丢弃环境仍需核对挂载目录、凭据、网络和远程工具。把自动化放进容器不等于所有访问都已隔离。
@@ -104,12 +104,12 @@ flowchart LR
 
 各产品的模式名称不能直接等价。Claude Code 的跳过审批、auto mode 与 Bash 沙箱需分别核对；Codex 的审批策略和沙箱模式也分别配置，`never` 本身不表示无沙箱。组织可通过受支持的管理策略约束可选项。
 
-Gemini、Cursor、Copilot 的本地、云端和 headless 形态可能使用不同执行环境。不要沿用旧矩阵推断当前版本的 denylist、快捷键或默认隔离；参见《[工具矩阵](../tool-matrix.mdx)》并核对实际会话。
+Gemini、Grok Build（原 Cursor）、Copilot 的本地、云端和 headless 形态可能使用不同执行环境。不要沿用旧矩阵推断当前版本的 denylist、快捷键或默认隔离；参见《[工具矩阵](../tool-matrix.mdx)》并核对实际会话。
 
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 核对官方权限、沙箱和监控研究。保留审批可增加拦截机会，不能保证人工或模型必定发现危险。权限模式、执行器、管理策略或工具集改变时重新核验。
+2026-12-24 核对官方权限、沙箱和监控研究。保留审批可增加拦截机会，不能保证人工或模型必定发现危险。权限模式、执行器、管理策略或工具集改变时重新核验。
 :::
 
 ## 延伸阅读与出处

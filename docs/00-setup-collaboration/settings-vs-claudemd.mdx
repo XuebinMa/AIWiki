@@ -9,14 +9,14 @@ severity: 高
 applies_to: "Coding Agent 通用"
 evidence: 官方文档
 tags: [settings.json, CLAUDE.md, 权限, 配置, hook, 工程师, 架构师, Gemini CLI, Codex CLI, Cursor, GitHub Copilot]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Configure permissions (Claude Code)", url: "https://code.claude.com/docs/en/permissions" }
   - { title: "Configure the sandboxed Bash tool (Claude Code)", url: "https://code.claude.com/docs/en/sandboxing" }
   - { title: "How Claude remembers your project (Claude Code)", url: "https://code.claude.com/docs/en/memory" }
-  - { title: "Cursor permissions", url: "https://cursor.com/docs/reference/permissions" }
+  - { title: "Grok Build (Cursor) permissions", url: "https://docs.grok.com/build/agents-window/reference/permissions" }
 ---
 
 import PitfallMeta from '@site/src/components/PitfallMeta';
@@ -81,11 +81,11 @@ CLAUDE.md：说明生产/测试标识与数据约定。
 
 ## 工具差异
 
-截至 2026-10-29：Claude Code 的 `CLAUDE.md`、Codex 的 `AGENTS.md`、Gemini CLI 的 `GEMINI.md`、Cursor Rules 与 Copilot 指令文件，都要与各自执行控制分开理解。客户端规则、托管策略、沙箱及产品形态各有覆盖范围；不要由配置文件名推断安全强度。Cursor 官方也明确其 allowlist 是便利功能，不是安全保证。
+截至 2026-12-24：Claude Code 的 `CLAUDE.md`、Codex 的 `AGENTS.md`、Gemini CLI 的 `GEMINI.md`、Cursor（现名 Grok Build）Rules 与 Copilot 指令文件，都要与各自执行控制分开理解。客户端规则、托管策略、沙箱及产品形态各有覆盖范围；不要由配置文件名推断安全强度。Grok Build 官方也明确其 allowlist 是便利功能，不是安全保证。
 
 ## 版本说明
 
-:::note 2026-10-29 核查
+:::note 2026-12-24 核查
 本条讲控制层次。规则语法、模式、路径解析和各工具覆盖范围按实际版本验证，不再用“全版本、必然挡住所有等价动作”描述。
 :::
 
@@ -93,4 +93,4 @@ CLAUDE.md：说明生产/测试标识与数据约定。
 
 - [Claude Code permissions](https://code.claude.com/docs/en/permissions)与[sandboxing](https://code.claude.com/docs/en/sandboxing)：工具匹配和进程隔离的范围。
 - [Claude Code memory](https://code.claude.com/docs/en/memory)：指令文件作为上下文。
-- [Cursor permissions](https://cursor.com/docs/reference/permissions)：allowlist 的适用边界。
+- [Grok Build (Cursor) permissions](https://docs.grok.com/build/agents-window/reference/permissions)：allowlist 的适用边界。

@@ -11,9 +11,9 @@ severity: Medium
 maturity: Production
 evidence: Official docs
 tags: [TEE, confidential computing, remote attestation, side channels, root of trust, Privacy Engineer, Security Engineer, ML Engineer]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["CPU GPU drivers firmware or security modes change", "Attestation policy revocation or side-channel advisories change"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "NVIDIA production confidential-inference integration (2026-09-22)", url: "https://developer.nvidia.com/blog/enabling-private-high-performance-production-ai-inference-with-nvidia-confidential-computing/" }
   - { title: "NVIDIA Trust and Threat Model (Dev; configurations and exclusions)", url: "https://docs.nvidia.com/confidential-computing/virtual-machines/threat-model" }
@@ -113,7 +113,7 @@ Calling out each false security:
 ## Version notes
 
 :::note Applicable versions
-Checked NVIDIA’s current Dev threat model, its September 2026 TensorRT-LLM deployment article, and the original Foreshadow evidence on 2026-10-29. Dev documentation is not a guarantee for every release; pin CPU / GPU, driver, firmware, and security mode. A CVM does not isolate end users from the tenant’s own software. Attestation must also check freshness, revocation, approved measurements, and key-channel binding; software identity is not evidence of bug-free code. Review by 2026-12-29, earlier for hardware / driver, attestation-policy, or security-advisory changes.
+Checked NVIDIA’s current Dev threat model, its September 2026 TensorRT-LLM deployment article, and the original Foreshadow evidence on 2026-12-24. Dev documentation is not a guarantee for every release; pin CPU / GPU, driver, firmware, and security mode. A CVM does not isolate end users from the tenant’s own software. Attestation must also check freshness, revocation, approved measurements, and key-channel binding; software identity is not evidence of bug-free code. Review by 2027-02-24, earlier for hardware / driver, attestation-policy, or security-advisory changes.
 :::
 
 ## Further reading and sources

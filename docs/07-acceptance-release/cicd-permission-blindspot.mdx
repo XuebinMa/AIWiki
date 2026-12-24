@@ -14,8 +14,8 @@ sources:
   - { title: "configure-pages action.yml (maintainer source)", url: "https://raw.githubusercontent.com/actions/configure-pages/main/action.yml" }
   - { title: "GHSA-wpqr-6v78-jr5g (Google advisory)", url: "https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g" }
   - { title: "Using custom workflows with GitHub Pages (GitHub)", url: "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -72,7 +72,7 @@ jobs:
     environment:
       name: github-pages
     steps:
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
 ```
 
 这是日常部署的权限片段，没有触发器、build job 或首次站点配置；需另配受信任事件与环境保护。生产使用时按供应链策略固定经审查的 action revision。该 job 不携带管理 PAT，也不启用 configure-pages 的 enablement。
@@ -80,7 +80,7 @@ jobs:
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 核对 GitHub 权限文档和 configure-pages main 的 action.yml，部署前仍应核对固定版本。Gemini GitHub Action 的 GHSA-wpqr-6v78-jr5g 说明了历史 headless 配置信任漏洞及修复版本；它不是所有现行 CI agent 都会静默信任配置的证据。
+2026-12-24 核对 GitHub 权限文档和 configure-pages main 的 action.yml，部署前仍应核对固定版本。Gemini GitHub Action 的 GHSA-wpqr-6v78-jr5g 说明了历史 headless 配置信任漏洞及修复版本；它不是所有现行 CI agent 都会静默信任配置的证据。
 :::
 
 ## 延伸阅读与出处

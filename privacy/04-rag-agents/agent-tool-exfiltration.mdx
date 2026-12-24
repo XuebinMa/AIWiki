@@ -11,9 +11,9 @@ severity: 高
 maturity: 研究
 evidence: 安全报告
 tags: [Agent 安全, 间接提示注入, 数据外泄, 工具调用, 外联, 最小权限, 安全工程师, 隐私工程师]
-verified_at: 2026-10-29
+verified_at: 2026-12-24
 review_triggers: ["工具渲染器权限或监控覆盖变化", "跨 agent 压缩摘要或外泄攻击变化"]
-review_after: 2026-12-29
+review_after: 2027-02-24
 sources:
   - { title: "CamoLeak：原披露", url: "https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code" }
   - { title: "Anthropic Auto Mode 红队（2026-10-22）", url: "https://alignment.anthropic.com/2026/red-teaming-auto-mode/" }
@@ -125,7 +125,7 @@ flowchart TB
 ## 版本说明
 
 :::note 适用版本
-2026-10-29 核对 CamoLeak 发现者原文（披露日 2025-09-30，原文 10 月有误）及 Anthropic 2026-10-22 Auto Mode 红队：研究显示跨上下文/多 agent/恶意压缩可使单动作监控遗漏整体外泄目的，结果为 2026-09 实验快照，不宣称当前产品普遍可绕。EchoLeak 原披露页不可读、MSRC 仅 JS 壳，本次不独立确认其全部补丁细节。2026-12-29 前，或工具/渲染器、权限、监控覆盖与攻击变化时复核。
+2026-12-24 核对 CamoLeak 发现者原文（披露日 2025-09-30，原文 10 月有误）及 Anthropic 2026-10-22 Auto Mode 红队：研究显示跨上下文/多 agent/恶意压缩可使单动作监控遗漏整体外泄目的，结果为 2026-09 实验快照，不宣称当前产品普遍可绕。EchoLeak 原披露页不可读、MSRC 仅 JS 壳，本次不独立确认其全部补丁细节。2027-02-24 前，或工具/渲染器、权限、监控覆盖与攻击变化时复核。
 :::
 
 ## 延伸阅读与出处

@@ -14,8 +14,8 @@ sources:
   - { title: "configure-pages action.yml (maintainer source)", url: "https://raw.githubusercontent.com/actions/configure-pages/main/action.yml" }
   - { title: "GHSA-wpqr-6v78-jr5g (Google advisory)", url: "https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g" }
   - { title: "Using custom workflows with GitHub Pages (GitHub)", url: "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -72,7 +72,7 @@ jobs:
     environment:
       name: github-pages
     steps:
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
 ```
 
 This daily-deployment fragment omits triggers, the build job, and initial provisioning. Configure trusted events and environment protection separately. Pin a reviewed action revision according to supply-chain policy in production. This job carries no management PAT and does not use configure-pages enablement.
@@ -80,7 +80,7 @@ This daily-deployment fragment omits triggers, the build job, and initial provis
 ## Version notes
 
 :::note Versions
-Checked GitHub permission documentation and configure-pages main action.yml on 2026-10-29; check the pinned version before deploying. Gemini Action advisory GHSA-wpqr-6v78-jr5g documents a historical headless configuration-trust vulnerability and patched versions. It does not prove that all current CI agents silently trust configuration.
+Checked GitHub permission documentation and configure-pages main action.yml on 2026-12-24; check the pinned version before deploying. Gemini Action advisory GHSA-wpqr-6v78-jr5g documents a historical headless configuration-trust vulnerability and patched versions. It does not prove that all current CI agents silently trust configuration.
 :::
 
 ## Further reading and sources

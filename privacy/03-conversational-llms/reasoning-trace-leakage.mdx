@@ -17,8 +17,8 @@ sources:
   - { title: "Trend Micro — Exploiting DeepSeek-R1: Breaking Down Chain of Thought Security（2025-03-04，厂商安全分析，二手来源）", url: "https://www.trendmicro.com/en_us/research/25/c/exploiting-deepseek-r1.html" }
   - { title: "OpenAI, Reasoning models (hosted reasoning tokens and optional summaries)", url: "https://developers.openai.com/api/docs/guides/reasoning" }
   - { title: "OpenAI, How to handle the raw chain of thought in gpt-oss", url: "https://developers.openai.com/cookbook/articles/gpt-oss/handle-raw-cot" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -91,7 +91,7 @@ Leaky Thoughts（EMNLP 2025 主会）在 AirGapAgent-R 探针与 AgentDAM agenti
 本条 `maturity=研究`：论文说明风险与测量方式，官方文档说明接口区别，不能据此宣称防御普遍有效。
 
 - **Leaky Thoughts（EMNLP 2025）**：探针使用 AirGapAgent-R 的 **20 个合成画像 × 26 字段 × 8 场景**，另有 AgentDAM agentic 设置。结果显示，在受测可见轨迹中，答案侧谨慎可以与轨迹侧敏感信息复现并存；增加预算也可能增加暴露。必须保留其模型、任务和提示条件，不能迁移成今日任一端点的泄露率。
-- **OpenAI 官方接口文档（核验 2026-10-29）**：托管 reasoning guide 将 raw tokens 与显式选用的 summary 分开；gpt-oss 的 raw-CoT 文档则讨论可返回原始分析文本的情形。两类接口恰好说明，不能按「推理模型」一词推断暴露面。
+- **OpenAI 官方接口文档（核验 2026-12-24）**：托管 reasoning guide 将 raw tokens 与显式选用的 summary 分开；gpt-oss 的 raw-CoT 文档则讨论可返回原始分析文本的情形。两类接口恰好说明，不能按「推理模型」一词推断暴露面。
 - **Trend Micro 的 DeepSeek-R1 分析（2025-03-04）**：是显式 `<think>` 暴露的历史安全分析示例，保留为补充来源，不当当前全模型现状或量化主源。
 
 ## 残余风险与权衡
@@ -108,7 +108,7 @@ Leaky Thoughts（EMNLP 2025 主会）在 AirGapAgent-R 探针与 AgentDAM agenti
 ## 版本说明
 
 :::note 适用版本
-本次核验于 **2026-10-29**，修订 raw trace / summary / hidden reasoning 的接口边界与验收方式。Leaky Thoughts 保留 **EMNLP 2025** 的受测条件；Trend Micro 保留 **2025-03** 历史标签。可见性与流式字段随端点变化，先读对应版本文档并检查实际响应；不声称能抓取托管端点未开放的原始推理。
+本次核验于 **2026-12-24**，修订 raw trace / summary / hidden reasoning 的接口边界与验收方式。Leaky Thoughts 保留 **EMNLP 2025** 的受测条件；Trend Micro 保留 **2025-03** 历史标签。可见性与流式字段随端点变化，先读对应版本文档并检查实际响应；不声称能抓取托管端点未开放的原始推理。
 :::
 
 ## 延伸阅读与出处

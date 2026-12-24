@@ -13,8 +13,8 @@ sources:
   - { title: "Trusted Folders (Gemini CLI)", url: "https://geminicli.com/docs/cli/trusted-folders/" }
   - { title: "Issue 13125 (Google Gemini CLI)", url: "https://github.com/google-gemini/gemini-cli/issues/13125" }
   - { title: "GHSA-wpqr-6v78-jr5g (Google advisory)", url: "https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -90,7 +90,11 @@ If it's a monorepo that's **all your own code**, where every subdirectory is you
 ## Version notes
 
 :::note Versions
-Checked current Trusted Folders documentation, issue #13125, and Google's advisory on 2026-10-29. The advisory lists stable CLI fix 0.39.1, preview fix 0.40.0-preview.3, and Action fix 0.1.22; check branches and components separately. Historical issues are not generalized to every current version.
+Checked current Trusted Folders documentation, issue #13125, and Google's advisory on 2026-12-24. The advisory lists stable CLI fix 0.39.1, preview fix 0.40.0-preview.3, and Action fix 0.1.22; check branches and components separately. Current documentation also says that with trust checks enabled, a headless run in an untrusted folder exits with an error.
+
+Google has moved individual users to Antigravity CLI. Since 2026-06-18, Gemini CLI no longer serves free individual accounts or Google AI Pro / Ultra sign-ins; enterprise licenses and paid API keys still work. This entry was checked against Gemini CLI only, and we have not verified whether Antigravity CLI keeps the same trust rules. See the [official announcement](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).
+
+ Historical issues are not generalized to every current version.
 :::
 
 ## Further reading and sources

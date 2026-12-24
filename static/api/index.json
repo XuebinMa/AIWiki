@@ -1,7 +1,7 @@
 {
   "site": "https://xuebinma.github.io/AIWiki",
   "spec": "aiwiki-index-v1",
-  "source_revision": "sha256:ee6bae8defbb5b4f1010bad3299fabae1f194b817fb231e12bbb8b606e343347",
+  "source_revision": "sha256:3c963dcab6f80b473ca9a38eb7befcbf478d3901bd446678954a98d02fad8b7f",
   "source_commit": null,
   "count": 162,
   "entries": [
@@ -97,8 +97,8 @@
       "phase": "验收与发布",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -484,8 +484,8 @@
       "phase": "验收与发布",
       "severity": "高",
       "evidence": "安全报告",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "permission_or_runtime_change",
         "new_research_or_replication"
@@ -541,8 +541,8 @@
       "phase": "验收与发布",
       "severity": "高",
       "evidence": "安全报告",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "secret_detection_change",
         "vendor_documentation_change"
@@ -756,8 +756,8 @@
       "phase": "概要设计",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -2141,8 +2141,8 @@
       "phase": "编码实现",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -3297,8 +3297,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "研究支持",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -3350,8 +3350,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -3364,7 +3364,8 @@
       "audience": [],
       "era": "",
       "sources": [
-        "https://cursor.com/docs/reference/ignore-file"
+        "https://docs.grok.com/build/agents-window/reference/ignore-file",
+        "https://grok.com/news/cursor-is-now-grok-build"
       ],
       "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/cursor-ignore-best-effort/",
       "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/cursor-ignore-best-effort/",
@@ -3468,8 +3469,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "社区案例",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "permission_or_runtime_change",
         "backup_or_platform_change"
@@ -3484,7 +3485,7 @@
       "sources": [
         "https://code.claude.com/docs/en/permissions",
         "https://geminicli.com/docs/cli/checkpointing/",
-        "https://cursor.com/docs/agent/overview",
+        "https://docs.grok.com/build/agents-window/agent/overview",
         "https://learn.chatgpt.com/docs/agent-approvals-security",
         "https://docs.github.com/copilot/concepts/agents/coding-agent/about-coding-agent",
         "https://zenity.io/blog/ai-agent-database-deletion-pocketos",
@@ -3524,8 +3525,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "安全报告",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -3576,8 +3577,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -3639,8 +3640,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "安全报告",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "mcp_specification_change",
         "permission_or_runtime_change"
@@ -3702,8 +3703,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "安全报告",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "permission_or_runtime_change",
         "network_policy_change"
@@ -3818,8 +3819,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "permission_or_runtime_change",
         "vendor_documentation_change"
@@ -3925,8 +3926,8 @@
       "phase": "准备与协作",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -3989,8 +3990,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -4050,8 +4051,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -4067,7 +4068,7 @@
         "https://code.claude.com/docs/en/permissions",
         "https://code.claude.com/docs/en/sandboxing",
         "https://code.claude.com/docs/en/memory",
-        "https://cursor.com/docs/reference/permissions"
+        "https://docs.grok.com/build/agents-window/reference/permissions"
       ],
       "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/settings-vs-claudemd/",
       "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/settings-vs-claudemd/",
@@ -4107,8 +4108,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -4164,8 +4165,8 @@
       "phase": "准备与协作",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -4222,8 +4223,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -4241,7 +4242,7 @@
         "https://learn.chatgpt.com/docs/agent-configuration/subagents",
         "https://geminicli.com/docs/core/subagents/",
         "https://git-scm.com/docs/git-worktree",
-        "https://cursor.com/docs/subagents"
+        "https://docs.grok.com/build/agents-window/subagents"
       ],
       "url": "https://xuebinma.github.io/AIWiki/setup-collaboration/subagent-no-boundaries/",
       "url_en": "https://xuebinma.github.io/AIWiki/en/setup-collaboration/subagent-no-boundaries/",
@@ -4291,8 +4292,8 @@
       "phase": "准备与协作",
       "severity": "高",
       "evidence": "安全报告",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "security_advisory_change",
         "configuration_loading_change"
@@ -4977,13 +4978,13 @@
       "phase": "",
       "severity": "",
       "evidence": "",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
       ],
-      "source_version": "Official product documentation snapshot 2026-10-29; surface-specific",
+      "source_version": "Official product documentation snapshot 2026-12-24; surface-specific",
       "maturity": "",
       "maturity_en": "",
       "technique": "",
@@ -4997,8 +4998,8 @@
         "https://learn.chatgpt.com/docs/agent-configuration/subagents",
         "https://geminicli.com/docs/cli/plan-mode/",
         "https://geminicli.com/docs/core/subagents/",
-        "https://cursor.com/docs/subagents",
-        "https://cursor.com/docs/reference/permissions",
+        "https://docs.grok.com/build/agents-window/subagents",
+        "https://docs.grok.com/build/agents-window/reference/permissions",
         "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent"
       ],
       "url": "https://xuebinma.github.io/AIWiki/tool-matrix/",
@@ -5885,8 +5886,8 @@
       "phase": "",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-12-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-02-24",
       "review_triggers": [
         "Presidio 维护主体或检测器变化",
         "语种实体语料或 PII 攻击变化"
@@ -5948,8 +5949,8 @@
       "phase": "",
       "severity": "高",
       "evidence": "研究支持",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -6408,8 +6409,8 @@
       "phase": "",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-12-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-02-24",
       "review_triggers": [
         "CPU/GPU驱动固件或安全模式变化",
         "证明策略撤销或侧信道公告变化"
@@ -6470,8 +6471,8 @@
       "phase": "",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-12-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-02-24",
       "review_triggers": [
         "硬件或产品可用性变化",
         "工作负载证明或密钥释放策略变化"
@@ -6895,8 +6896,8 @@
       "phase": "",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-12-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-02-24",
       "review_triggers": [
         "OS/AICore或端侧模型变化",
         "云路由遥测或出站通道变化"
@@ -7265,8 +7266,8 @@
       "phase": "",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-12-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-02-24",
       "review_triggers": [
         "可微调模型审核或留存条款变化",
         "隐私拒答或数据抽取攻击变化"
@@ -7327,8 +7328,8 @@
       "phase": "",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "合同账户授权或模型资格变化",
         "端点缓存或第三方留存政策变化"
@@ -7455,8 +7456,8 @@
       "phase": "",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "记忆来源或读写删除控制变化",
         "账户政策连接器或保留安排变化"
@@ -8105,8 +8106,8 @@
       "phase": "",
       "severity": "高",
       "evidence": "安全报告",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-12-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-02-24",
       "review_triggers": [
         "工具渲染器权限或监控覆盖变化",
         "跨 agent 压缩摘要或外泄攻击变化"
@@ -8167,8 +8168,8 @@
       "phase": "",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -8355,8 +8356,8 @@
       "phase": "",
       "severity": "中",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-11-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-01-24",
       "review_triggers": [
         "vendor_documentation_change",
         "permission_or_runtime_change"
@@ -8376,7 +8377,7 @@
         "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
         "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization",
         "https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy",
-        "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/model-context-protocol-security.md",
+        "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/whitepapers/model-context-protocol-security.md",
         "https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF",
         "https://owasp.org/www-project-mcp-top-10/2025/MCP09-2025%E2%80%93Shadow-MCP-Servers",
         "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
@@ -8544,8 +8545,8 @@
       "phase": "",
       "severity": "高",
       "evidence": "官方文档",
-      "verified_at": "2026-10-29",
-      "review_after": "2026-12-29",
+      "verified_at": "2026-12-24",
+      "review_after": "2027-02-24",
       "review_triggers": [
         "ACL 租户 API 或 RLS 角色变化",
         "重排日志缓存或产品资格变化"

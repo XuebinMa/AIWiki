@@ -17,8 +17,8 @@ sources:
   - { title: "OpenAI, Operator System Card (2025-01-23: CUA reads screenshots to operate GUIs, takeover mode hands sensitive input to the user, watch mode requires human supervision, monitor model, screenshot injection classifier)", url: "https://openai.com/index/operator-system-card/" }
   - { title: "OpenAI, Introducing Operator (research preview: in takeover mode Operator does not collect / screenshot the user's entered sensitive info; sensitive sites require watch-mode supervision)", url: "https://openai.com/index/introducing-operator/" }
   - { title: "OWASP Top 10 for LLM Applications 2025 — LLM02:2025 Sensitive Information Disclosure + LLM01:2025 Prompt Injection", url: "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -118,7 +118,7 @@ Bind every step to **your own inventory of sensitive surfaces** — without spel
 
 This section gives vendor capability and control examples, **not a list of confirmed over-capture incidents**. `maturity=Production` reflects shipped capabilities and official documentation, not verification of every host’s capture scope or privacy controls:
 
-- **Anthropic — Computer use tool (current docs, checked 2026-10-29).** In `computer_toolset_20260801`, `screenshot` captures the full display and `zoom` a specified region. The application executes tools, produces images, and returns them to the API. Verify how that display relates to the user’s host desktop, along with image history, logs, and backend terms. **Local screenshot generation does not mean the provider neither processes nor retains it.**
+- **Anthropic — Computer use tool (current docs, checked 2026-12-24).** In `computer_toolset_20260801`, `screenshot` captures the full display and `zoom` a specified region. The application executes tools, produces images, and returns them to the API. Verify how that display relates to the user’s host desktop, along with image history, logs, and backend terms. **Local screenshot generation does not mean the provider neither processes nor retains it.**
 - **Anthropic Privacy Center — What personal data Computer use processes (official).** A dedicated page explains that computer use captures / processes **screenshots and mouse, keyboard input**, and describes its processing and backend retention — turning "what this input surface collects" into a user-facing privacy statement.
 - **OpenAI — Operator / CUA (Operator System Card, 2025-01-23; research preview).** CUA operates GUIs by **reading screenshots**; OpenAI wraps the sensitive surface in several mechanisms: **takeover mode** — for sensitive input like login / payment, it asks the user to take over, and **during takeover it doesn't collect or screenshot the user's input**; **watch mode** — sensitive sites like email / finance require user supervision and pause when the user leaves; plus a **monitor model**, **proactive refusal** of high-risk tasks, and an **injection classifier** for screen content. These are precisely the productized form of this entry's "hand sensitive input to a human, supervise on sensitive sites, clear the capture surface."
 
@@ -146,7 +146,7 @@ Puncturing false security, point by point:
 ## Version notes
 
 :::note Applicable versions
-This revision checks Anthropic’s current capture actions and application execution boundary as of **2026-10-29**, distinguishes display / window / tab / region, and revises payload tests. The OpenAI Operator System Card (**2025-01-23**), launch announcement, and earlier vendor privacy examples retain their original timestamps as historical controls. **Current defaults, retention, and availability across all products were not re-verified.** Audit actual tool versions and captured surfaces rather than inferring host-desktop visibility from “computer use.”
+This revision checks Anthropic’s current capture actions and application execution boundary as of **2026-12-24**, distinguishes display / window / tab / region, and revises payload tests. The OpenAI Operator System Card (**2025-01-23**), launch announcement, and earlier vendor privacy examples retain their original timestamps as historical controls. **Current defaults, retention, and availability across all products were not re-verified.** Audit actual tool versions and captured surfaces rather than inferring host-desktop visibility from “computer use.”
 :::
 
 ## Further reading and sources

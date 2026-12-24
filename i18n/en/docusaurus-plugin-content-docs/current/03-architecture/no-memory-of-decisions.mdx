@@ -9,8 +9,8 @@ severity: High
 applies_to: "All coding agents"
 evidence: "Official docs"
 tags: [architecture, ADR, context, style drift, architect, engineer]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "How Claude remembers your project (Claude Code)", url: "https://code.claude.com/docs/en/memory" }
@@ -72,7 +72,7 @@ Disposable prototypes do not need an ADR for every minor choice. For cross-modul
 
 ## Version notes
 
-:::note Verified 2026-10-29
+:::note Verified 2026-12-24
 Memory persistence, scope, loading, and deletion vary by tool and version. This entry no longer claims all agents lack memory. Keep auditable decision evidence and check the version actually used for the task.
 :::
 

@@ -17,8 +17,8 @@ sources:
   - { title: "OpenAI, Operator System Card（2025-01-23：CUA 靠截屏解读 GUI、takeover 交人输入敏感信息、watch mode 人监督、monitor model、截屏注入分类器）", url: "https://openai.com/index/operator-system-card/" }
   - { title: "OpenAI, Introducing Operator（research preview：takeover mode 下不采集 / 不截屏用户输入的敏感信息、sensitive site 需 watch mode 监督）", url: "https://openai.com/index/introducing-operator/" }
   - { title: "OWASP Top 10 for LLM Applications 2025 — LLM02:2025 Sensitive Information Disclosure + LLM01:2025 Prompt Injection", url: "https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 ---
 
@@ -110,7 +110,7 @@ flowchart TB
 
 本节是厂商能力与控制方式的例子，**不是已确认过采事故清单**。`maturity=生产` 由已交付能力和官方文档支撑，不表示每个 host 的捕获范围或隐私控制已验证：
 
-- **Anthropic —— Computer use 工具（当前文档，核验 2026-10-29）。** `computer_toolset_20260801` 的 `screenshot` 捕获 full display，`zoom` 捕获指定区域；应用负责执行工具、生成图片并返回 API。应验证实际 display 与用户宿主桌面的关系，并核截图历史、日志和后端条款；**本地生成截图不等于供应商侧不处理 / 不留存**。
+- **Anthropic —— Computer use 工具（当前文档，核验 2026-12-24）。** `computer_toolset_20260801` 的 `screenshot` 捕获 full display，`zoom` 捕获指定区域；应用负责执行工具、生成图片并返回 API。应验证实际 display 与用户宿主桌面的关系，并核截图历史、日志和后端条款；**本地生成截图不等于供应商侧不处理 / 不留存**。
 - **Anthropic Privacy Center —— Computer use 会处理哪些个人数据（官方）。** 专页说明 computer use 会捕获 / 处理**截屏与鼠标、键盘输入**，并交代其处理与后端保留安排——把「这条输入面会采集什么」写成了面向用户的隐私说明。
 - **OpenAI —— Operator / CUA（Operator System Card，2025-01-23；research preview）。** CUA 靠**解读截屏**操作 GUI；OpenAI 为敏感面配了多层机制：**takeover mode**——遇登录 / 支付等敏感输入请用户接管，且**接管期间不采集、不截屏用户输入的内容**；**watch mode**——邮件 / 金融等 sensitive site 要求用户监督、离开即暂停；外加 **monitor model**、对高风险任务的**主动拒绝**、以及针对屏幕内容的**注入分类器**。这几条恰是本条「敏感输入交人、敏感站点人监督、清场捕获面」的产品化背书。
 
@@ -138,7 +138,7 @@ flowchart TB
 ## 版本说明
 
 :::note 适用版本
-本次于 **2026-10-29** 复核 Anthropic 当前捕获动作与应用执行边界，区分 display / window / tab / region，并修订 payload 验收。OpenAI Operator System Card（**2025-01-23**）、其发布公告与原厂商隐私说明保留原时间戳，属于历史控制示例，**未重新核定所有当前默认值、留存或产品可用性**。按实际工具版本和捕获面审计，不能由「computer-use」名称推断全宿主桌面可见。
+本次于 **2026-12-24** 复核 Anthropic 当前捕获动作与应用执行边界，区分 display / window / tab / region，并修订 payload 验收。OpenAI Operator System Card（**2025-01-23**）、其发布公告与原厂商隐私说明保留原时间戳，属于历史控制示例，**未重新核定所有当前默认值、留存或产品可用性**。按实际工具版本和捕获面审计，不能由「computer-use」名称推断全宿主桌面可见。
 :::
 
 ## 延伸阅读与出处

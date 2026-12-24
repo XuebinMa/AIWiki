@@ -16,8 +16,8 @@ sources:
   - { title: "MCP (OpenAI)", url: "https://developers.openai.com/codex/mcp" }
   - { title: "Managed configuration (OpenAI)", url: "https://learn.chatgpt.com/docs/enterprise/managed-configuration" }
   - { title: "MCPoison research (Check Point)", url: "https://research.checkpoint.com/2025/cursor-vulnerability-mcpoison/" }
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [mcp_specification_change, permission_or_runtime_change]
 ---
 
@@ -122,16 +122,16 @@ node mcp/examples/least-privilege/demo.mjs
 
 **Gemini CLI** 当前 MCP 文档描述环境变量过滤、显式 `env` 转发和 `trust: true` 的确认旁路；过滤不是秘密隔离，显式配置仍可暴露数据。官方还警告 server 名含下划线可能导致策略解析错误，建议用连字符，并测试实际规则。
 
-**Codex** 当前官方文档将 MCP 配置放在 `config.toml`；项目级 `.codex/config.toml` 只对受信任项目加载。按实际文档选择环境变量转发、工具启用和认证，不沿用未核实的 `approval_mode` 字段；命令网络代理不覆盖全部 MCP 流量。
+**Codex** 当前官方文档将 MCP 配置放在 `config.toml`；项目级 `.codex/config.toml` 只对受信任项目加载。当前文档列出 `default_tools_approval_mode`（按 server）与 `tools.<tool>.approval_mode`（按工具），前者可取 `auto`、`prompt`、`writes`、`approve`；其中 `writes` 只对未标为只读的工具询问，而只读标记由 server 自己声明；命令网络代理不覆盖全部 MCP 流量。
 
-**Cursor** 的 MCPoison 是 Check Point 披露的历史漏洞：受测版本将信任绑定到配置键名，修改命令后未再次确认；报告称 1.3 引入重新确认。它不是当前版本持续可利用的证明。
+**Cursor**（现名 Grok Build）的 MCPoison 是 Check Point 披露的历史漏洞：受测版本将信任绑定到配置键名，修改命令后未再次确认；报告称 1.3 引入重新确认。它不是当前版本持续可利用的证明。
 
 **Copilot** 的 MCP 行为依客户端和云环境而异。配置中明确列工具、认证与凭据范围，并单独验证 server 的网络和写权限；不把旧版“不支持 OAuth”或“默认全部只读”推广到所有当前形态。
 
 ## 版本说明
 
 :::note 适用范围
-2026-10-29 核对协议、客户端文档及历史披露。过度代理是设计风险，不是所有模型都会被每段注入击中的结论。MCP 规范、server、权限、认证或执行位置变化时提前复核。
+2026-12-24 核对协议、客户端文档及历史披露。过度代理是设计风险，不是所有模型都会被每段注入击中的结论。MCP 规范、server、权限、认证或执行位置变化时提前复核。
 :::
 
 ## 延伸阅读与出处

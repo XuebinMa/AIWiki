@@ -9,8 +9,8 @@ severity: Medium
 applies_to: "Coding tools with context compaction"
 evidence: Official docs
 tags: [context management, compaction, sessions, engineer, Gemini CLI, Codex CLI, Cursor]
-verified_at: 2026-10-29
-review_after: 2026-11-29
+verified_at: 2026-12-24
+review_after: 2027-01-24
 review_triggers: [vendor_documentation_change, permission_or_runtime_change]
 sources:
   - { title: "Explore the context window (Claude Code)", url: "https://code.claude.com/docs/en/context-window" }
@@ -73,11 +73,11 @@ Short sessions do not need elaborate checkpoints. Unrelated work can use a new s
 
 ## Tool differences
 
-As of 2026-10-29, manual commands, automatic triggers, summary representations, and recovery differ across Claude Code, Codex, Gemini CLI, and Cursor. Do not generalize one API's encrypted compaction representation to every CLI. Check what the actual version restores and what must be reread.
+As of 2026-12-24, manual commands, automatic triggers, summary representations, and recovery differ across Claude Code, Codex, Gemini CLI, and Cursor. Do not generalize one API's encrypted compaction representation to every CLI. Check what the actual version restores and what must be reread.
 
 ## Version notes
 
-:::note Verified 2026-10-29
+:::note Verified 2026-12-24
 Compaction can lose details and recovery mechanisms evolve. The goal is recoverability and verification, not a claim that earlier manual compaction is always better or that quality becomes irrecoverable afterward.
 :::
 
