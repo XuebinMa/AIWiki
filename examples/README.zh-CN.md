@@ -1,8 +1,8 @@
-# 权限、MCP 与重试：可运行示例
+# 可运行示例
 
 [English](./README.md) · [返回项目](../README.zh-CN.md)
 
-这些示例把三条工程建议变成可以观察的允许、拒绝和恢复结果。只使用合成数据，不调用模型或生产 API，不需要密钥。每个入口自带断言；预期拒绝发生时整组仍成功，行为不符则非零退出。
+这些示例把工程建议变成可以观察的允许、拒绝和恢复结果。只使用合成数据，不调用模型或生产 API，不需要密钥。每个入口自带断言；预期拒绝发生时整组仍成功，行为不符则非零退出。
 
 ## 运行
 
@@ -51,9 +51,21 @@ node examples/retry/demo.mjs
 
 这是单写者、可信临时目录中的教学实现。生产系统仍须定义事务、并发、幂等键作用域与过期、重试时限和对账方式；本例不实现 MCP Tasks，不提供断电恢复或业务级 exactly-once 保证。
 
+## 手册配套：约束注入、替身二分、变异校准
+
+三组示例对应[硬核实战手册](../docs/field-manual.mdx)第 1、3、5 条，只用 Node 内置模块。
+
+- **压缩后重新注入约束**（[源码](./constraint-reinjection/reinject.mjs) · [配置](./constraint-reinjection/settings.example.json)）：把脚本放到 `.claude/hooks/`，约束写进 `.claude/constraints.md`，再把配置合并进 `.claude/settings.json`。文件缺失、为空或超过 10,000 字符上限时，你和模型都会收到明确警告。测试覆盖了脚本的输入输出，没有在真实的 Claude Code 压缩中做端到端验证。
+- **替身二分**（[源码](./oracle-bisect/bisect.mjs) · [演示](./oracle-bisect/demo.mjs)）：找出最小的一组出错单元，包括两个单元一起才出错的情况。有多处独立故障时，每次只返回一处。
+- **变异校准**（[源码](./mutant-calibration/calibrate.mjs) · [演示](./mutant-calibration/demo.mjs)）：分别指出过严和过松的验收测试。
+
+后两组用来说明原理，不是生产工具。
+
 ## 实际验证与来源
 
 2026-10-31 在 macOS arm64 的 Node.js 22.13.0、24.22.1、25.6.0 上，三组演示与五项补充测试全部通过，MCP SDK 为锁文件中的 1.29.0。其他平台须实际运行验证；新增 CI 步骤会在提交到远程后执行。
+
+2026-12-24 在 macOS arm64 的 Node.js 25.6.0 上，手册配套的 19 项测试和两组演示全部通过。
 
 运行是否通过以命令退出状态和断言为准。CI 也运行 `npm run test:examples`，帮助发现文档或 SDK 变化导致的漂移。
 

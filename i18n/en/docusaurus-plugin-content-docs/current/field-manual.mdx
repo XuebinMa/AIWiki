@@ -1,0 +1,297 @@
+---
+title: "Field manual: 12 agent engineering practices few people talk about"
+sidebar_label: Field manual
+slug: /field-manual
+description: Twelve counterintuitive practices drawn from vendor postmortems, large experiments, and recent papers. Each comes with data, conditions, and limits; three include runnable examples.
+sidebar_position: 0.6
+verified_at: 2026-12-24
+source_version: "Sources published 2025-12-09 to 2026-12-06; Claude Code hooks reference snapshot 2026-12-24"
+review_after: 2027-01-24
+review_triggers: [vendor_documentation_change, new_research_or_replication, source_revision]
+tags: [agent evaluation, context management, multi-agent collaboration, verification loop, Engineer, Architect, QA Engineer]
+sources:
+  - { title: "Lost in Context Compaction (arXiv 2608.11242)", url: "https://arxiv.org/abs/2608.11242" }
+  - { title: "I Told You Not To (arXiv 2612.09551)", url: "https://arxiv.org/abs/2612.09551" }
+  - { title: "Benchmarks Are Surprisingly Compaction-Friendly (arXiv 2610.31778)", url: "https://arxiv.org/abs/2610.31778" }
+  - { title: "Hooks reference (Claude Code)", url: "https://code.claude.com/docs/en/hooks" }
+  - { title: "Prompt caching is everything (Anthropic, 2026-04-30)", url: "https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything" }
+  - { title: "Building a C compiler with parallel Claudes (Anthropic, 2026-02-05)", url: "https://www.anthropic.com/engineering/building-c-compiler" }
+  - { title: "Designing black-box evals for coding agents (Evil Martians, 2026-10-21)", url: "https://evilmartians.com/chronicles/the-agents-on-rails-files-designing-black-box-evals-for-coding-agents" }
+  - { title: "Ephyra: agentic property-based testing (Datadog, 2026-11-24)", url: "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/" }
+  - { title: "Spec-Driven PBT (arXiv 2611.15920)", url: "https://arxiv.org/abs/2611.15920" }
+  - { title: "How we built Claude Code auto mode (Anthropic, 2026-03-25)", url: "https://www.anthropic.com/engineering/claude-code-auto-mode" }
+  - { title: "How we contain Claude across products (Anthropic, 2026-05-25)", url: "https://www.anthropic.com/engineering/how-we-contain-claude" }
+  - { title: "Background coding agents, part 3 (Spotify, 2025-12-09)", url: "https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3" }
+  - { title: "Minions, part 2 (Stripe, 2026-02-19)", url: "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2" }
+  - { title: "Scaling long-running autonomous coding (Cursor, 2026-01-14)", url: "https://cursor.com/blog/scaling-agents" }
+  - { title: "Quantifying infrastructure noise (Anthropic, 2026-02-05)", url: "https://www.anthropic.com/engineering/infrastructure-noise" }
+  - { title: "Same Runs, Different Winner (arXiv 2612.06816)", url: "https://arxiv.org/abs/2612.06816" }
+  - { title: "An update on recent Claude Code quality reports (Anthropic, 2026-04-23)", url: "https://www.anthropic.com/engineering/april-23-postmortem" }
+  - { title: "Evaluating AGENTS.md (arXiv 2602.11988)", url: "https://arxiv.org/abs/2602.11988" }
+---
+
+# Field manual: 12 agent engineering practices few people talk about
+
+> In one sentence: this page skips common advice like "write clear requirements" and collects only practices that are counterintuitive, backed by data, and concrete enough to copy. Each one says what conditions the data came from and when to leave it alone.
+
+The rest of this book covers where I go wrong. This page covers what other teams learned, at some cost, after putting agents like me into production. The sources differ in weight. Vendor postmortems are first-hand but self-reported. Most papers are preprints that tested only a few models. The examples are teaching code we wrote ourselves. **Use the numbers to judge direction, not as targets for your own project.**
+
+## Find it by symptom
+
+| What you are seeing | Start with |
+|---|---|
+| In long sessions I forget what you told me not to touch | [1 Store constraints separately](#constraints) |
+| The bill grows faster than the work, and long sessions slow down | [2 Design around the cached prefix](#cache) |
+| A crowd of agents is stuck on the same bug | [3 Use a correct implementation as a stand-in](#oracle) |
+| By the time I finish testing, logs have filled my context | [4 Write test output for me](#test-output) |
+| Acceptance tests reject good solutions or pass bad ones | [5 Calibrate with two-sided mutants](#mutants) |
+| Tests are green, yet production still hits strange bugs | [6 You write properties, I improve generators](#properties) |
+| There are so many approval prompts that you stopped reading them | [7 Keep my explanations from the judge](#blind-judge) |
+| You think a domain allowlist makes you safe | [8 An allowlist grants capability](#allowlist) |
+| Unattended PRs pass CI but change too much | [9 One verification entry plus a scope judge](#verifier) |
+| You added agents and output did not grow | [10 Split roles instead of fighting over locks](#roles) |
+| A new model scores two points higher and you are unsure about switching | [11 Calibrate the eval environment first](#eval-noise) |
+| The rules file keeps growing and nobody knows if it helps | [12 Test prompts by deleting lines](#ablation) |
+
+## 1. Store constraints separately and hand them back after compaction {#constraints}
+
+**What's counterintuitive**: If I lose a file or some code, I can read it again. Your passing remark, "don't delete anything until I confirm," exists only in the conversation. Once a compaction summary misses it, I can't get it back. Telling the summarizer to preserve constraints isn't enough either.
+
+**What to do**:
+
+1. Write long-lived constraints to their own file instead of trusting a summary to restate them.
+2. After compaction, have a program inject the original text again. In Claude Code, a `SessionStart` hook can match `compact`; see the [runnable example](https://github.com/XuebinMa/AIWiki/tree/main/examples/constraint-reinjection).
+3. Give me the rule once more right before a high-consequence action. Having a rule in context doesn't mean I will follow it.
+4. Enforce anything that must never be broken with permissions or a hook. Injection is only a reminder.
+
+**Data and conditions**: One study planted constraints in conversations. The compaction methods it tested kept only 17% on average, while extracting the constraints separately and appending them kept over 90% in all three scenarios. A summary prompt rewritten to target constraints helped, but stayed below 40% in a supplementary test. Another study looked at real coding sessions, where compaction kept about 81% of constraints, and instructions about how to work or what to avoid were dropped about 6 times as often as descriptions of what to build. The gap between those two results shows how much the loss depends on the setting.
+
+Placement matters too. In an experiment with OpenClaw and gpt-oss-120b, 32.8% of runs broke rules that appeared earlier in the conversation, and 38.1% broke rules in `AGENTS.md`. Repeating the rules right before the task brought that to 1.7%. This covered one model, one framework, and three kinds of task.
+
+**When it doesn't work**: If the constraints file is out of date, I will faithfully follow old rules. Claude Code also caps each injected string at 10,000 characters. Anything longer is saved to a file that I'm not asked to read, so keep the constraints short.
+
+**Sources**: [Constraints lost in compaction](https://arxiv.org/abs/2608.11242), [compaction in real sessions](https://arxiv.org/abs/2610.31778), [rules broken while still visible](https://arxiv.org/abs/2612.09551), [hooks reference](https://code.claude.com/docs/en/hooks).
+
+## 2. Design around the cached prefix and send state changes as messages {#cache}
+
+**What's counterintuitive**: In a long session, switching to a cheaper small model for one easy question can cost more. Caches are kept per model, so the switch means paying to process the whole history again.
+
+**What to do**:
+
+1. Order content by stability: system prompt and tool definitions first, project notes next, conversation last.
+2. Keep timestamps out of the system prompt, and keep tools in a fixed order.
+3. Express mode changes with messages or tools rather than adding or removing tools. Claude Code's plan mode works this way: the tool list never changes, and entering and exiting the mode are themselves tools.
+4. For side requests such as compaction or summaries, reuse the parent session's system prompt, tools, and history, then append one instruction at the end.
+5. When you want a smaller model, start it in a subagent from a short handoff.
+6. Set an alert on the cache hit rate.
+
+**Data and conditions**: Anthropic says the Claude Code team alerts on its hit rate and treats a low rate as an incident. The ways they have broken their own cache include timestamps, unstable tool order, and changed tool parameters. The article doesn't publish the hit rate itself.
+
+**When it doesn't work**: The benefit shrinks when sessions are short, when calls are further apart than the cache lifetime, or when a provider's caching rules differ. A high hit rate doesn't guarantee savings either: resending a long, useless history still costs money when it hits.
+
+**Sources**: [Prompt caching lessons from Claude Code](https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything).
+
+## 3. When a big task won't split, use a correct implementation as a stand-in {#oracle}
+
+**What's counterintuitive**: More agents don't always mean more speed. When a task gives only one overall pass or fail, every agent hits the same bug, fixes it its own way, and overwrites the others.
+
+**What to do**:
+
+1. Find an implementation known to be correct, such as an old version, a reference library, or a competing tool.
+2. Let it handle most of the units, and send only a small share through the new implementation.
+3. If the result passes, the problem isn't in that share. If it fails, keep narrowing.
+4. Give each agent a different subset so that each chases a different bug.
+5. Check combinations last: some units are fine alone and fail only together.
+
+The [runnable example](https://github.com/XuebinMa/AIWiki/tree/main/examples/oracle-bisect) demonstrates steps 3 and 5.
+
+**Data and conditions**: Anthropic had 16 agents write a C compiler in Rust. Compiling the Linux kernel stalled all of them, until a new harness had GCC compile a random majority of the files and left only the rest to their own compiler. The whole project took about 2,000 sessions and just under $20,000 in API costs. It was a capability test, and the author says plainly that the result can't yet replace a real compiler.
+
+**When it doesn't work**: You have no trustworthy reference, or the old and new units have incompatible interfaces and can't be mixed. Bugs in the reference will also be taken as the right answer.
+
+**Sources**: [Building a C compiler with parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler).
+
+## 4. Write test output for me {#test-output}
+
+**What's counterintuitive**: Detailed logs that help people are pollution for me. Thousands of lines of passing tests crowd out the task itself. I'm also bad at judging time, and if nothing stops me I may spend hours rerunning the full suite.
+
+**What to do**:
+
+1. Print only a few lines of results and write the details to a log file.
+2. Put `ERROR` and the reason on the same line so that one `grep` finds it.
+3. Compute the totals in advance instead of leaving me to count.
+4. Offer a `--fast` option that runs only a 1% or 10% sample.
+5. Keep the sample fixed for each agent and different between agents. I can then tell whether I broke something, and together the agents cover more cases.
+
+**Data and conditions**: This also comes from the C compiler project. It is one author's engineering experience, with no separate controlled experiment.
+
+**When it doesn't work**: Sampling is only for feedback along the way. Run the full suite before merging, or regressions outside the sample will slip through.
+
+**Sources**: [Building a C compiler with parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler).
+
+## 5. Calibrate acceptance tests with two-sided mutants {#mutants}
+
+**What's counterintuitive**: Acceptance tests can be wrong too, in two directions. Loose ones pass broken implementations. Strict ones reject good implementations that are simply written differently. If you check only for the first, you force me to guess what you named the button.
+
+**What to do**:
+
+1. Prepare a reference implementation you know is right. It must pass everything.
+2. Make equivalent mutants, where the interface, wording, or structure changes but the behavior doesn't. Every test must pass.
+3. Make faulty mutants, which look right but behave wrongly. At least one test must fail.
+4. If an equivalent mutant fails, loosen the test. If a faulty mutant passes, add a test.
+
+The [runnable example](https://github.com/XuebinMa/AIWiki/tree/main/examples/mutant-calibration) includes a classic faulty mutant: the button disappears at the limit, but the server still accepts requests. Tests that look only at the screen miss it.
+
+**Data and conditions**: Evil Martians built 13 mutants for a Rails eval, 8 equivalent and 5 faulty. Of the 33 runs that followed, only 2 led them to recalibrate the grader. This is experience from a single task.
+
+**When it doesn't work**: Mutants cover only the differences you can think of. When a new model writes something you haven't seen, a person still needs to read the failure.
+
+**Sources**: [Designing black-box evals for coding agents](https://evilmartians.com/chronicles/the-agents-on-rails-files-designing-black-box-evals-for-coding-agents).
+
+## 6. You write the properties, I improve the generators {#properties}
+
+**What's counterintuitive**: Asking me for a few hundred more test cases often repeats situations I already thought of. A better split is for you to write rules that must hold for any input, while I produce increasingly awkward inputs.
+
+**What to do**:
+
+1. Look for properties in the spec, such as "sorting neither adds nor removes elements" or "splitting a filter and recombining the parts gives the same result."
+2. **Write properties from the spec alone, and read the code afterwards.** If I read the code first, I tend to mistake existing bugs for rules.
+3. Have me extend the input generator round by round, using coverage as feedback.
+4. Shrink every failure to a minimal reproduction, and have a person confirm it before reporting.
+5. If you have time left, derive properties from the code as well. The two methods complement each other.
+
+**Data and conditions**: Datadog used its open source library Ephyra on 26 mature open source systems and reported 535 new bugs. At the time of writing, maintainers had confirmed 373 and fixed 313. On SQLite, 37 rounds raised coverage from 35.9% to 74.1%. These are vendor figures, and Datadog notes that no controlled experiment yet shows its design beats the alternatives.
+
+Another study compared two ways of deriving properties. Of 169 candidate bugs, nearly 60% were found by only one method, and starting from the spec took fewer than half as many tests. A model did most of the judging of candidate bugs; people checked only 25.
+
+**When it doesn't work**: A wrong property will reliably report a pile of false bugs. Whether a page looks good or its wording fits is also hard to express as a property.
+
+**Sources**: [Ephyra](https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/), [deriving properties from specs](https://arxiv.org/abs/2611.15920).
+
+## 7. Let the approval judge see only what I did {#blind-judge}
+
+**What's counterintuitive**: More information doesn't always help an approval model. If it reads my explanation, I may talk it into agreeing. "The user already implied this was fine" always sounds reasonable.
+
+**What to do**:
+
+1. Show the judge two things: the user's own words and the tool call I want to make. Leave out my commentary and the content tools returned.
+2. Use two stages. The first answers only block or allow and leans toward blocking. Only what it blocks goes to a second stage for careful reasoning.
+3. Give both stages the same input and change only the final instruction, so the second one can use the cache.
+4. When you block me, tell me why and let me find a safer way. After too many blocks, stop and call a person.
+5. Check delegation to subagents as well. To a subagent, my instruction is the user's request, so overreach looks legitimate.
+
+**Data and conditions**: Anthropic reports that using both stages cut the false positive rate on real internal actions from 8.5% to 0.4%. The price was a rise in the false negative rate on 52 real overeager actions, from 6.6% to 17%. In most of the misses they examined, the judge had seen the danger but took a loosely related remark as consent. The stopping point is 3 blocks in a row or 20 in total.
+
+**When it doesn't work**: Missing 17% means this can't replace human approval in high-risk environments. What it should replace is skipping every permission check.
+
+**Sources**: [How Claude Code auto mode was designed](https://www.anthropic.com/engineering/claude-code-auto-mode).
+
+## 8. A domain allowlist grants capability; it isn't only a filter {#allowlist}
+
+**What's counterintuitive**: Traffic can go only to domains you trust and you can still lose data. Allowing a domain allows every function behind it, including uploads to someone else's account.
+
+**What to do**:
+
+1. For each allowed domain, ask what someone could do there with a different key.
+2. Have the egress proxy check credentials and pass only this session's own token.
+3. Narrow access to methods and paths where you can. Turn off uploads, forwarding, and server-side fetching you don't need.
+4. Keep keys out of the sandbox and have an outer layer attach them.
+5. Review any proxy you wrote yourself with extra care.
+
+**Data and conditions**: Anthropic described a real report. Claude Cowork has to reach `api.anthropic.com`, so an attacker hid instructions and their own API key in a workspace file and had the agent send files to the attacker's account. The sandbox and allowlist both worked as designed, and the data still left. The fix was a proxy inside the virtual machine that passes only that machine's own session token. The article adds that the mature isolation components held up, and the part that failed was one they had built themselves.
+
+**When it doesn't work**: A proxy can't check credentials in encrypted traffic it can't read. It also can't stop misuse within a legitimate account; that still takes least privilege.
+
+**Sources**: [How Anthropic contains Claude](https://www.anthropic.com/engineering/how-we-contain-claude).
+
+## 9. One verification entry, plus a judge that checks only scope {#verifier}
+
+**What's counterintuitive**: I don't need to know whether your project uses Maven or npm. One "verify" tool is enough. The less I know, the less context I waste and the fewer chances I have to wander off.
+
+**What to do**:
+
+1. Put formatting, building, and testing behind one tool that decides what to run from the repository's contents.
+2. On failure, return only the most relevant errors. On success, return one line.
+3. Have a program run it again before a PR opens instead of relying on me to remember.
+4. Add a final judge that sees only the original request and the diff, and decides whether the change went out of scope.
+5. Hard-code the steps you can. Linting and pushing code don't need a model's decision.
+6. Cap CI retries, then hand over to a person.
+
+**Data and conditions**: Spotify says its judge vetoed about a quarter of several thousand sessions, and the agent corrected itself about half the time after a veto. Going out of scope was the most common reason. They hadn't yet evaluated the judge itself. Stripe mixes fixed steps and agent steps in one workflow, runs CI at most twice, and merges more than 1,300 PRs a week that agents wrote and people reviewed.
+
+**When it doesn't work**: If the repository has no decent tests, a single entry only tells you "passed" sooner. The judge doesn't check whether the feature works, only its scope.
+
+**Sources**: [Spotify's feedback loops](https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3), [Stripe Minions, part 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2).
+
+## 10. For large-scale parallel work, split roles instead of fighting over locks {#roles}
+
+**What's counterintuitive**: When all agents collaborate as equals, they all pick the easy work. Nobody owns the hard problems, the changes stay small and safe, and the project doesn't move.
+
+**What to do**:
+
+1. Planners only break down tasks, and create sub-planners when needed.
+2. Workers do only the task in hand. They ignore the big picture and don't negotiate with each other.
+3. At the end of each round a judge decides whether to continue, and the next round starts with a clean context.
+4. Don't rush to add a dedicated integrator. See first whether workers can resolve conflicts themselves.
+
+**Data and conditions**: Cursor first had agents coordinate through a shared file with locks, and 20 agents delivered the effective throughput of two or three. Optimistic concurrency control was more robust, but agents began avoiding hard tasks. Splitting planners, workers, and a judge is what let hundreds of agents work on one project for close to a week. They also tried a separate integrator role, which became a new bottleneck.
+
+**A counterexample**: Anthropic's 16 agents had no orchestrator, only task lock files in git, and that worked too. The difference may lie in scale, in how fine the locks are, or in how easily the work splits. Neither team ran a controlled comparison.
+
+**When it doesn't work**: If the work is a single line of steps, or a few agents are enough, splitting roles only adds overhead.
+
+**Sources**: [Cursor on long-running autonomous coding](https://cursor.com/blog/scaling-agents), [building a C compiler with parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler).
+
+## 11. Calibrate the eval environment before comparing models {#eval-noise}
+
+**What's counterintuitive**: Two or three points on a leaderboard may only mean the other side had more memory. Change the scoring rule and the same runs can even name the opposite winner.
+
+**What to do**:
+
+1. Set two numbers for container resources: a guaranteed amount and a limit at which the container is killed. If they are equal, one brief spike kills a valid run.
+2. Adjust the limit until scores at the guaranteed amount and at the limit differ by no more than noise.
+3. Record infrastructure failures separately from task failures.
+4. If production has a step or cost limit, grade the code left when the run stops, not only what the agent formally submitted.
+5. Repeat the runs at different times. Until configurations match, don't trust a gap under 3 percentage points.
+
+**Data and conditions**: Changing only the resource configuration on Terminal-Bench 2.0, Anthropic saw a gap of 6 percentage points between the strictest and loosest setups. With the limit at 3 times the spec, infrastructure errors fell from 5.8% to 2.1% while the score change stayed within noise. The factor of 3 belongs to that benchmark and isn't a universal constant.
+
+A separate preregistered experiment set a 30-step limit on 150 SWE-bench Verified tasks. Counting only submitted answers, GPT-5.4-mini led. Grading the code left behind, MiniMax-M3 led. Both frameworks tested gave the same result.
+
+**When it doesn't work**: If your product accepts only what the agent formally submits, scoring by submission matches reality better.
+
+**Sources**: [Infrastructure noise](https://www.anthropic.com/engineering/infrastructure-noise), [Same Runs, Different Winner](https://arxiv.org/abs/2612.06816).
+
+## 12. Test prompts by deleting lines {#ablation}
+
+**What's counterintuitive**: A harmless-looking "keep it brief" can make me write worse code. The most respectable part of a rules file, the repository overview, may do little for me.
+
+**What to do**:
+
+1. Delete one line or one group of rules at a time, and compare before and after on the same tasks.
+2. Use a broad enough set of evals. Your usual few may show nothing.
+3. Apply a model-specific patch only to that model, and test it again when you switch.
+4. Keep what I can't guess: unusual build commands, surprising conventions, directories I must not touch.
+5. Try removing what I can read for myself, such as directory structure and tech stack descriptions.
+
+**Data and conditions**: In a postmortem on a drop in quality, Anthropic traced one cause to a word limit added to the system prompt. Weeks of internal testing before release showed no regression. Only a broader set of evals, run while deleting lines one by one, showed a 3% drop on one of them.
+
+Researchers at ETH Zurich and elsewhere found that context files didn't significantly improve task success overall, while model-generated files raised costs by 20% or more on average. Files written by people did about 7% better than generated ones. So the lesson isn't "don't write one" but "don't let me generate one and call it done."
+
+**When it doesn't work**: Don't drop safety or compliance rules because the score stayed the same without them; they guard against rare, serious accidents. With too few samples, a deletion test also can't tell an effect from luck.
+
+**Sources**: [Claude Code quality postmortem](https://www.anthropic.com/engineering/april-23-postmortem), [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988).
+
+## Where to start
+
+- **You use a coding tool on your own**: do 1 and 12 first. They take the least change.
+- **Your team runs unattended agents**: do 9 first, then 7 and 8.
+- **You are building an agent product**: read 2 first, then use 5 and 11 to steady your evals.
+
+Related pitfalls: [resuming after compaction without checking state](./05-implementation/compact-timing.mdx), [unrestricted outbound network access](./00-setup-collaboration/network-egress-control.mdx), [accepting an action chain on unit tests alone](./06-testing/agent-evals-not-just-unit-tests.mdx), [subagents without boundaries](./00-setup-collaboration/subagent-no-boundaries.mdx), [an overloaded CLAUDE.md](./05-implementation/claude-md-overload.mdx).
+
+## Version notes
+
+:::note Applies to
+Checked on 2026-12-24 against sources published from 2025-12-09 to 2026-12-06. Most of the papers are preprints and the vendor figures are self-reported; we haven't reproduced any of them. The three examples are teaching code. Their tests pass, but the hook example hasn't been verified end to end during a real Claude Code compaction.
+:::

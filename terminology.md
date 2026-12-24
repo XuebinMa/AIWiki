@@ -150,6 +150,12 @@ Claude Code · Cursor · GitHub Copilot · Codex CLI · Gemini CLI · CLAUDE.md 
 | 幂等键 | idempotency key | 识别同一业务操作，重试不重复提交 |
 | 检查点 | checkpoint | 用于恢复的持久状态记录，不单独保证外部写入幂等 |
 | 退避 | backoff | 在可重试失败后等待，仍须设定重试预算 |
+| 提示缓存 | prompt caching | 按前缀复用已计算的输入 |
+| 变异测试 | mutation testing | 故意改动实现，检查测试的反应 |
+| 等价变体 / 错误变体 | equivalent mutant / faulty mutant | 行为不变 / 行为已坏 |
+| 性质测试 | property-based testing | 用大量生成的输入检查必须成立的规则 |
+| 参照实现 | oracle | 已知正确、用来对照的实现 |
+| 误拦率 / 漏放率 | false positive rate / false negative rate | 审批裁判语境 |
 | 持久记忆投毒 | persistent memory poisoning | 外部恶意内容写入记忆后跨会话触发 |
 | 执行轨迹 | execution trace | 工具调用、结果与状态变更的记录 |
 | 情境完整性 | contextual integrity (CI) | 按任务目的和传播条件判断数据流 |

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/reinject.mjs\" \"$CLAUDE_PROJECT_DIR/.claude/constraints.md\""
+          }
+        ]
+      }
+    ]
+  }
+}

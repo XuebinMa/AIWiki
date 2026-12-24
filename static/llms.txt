@@ -10,6 +10,7 @@ English mirror of any page: insert `/en` after the base path, e.g. `https://xueb
 
 - [这本书是什么](https://xuebinma.github.io/AIWiki/welcome/): 主题定位、第一人称写法说明与阅读方式
 - [必读 20 条](https://xuebinma.github.io/AIWiki/core-20/): 按「新手最早踩 + 后果最不可逆」挑出的高优先误区
+- [硬核实战手册](https://xuebinma.github.io/AIWiki/field-manual/): 12 条反直觉的 agent 工程做法（压缩、缓存、评测、并行、审批），每条带数据、条件与失效边界
 - [工具矩阵](https://xuebinma.github.io/AIWiki/tool-matrix/): 哪些误区是范式级通用的、哪些在工具间防法不同、哪些为某工具独有
 - [机制索引](https://xuebinma.github.io/AIWiki/mechanisms/): 按根因机制（上下文、训练分布、指令层级……）浏览全部误区
 - [安全索引（威胁模型）](https://xuebinma.github.io/AIWiki/threat-model/): 按威胁维度串起 AI 编码安全 / 治理相关的误区与案例
