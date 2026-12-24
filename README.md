@@ -78,6 +78,17 @@ The parallel LLM privacy part covers training-data extraction, inference attacks
 
 **Claude Code** has the deepest coverage and is the book's default reference. **Cursor, GitHub Copilot, Codex CLI, and Gemini CLI** each get their own "tool differences" sections, plus a standalone entry wherever a pitfall comes from a mechanism unique to one tool. Coverage depth is labeled honestly — proprietary, fast-changing tools lean on security disclosures and official docs, and are thinner. See the [tool matrix](https://xuebinma.github.io/AIWiki/en/tool-matrix/).
 
+## Put it to work in your project (plugin)
+
+The [AiWiki plugin](./plugin/README.md) turns the most common mistakes into small hooks and on-demand skills for Claude Code and Codex. For example, it steps in before the AI weakens a test or overwrites work you have not committed.
+
+```bash
+claude plugin marketplace add XuebinMa/AIWiki
+claude plugin install aiwiki-guide@aiwiki
+```
+
+For Codex, see the [plugin README](./plugin/README.md#codex).
+
 ## Use it from your editor (MCP)
 
 The whole encyclopedia is available as an MCP server — ask your AI assistant "search AiWiki for why long sessions get dumber" and it pulls the entry, mechanism, and sources:

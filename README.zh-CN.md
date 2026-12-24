@@ -70,6 +70,17 @@
 - 🧭 **[工具矩阵](https://xuebinma.github.io/AIWiki/tool-matrix/)** —— Claude Code、Cursor、Copilot、Codex、Gemini 各自的差异
 - 👤 **[按角色浏览](https://xuebinma.github.io/AIWiki/roles/)** —— 项目经理 / 架构师 / 工程师 / 测试 / 运维
 
+## 在你的项目里用（插件）
+
+[AiWiki 插件](./plugin/README.zh-CN.md)把最常见的误区做成小型 hook 和按需加载的 skill，支持 Claude Code 和 Codex。比如，AI 要削弱测试或覆盖你没提交的内容时，它会先拦一下。
+
+```bash
+claude plugin marketplace add XuebinMa/AIWiki
+claude plugin install aiwiki-guide@aiwiki
+```
+
+Codex 的装法见[插件说明](./plugin/README.zh-CN.md#codex)。
+
 ## 在编辑器里用（MCP）
 
 整部百科可以作为 MCP server 接入——问你的 AI 助手「帮我查查 AiWiki 里为什么长会话会变笨」，它就能拉到对应条目、机制和出处：

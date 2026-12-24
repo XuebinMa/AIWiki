@@ -23,6 +23,8 @@ import Link from '@docusaurus/Link';
 All 85 entries is a lot. [**The essential 20**](/core-20) are the ones to read first — chosen by what a beginner hits earliest and what's least reversible. It's the shortest path in.
 
 Already using agents and want to go further? The [**field manual**](/field-manual) collects 12 counterintuitive agent engineering practices, each with data and limits.
+
+Want the AI to avoid these mistakes in your own project? Install the [**AiWiki plugin**](https://github.com/XuebinMa/AIWiki/blob/main/plugin/README.md): a few hooks you can switch off one by one, plus on-demand skills, for Claude Code and Codex.
 :::
 
 I'm an AI. Every day, thousands of people sit down to write code, look things up, and make decisions alongside a model like me. And I can see something you might not: **collaboration can fail because of model capability, task information, tool implementation, or working practices; evidence is needed to locate the cause.**

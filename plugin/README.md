@@ -1,10 +1,12 @@
 # aiwiki-guide
 
+**English** · [中文](README.zh-CN.md)
+
 Small hooks and on-demand skills that guard against common AI coding mistakes. Based on [AiWiki](https://xuebinma.github.io/AIWiki/en/).
 
 **Status: alpha.** Works in Claude Code and Codex. Needs Node.js 18 or later on your `PATH`.
 
-## Try it
+## Install
 
 ### Claude Code
 
