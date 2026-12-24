@@ -19,7 +19,7 @@
 - ⬜ **后续策展专题**：AI Code Review 已完成；数据库迁移、多 agent 协作、成本治理可按需要评估聚合入口。已有 [schema 设计](docs/03-architecture/schema-design-sloppy.mdx)、[子代理边界](docs/00-setup-collaboration/subagent-no-boundaries.mdx)、[成本循环](docs/05-implementation/runaway-agent-loops.mdx)等正文，不等于这些专题页已经完成，也不应为专题重复立相同根因条目。
 - ⬜ **可派生的成熟度标记**：`case-backed`（被案例反链）/ `template-linked`（被模板引用）仍为提案；[当前元数据组件](src/components/PitfallMeta/index.js)未实现这类状态轴。若做，仅收可机械派生的关系，不加主观 `draft/reviewed` 评级。
 - ⬜ **最小协作工作流入口**：已有[小 bug 修复](docs/toolkit/workflow-small-bugfix.mdx)、[大重构](docs/toolkit/workflow-large-refactor.mdx)、[需求到发布](docs/toolkit/workflow-idea-to-release.mdx)、[AI 与人审分工](docs/toolkit/workflow-ai-human-review.mdx)及[最小安全基线](docs/threat-model.mdx)，尚未形成一个统一的端到端最小协作入口。先评估能否通过现有工件串联解决；这与历史上未采纳的独立「正用法」站区不是同一实现。
-- 🔄 **AiWiki 插件**：[`plugin/`](plugin/README.md) 把高频误区做成 hook 与 skill。三个 hook、三个 skill 已支持 Claude Code 与 Codex；待做：覆盖保护、查条文 skill、效果评测、用真实模型在 Codex 上试用（目前只用脚本化的假模型验证过 hook）。已知现象：Haiku 实测一次修 bug 时没有自动调用调试 skill，评测时要重点看触发率。
+- 🔄 **AiWiki 插件**：[`plugin/`](plugin/README.md) 把高频误区做成 hook 与 skill。四个 hook、四个 skill 已支持 Claude Code 与 Codex；待做：效果评测、双语说明、站点入口、用真实模型在 Codex 上试用（目前只用脚本化的假模型验证过 hook）。已知现象：Haiku 实测一次修 bug 时没有自动调用调试 skill，评测时要重点看触发率。
 - ⏸️ **较弱的工具差异候选**：保留工作区信任、内容排除与数据使用策略等研究方向。2026-06/07 对 Cursor / Copilot 的观察只是历史候选，不能作为当前默认值；有足够一手证据且能说明独特防法时，再决定并入既有条目还是单列。当前核查入口见[工具矩阵](docs/tool-matrix.mdx)。
 
 ## 持续维护

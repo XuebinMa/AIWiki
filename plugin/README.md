@@ -29,10 +29,11 @@ codex plugin add aiwiki-guide@aiwiki
 | Hook | When it acts | What it does |
 | :-- | :-- | :-- |
 | `guard-tests` | An edit weakens a test file tracked by git: fewer assertions, a new skip or `only`, an assertion that always passes, or a hand-edited snapshot | Claude Code asks you first and says what changed. Codex works differently, see below |
+| `guard-overwrite` | The AI is about to replace or delete a whole file, and lines you wrote but never committed would be lost | Same as `guard-tests` |
 | `verify-reminder` | The AI is about to finish, and code changed after the last test, build, or type check | Reminds it once to run the check or say what is unverified |
 | `reinject` | Context was compacted and `.aiwiki/constraints.md` exists | Gives the AI your saved constraints again, word for word |
 
-Codex hooks cannot show a prompt. There, `guard-tests` refuses the change and tells Codex to explain it and ask you. Once you have sent a reply, the same change goes through. This proves that you replied, not that you agreed, so say no clearly if you mean no.
+Codex hooks cannot show a prompt. There, the two guards refuse the change and tell Codex to explain it and ask you. Once you have sent a reply, the same change goes through. This proves that you replied, not that you agreed, so say no clearly if you mean no.
 
 To switch a hook off in a project, create `.aiwiki/guide.json`:
 
@@ -47,20 +48,22 @@ In Claude Code, type the name with a leading `/`. In Codex, mention it by name.
 - `aiwiki-guide:start-coding-task`: settle ambiguity and scope before writing code
 - `aiwiki-guide:debug-failing-code`: find the cause before changing code
 - `aiwiki-guide:verify-before-done`: check the work and report what is not verified
+- `aiwiki-guide:lookup-ai-coding-pitfall`: find a known AI mistake and its guardrails in AiWiki, with links
 
 ## Limits
 
 - `guard-tests` compares text patterns, so it can misjudge. It does not notice a changed expected value, such as `toBe(3)` becoming `toBe(4)`, and it cannot see edits made through shell commands or scripts.
+- `guard-overwrite` treats changes made while the AI was working as the AI's, so it misses edits you make during its turn or right after you interrupt it. It does not cover partial edits, shell commands, moves, or projects without git.
 - `verify-reminder` knows that a check ran, not that it passed or covered the change. It also misses code changed through shell commands.
 - Skills are guidance. The AI may not load or follow them every time.
-- In runs where nobody can answer a prompt, such as `claude -p` or `codex exec`, an edit that `guard-tests` asks about is refused. Switch the hook off there if that gets in the way.
+- In runs where nobody can answer a prompt, such as `claude -p` or `codex exec`, a change that a guard asks about is refused. Switch that hook off there if that gets in the way.
 - Not tested on Windows.
 
 It does not block dangerous commands. For force pushes, secret files, and destructive shell commands, pair it with [agent-guard](https://github.com/XuebinMa/agent-guard).
 
 ## Privacy
 
-Everything runs locally and nothing is sent anywhere. Per-session logs hold event names and hashes only, never code, commands, paths, or messages, and are deleted after seven days.
+Hooks run locally and send nothing. The lookup skill downloads the public AiWiki index and entries from GitHub; your keywords are matched on your machine. Per-session logs hold event names, times, and hashes only, never code, commands, paths, or messages, and are deleted after seven days.
 
 ## License
 

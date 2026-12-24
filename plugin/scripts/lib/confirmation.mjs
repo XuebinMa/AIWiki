@@ -4,7 +4,7 @@
 import {digest, readLog, record} from './session-log.mjs';
 
 const HOW_TO_ASK =
-  'Not applied yet. Tell the user which test would become weaker and why, ask the user whether to go ahead, and end your turn. ' +
+  'Not applied yet. Tell the user what would be weakened or lost and why, ask the user whether to go ahead, and end your turn. ' +
   'Do not reach the same result another way. If they agree, submit exactly the same change again.';
 
 export const recordReply = (sessionId) => record(sessionId, {type: 'replied'});
